@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; font-src data:; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer"><meta name="description" content="每兩天精選 AI 技術、Agent、RAG、資安與治理資訊，附可查證來源。">
+<title>AI Tech Observer｜2026.12.02</title><link rel="stylesheet" href="../../assets/style.css"><script defer src="../../assets/app.js"></script></head>
+<body><a class="skip-link" href="#latest">跳到本期文章</a><div class="paper"><header class="masthead">
+<h1 lang="en"><a href="../../index.html">AI Tech Observer</a></h1></header>
+<nav class="nav" aria-label="主要導覽"><a href="../../index.html">本期精選</a><a href="../../releases/index.html">模型發布</a><a href="../../archive/index.html">歷期報紙</a></nav>
+<main><section id="latest" aria-labelledby="latest-title" tabindex="-1"><header class="section-heading reading-heading issue-heading"><h2 id="latest-title">本期精選</h2>
+<p class="reading-meta"><time datetime="2026-12-02T04:30:57.976073+00:00"><span class="meta-full">2026.12.02 12:30（台北）</span><span class="meta-short">12.02</span></time> · 4 則 · AI 核對<span class="meta-coverage"> · 蒐集 12:22–12:28 · 回查 7 天</span></p></header>
+<details class="coverage-notes"><summary>蒐集與來源</summary>
+<p>期刊時間 2026.12.02 12:30（台北）</p>
+<p>蒐集 2026.12.02 12:22 至 2026.12.02 12:28 · 回查 7 天</p><ul><li>數發部 · AI 產品與系統評測中心：failed</li><li>Australia AI Safety Institute：failed</li><li>Korea AI Safety Institute：failed</li></ul>
+<search class="source-search" hidden><label for="source-query">搜尋本期來源</label>
+<input id="source-query" type="search" placeholder="來源名稱或文章標題" spellcheck="false" autocorrect="off" autocapitalize="none" enterkeyhint="search">
+<p id="source-search-status" role="status"></p></search>
+<ul id="source-index" class="source-index"><li data-original-title="Can the Audit Trail Be Trusted? Testing Clinical Governance Requirements in a Contained Multi-Agent LLM Pipeline"><a href="#story-9830df663cdd5870b5c4">臨床多代理系統測試：僅靠隔離不足以確保稽核紀錄可信</a><span>arXiv cs.CR</span></li><li data-original-title="Threat actors use AI-assisted framework to target Linux systems"><a href="#story-6e34c53e954ceae55f78">微軟調查 ISP 入侵：Linux 系統活動呈現 AI 輔助編排特徵</a><span>Microsoft Security Blog · AI &amp; ML</span></li><li data-original-title="Anthropic揭露後量子密碼學潛在弱點，專家籲加速標準多元化"><a href="#story-6fc94f3a16cc0ae3ecfa">Anthropic 研究揭露後量子密碼學理論弱點，專家呼籲標準多元化</a><span>iThome</span></li><li data-original-title="Where Should the Vectors Live? Locality-Aware Retrieval for RAG on Geo-Distributed SQL"><a href="#story-27c5c0a50bbb997ad509">跨區域資料庫中的 RAG 向量位置，可能大幅影響檢索延遲</a><span>arXiv cs.IR</span></li></ul></details>
+<div class="stories"><article class="story lead-story" id="story-9830df663cdd5870b5c4">
+      <div class="story-kicker"><span>AI 治理</span><span class="tag essential">本期必讀</span></div>
+      <h3>臨床多代理系統測試：僅靠隔離不足以確保稽核紀錄可信</h3><p class="original-title" lang="en">Can the Audit Trail Be Trusted? Testing Clinical Governance Requirements in a Contained Multi-Agent LLM Pipeline</p>
+      <div class="claim-text"><p>研究測試的強化轉送層以每代理憑證識別，而非依訊息內容判定身分，並阻擋了全部 1,200 次嘗試。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：研究指出多代理系統的治理不能只靠網路或容器隔離；可驗證的代理身分與稽核紀錄也值得納入設計要求。</p></aside>
+      <p class="takeaway" lang="en">A preprint reports that a credential-based relay blocked all tested attempts in a contained multi-agent pipeline.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>這是預印本摘要所述的受控測試，涵蓋特定隔離系統與強化轉送層；不能直接代表臨床實際部署的風險程度。</p><p class="evidence-label">僅閱讀摘要 · 預印本・審查狀態未確認</p><blockquote cite="https://arxiv.org/abs/2611.40996">rather than message content, blocked all 1,200 attempts and</blockquote>
+        <p class="evidence-source">arXiv cs.CR · 2026.12.01</p></details>
+        <a class="story-source" href="https://arxiv.org/abs/2611.40996" title="arXiv cs.CR" target="_blank" rel="noopener noreferrer"><span>arXiv cs.CR</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-01T05:00:00+00:00">2026.12.01</time></span>
+      </footer>
+    </article><article class="story lead-story" id="story-6e34c53e954ceae55f78">
+      <div class="story-kicker"><span>AI 資安</span><span class="tag essential">本期必讀</span></div>
+      <h3>微軟調查 ISP 入侵：Linux 系統活動呈現 AI 輔助編排特徵</h3><p class="original-title" lang="en">Threat actors use AI-assisted framework to target Linux systems</p>
+      <div class="claim-text"><p>微軟表示，ISP 入侵期間 Linux 系統上的快速、適應性活動，符合 AI 輔助編排的特徵。</p><p>微軟另觀察到七起具有共同任務識別碼命名與 Shell 指令模式的入侵事件。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：這項調查提供 AI 輔助工具可能出現在真實入侵行動中的案例，對防禦團隊判讀快速、反覆的系統活動具有參考價值。</p></aside>
+      <p class="takeaway" lang="en">Microsoft assessed that activity in an ISP intrusion was consistent with AI-assisted orchestration.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>依據微軟威脅研究文章摘錄；AI 輔助編排是微軟對觀察到活動的評估，不能據此推定整起行動由 AI 自主完成。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/">with AI-assisted orchestration.</blockquote><blockquote cite="https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/">Beyond the ISP intrusion, Microsoft has observed seven</blockquote>
+        <p class="evidence-source">Microsoft Security Blog · AI &amp; ML · 2026.12.02</p></details>
+        <a class="story-source" href="https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/" title="Microsoft Security Blog · AI &amp; ML" target="_blank" rel="noopener noreferrer"><span>Microsoft Security Blog · AI &amp; ML</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-01T22:34:57+00:00">2026.12.02</time></span>
+      </footer>
+    </article><article class="story lead-story" id="story-6fc94f3a16cc0ae3ecfa">
+      <div class="story-kicker"><span>AI 資安</span><span class="tag essential">本期必讀</span></div>
+      <h3>Anthropic 研究揭露後量子密碼學理論弱點，專家呼籲標準多元化</h3><p class="original-title" lang="zh-TW">Anthropic揭露後量子密碼學潛在弱點，專家籲加速標準多元化</p>
+      <div class="claim-text"><p>報導指出，研究揭露的後量子密碼學理論弱點尚未對現行密碼系統構成實際威脅，但專家已呼籲加速標準多元化。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：即使尚未構成現行系統的實際威脅，對主流密碼標準的理論分析仍凸顯維持替代方案與多元標準的重要性。</p></aside>
+      <p class="takeaway" lang="en">A reported theoretical weakness in post-quantum standards has prompted calls for greater cryptographic diversity.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>此來源為 iThome 二手報導，提供的是理論弱點及其目前影響的概述；不能視為現行密碼系統已遭破解的證據。</p><p class="evidence-label">已擷取網頁文字 · 二手報導</p><blockquote cite="https://www.ithome.com.tw/news/180936">理論弱點，雖然尚未對現行密碼系統構成實際威脅，但已促使</blockquote>
+        <p class="evidence-source">iThome · 日期未確認</p></details>
+        <a class="story-source" href="https://www.ithome.com.tw/news/180936" title="iThome" target="_blank" rel="noopener noreferrer"><span>iThome</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><span>日期未確認</span></span>
+      </footer>
+    </article><article class="story " id="story-27c5c0a50bbb997ad509">
+      <div class="story-kicker"><span>RAG</span></div>
+      <h3>跨區域資料庫中的 RAG 向量位置，可能大幅影響檢索延遲</h3><p class="original-title" lang="en">Where Should the Vectors Live? Locality-Aware Retrieval for RAG on Geo-Distributed SQL</p>
+      <div class="claim-text"><p>研究比較不同向量資料放置策略後，報告各策略的中位延遲從 6.4 毫秒到超過 700 毫秒不等。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：企業部署跨區域 RAG 時，向量資料放置位置可能是延遲、資料新鮮度與資料落地要求之間的重要取捨。</p></aside>
+      <p class="takeaway" lang="en">A preprint reports that vector placement strategies produced widely varying retrieval latencies in a three-region setup.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>這是預印本摘要所述的特定三區域資料庫與工作負載結果，不宜直接推廣到所有 RAG 系統或生產環境。</p><p class="evidence-label">僅閱讀摘要 · 預印本・審查狀態未確認</p><blockquote cite="https://arxiv.org/abs/2611.38297">local cost, so medians span 6.4 ms to over 700</blockquote>
+        <p class="evidence-source">arXiv cs.IR · 2026.12.01</p></details>
+        <a class="story-source" href="https://arxiv.org/abs/2611.38297" title="arXiv cs.IR" target="_blank" rel="noopener noreferrer"><span>arXiv cs.IR</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-01T05:00:00+00:00">2026.12.01</time></span>
+      </footer>
+    </article></div></section></main>
+<footer class="paper-footer"><a href="#latest">回到本期 ↑</a></footer></div></body></html>
