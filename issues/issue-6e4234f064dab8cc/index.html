@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; font-src data:; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer"><meta name="description" content="每兩天精選 AI 技術、Agent、RAG、資安與治理資訊，附可查證來源。">
+<title>AI Tech Observer｜2026.12.04</title><link rel="stylesheet" href="../../assets/style.css"><script defer src="../../assets/app.js"></script></head>
+<body><a class="skip-link" href="#latest">跳到本期文章</a><div class="paper"><header class="masthead">
+<h1 lang="en"><a href="../../index.html">AI Tech Observer</a></h1></header>
+<nav class="nav" aria-label="主要導覽"><a href="../../index.html">本期精選</a><a href="../../releases/index.html">模型發布</a><a href="../../archive/index.html">歷期報紙</a></nav>
+<main><section id="latest" aria-labelledby="latest-title" tabindex="-1"><header class="section-heading reading-heading issue-heading"><h2 id="latest-title">本期精選</h2>
+<p class="reading-meta"><time datetime="2026-12-04T06:02:56.795170+00:00"><span class="meta-full">2026.12.04 14:02（台北）</span><span class="meta-short">12.04</span></time> · 3 則 · AI 核對<span class="meta-coverage"> · 蒐集 13:54–13:59 · 回查 7 天</span></p></header>
+<details class="coverage-notes"><summary>蒐集與來源</summary>
+<p>期刊時間 2026.12.04 14:02（台北）</p>
+<p>蒐集 2026.12.04 13:54 至 2026.12.04 13:59 · 回查 7 天</p><ul><li>數發部 · AI 產品與系統評測中心：failed</li><li>Australia AI Safety Institute：failed</li><li>Korea AI Safety Institute：failed</li></ul>
+<search class="source-search" hidden><label for="source-query">搜尋本期來源</label>
+<input id="source-query" type="search" placeholder="來源名稱或文章標題" spellcheck="false" autocorrect="off" autocapitalize="none" enterkeyhint="search">
+<p id="source-search-status" role="status"></p></search>
+<ul id="source-index" class="source-index"><li data-original-title="The Detour Is the Danger: Workflow Security Downgrades in LLM Agent Recovery"><a href="#story-472b12dea551b010fcce">代理工作流程故障復原可能降級安全保護</a><span>arXiv cs.CR</span></li><li data-original-title="Google Agent Development Kit · v2.16.0"><a href="#story-2b43126f3da26b225f4a">Google ADK 2.16.0 加入 grounding 驗證與代理最佳化</a><span>Google Agent Development Kit</span></li><li data-original-title="EU ban on AI ‘nudification&#x27; apps starts to apply"><a href="#story-78e081df22d31bcfe384">歐盟 AI Act 禁令開始適用於非自願性露骨內容生成系統</a><span>European AI Office</span></li></ul></details>
+<div class="stories"><article class="story lead-story" id="story-472b12dea551b010fcce">
+      <div class="story-kicker"><span>Agent 與開發</span><span class="tag essential">本期必讀</span></div>
+      <h3>代理工作流程故障復原可能降級安全保護</h3><p class="original-title" lang="en">The Detour Is the Danger: Workflow Security Downgrades in LLM Agent Recovery</p>
+      <div class="claim-text"><p>研究在可執行 MCP/Skill 環境中評估此風險，涵蓋七個 LLM。</p><p>作者提出 ARGUS，並主張安全復原應在工作流程變更時保留安全義務，而非只恢復任務功能。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：代理自動改走替代流程時，若只看任務是否完成，可能忽略原有安全要求；這項研究將故障復原納入代理安全評估。</p></aside>
+      <p class="takeaway" lang="en">The study examines how agent recovery can discard workflow security requirements.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>僅讀取預印本摘要；研究使用故障注入與可執行 MCP/Skill 環境，不能據此推斷實際部署中的風險發生率。</p><p class="evidence-label">僅閱讀摘要 · 預印本・審查狀態未確認</p><blockquote cite="https://arxiv.org/abs/2611.33605">an executable MCP/Skill environment spanning seven LLMs,</blockquote><blockquote cite="https://arxiv.org/abs/2611.33605">kflow changes, rather than merely restoring task functionality.</blockquote>
+        <p class="evidence-source">arXiv cs.CR · 2026.12.04</p></details>
+        <a class="story-source" href="https://arxiv.org/abs/2611.33605" title="arXiv cs.CR" target="_blank" rel="noopener noreferrer"><span>arXiv cs.CR</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-04T05:00:00+00:00">2026.12.04</time></span>
+      </footer>
+    </article><article class="story lead-story" id="story-2b43126f3da26b225f4a">
+      <div class="story-kicker"><span>Agent 與開發</span><span class="tag essential">本期必讀</span></div>
+      <h3>Google ADK 2.16.0 加入 grounding 驗證與代理最佳化</h3><p class="original-title" lang="en">Google Agent Development Kit · v2.16.0</p>
+      <div class="claim-text"><p>ADK 2.16.0 新增 grounding 驗證與多目標代理最佳化。</p><p>此版本也加入 Gemini Decisions API 分類與 Markdown skill 載入。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：這次更新把回應 grounding 檢核與多目標最佳化納入代理開發工具，有助團隊驗證代理輸出並調整工作流程。</p></aside>
+      <p class="takeaway" lang="en">Google ADK 2.16.0 adds grounding verification and multi-objective agent optimization.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>依據版本發布摘要；未提供功能效能或安全性的獨立評估，且所給內容未涵蓋完整變更紀錄。</p><p class="evidence-label">僅閱讀 Feed 摘錄 · 第一手資料</p><blockquote cite="https://github.com/google/adk-python/releases/tag/v2.16.0">Highlights This release adds grounding verification and multi-objective</blockquote><blockquote cite="https://github.com/google/adk-python/releases/tag/v2.16.0">agent optimization, introduces Gemini Decisions API classification and</blockquote>
+        <p class="evidence-source">Google Agent Development Kit · 2026.12.04</p></details>
+        <a class="story-source" href="https://github.com/google/adk-python/releases/tag/v2.16.0" title="Google Agent Development Kit" target="_blank" rel="noopener noreferrer"><span>Google Agent Development Kit</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-03T19:30:36+00:00">2026.12.04</time></span>
+      </footer>
+    </article><article class="story " id="story-78e081df22d31bcfe384">
+      <div class="story-kicker"><span>AI 治理</span></div>
+      <h3>歐盟 AI Act 禁令開始適用於非自願性露骨內容生成系統</h3><p class="original-title" lang="en">EU ban on AI ‘nudification&#x27; apps starts to apply</p>
+      <div class="claim-text"><p>歐盟 AI Act 自 2026 年 12 月 2 日起，適用於生成非自願性露骨與親密內容等 AI 系統。</p><p>禁令涵蓋「裸露化」應用及生成兒童性虐待資料的 AI 系統。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：禁令開始適用，代表相關 AI 系統的歐盟市場與使用規範進入執行階段；平台及服務提供者須留意主管機關的後續監督。</p></aside>
+      <p class="takeaway" lang="en">The EU AI Act ban on AI systems generating non-consensual intimate content starts to apply.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>依據歐盟 AI Office 公告；本文證據說明禁令範圍與適用情形，未評估執行成效。</p><p class="evidence-label">已擷取網頁文字 · 第一手資料</p><blockquote cite="https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply">From 2 December 2026, the EU&#x27;s Artificial Intelligence (AI) Act</blockquote><blockquote cite="https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply">explicit and intimate content, including ‘nudification&#x27; apps, and</blockquote>
+        <p class="evidence-source">European AI Office · 日期未確認</p></details>
+        <a class="story-source" href="https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply" title="European AI Office" target="_blank" rel="noopener noreferrer"><span>European AI Office</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><span>日期未確認</span></span>
+      </footer>
+    </article></div></section></main>
+<footer class="paper-footer"><a href="#latest">回到本期 ↑</a></footer></div></body></html>
