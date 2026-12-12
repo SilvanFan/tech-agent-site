@@ -2,83 +2,57 @@
 <html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; font-src data:; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer"><meta name="description" content="每兩天精選 AI 技術、Agent、RAG、資安與治理資訊，附可查證來源。">
-<title>AI Tech Observer｜2026.12.10</title><link rel="stylesheet" href="assets/style.css"><script defer src="assets/app.js"></script></head>
+<title>AI Tech Observer｜2026.12.13</title><link rel="stylesheet" href="assets/style.css"><script defer src="assets/app.js"></script></head>
 <body><a class="skip-link" href="#latest">跳到本期文章</a><div class="paper"><header class="masthead">
 <h1 lang="en"><a href="index.html">AI Tech Observer</a></h1></header>
 <nav class="nav" aria-label="主要導覽"><a href="index.html" aria-current="page">本期精選</a><a href="releases/index.html">模型發布</a><a href="archive/index.html" id="archive">歷期報紙</a></nav>
 <main><section id="latest" aria-labelledby="latest-title" tabindex="-1"><header class="section-heading reading-heading issue-heading"><h2 id="latest-title">本期精選</h2>
-<p class="reading-meta"><time datetime="2026-12-10T04:15:38.673732+00:00"><span class="meta-full">2026.12.10 12:15（台北）</span><span class="meta-short">12.10</span></time> · 5 則 · AI 核對<span class="meta-coverage"> · 蒐集 12:07–12:12 · 回查 7 天</span></p></header>
+<p class="reading-meta"><time datetime="2026-12-12T19:42:07.333044+00:00"><span class="meta-full">2026.12.13 03:42（台北）</span><span class="meta-short">12.13</span></time> · 3 則 · AI 核對<span class="meta-coverage"> · 蒐集 03:34–03:40 · 回查 7 天</span></p></header>
 <details class="coverage-notes"><summary>蒐集與來源</summary>
-<p>期刊時間 2026.12.10 12:15（台北）</p>
-<p>蒐集 2026.12.10 12:07 至 2026.12.10 12:12 · 回查 7 天</p><ul><li>數發部 · AI 產品與系統評測中心：failed</li><li>Australia AI Safety Institute：failed</li><li>Korea AI Safety Institute：failed</li></ul>
+<p>期刊時間 2026.12.13 03:42（台北）</p>
+<p>蒐集 2026.12.13 03:34 至 2026.12.13 03:40 · 回查 7 天</p><ul><li>數發部 · AI 產品與系統評測中心：failed</li><li>Australia AI Safety Institute：failed</li><li>Korea AI Safety Institute：failed</li></ul>
 <search class="source-search" hidden><label for="source-query">搜尋本期來源</label>
 <input id="source-query" type="search" placeholder="來源名稱或文章標題" spellcheck="false" autocorrect="off" autocapitalize="none" enterkeyhint="search">
 <p id="source-search-status" role="status"></p></search>
-<ul id="source-index" class="source-index"><li data-original-title="SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents"><a href="#story-1a0727ca55461ad2965d">SRGuard：以逐步推理防範代理人的間接提示注入</a><span>arXiv cs.LG</span></li><li data-original-title="Freeze the Claim, Adapt the Evidence Workflow: Fine-Grained Fact Verification with Multi-Agent Systems"><a href="#story-6c381c34d821486ee8cd">DyVerif：固定查核命題、調整證據流程的多代理事實查核框架</a><span>arXiv cs.CL</span></li><li data-original-title="Benchmarking Is Central to AI. But You Might Be Sued for It. | Stanford HAI"><a href="#story-77633053cc4e52b22bb2">斯坦福文章示警：基準測試限制條款恐壓縮 AI 評測空間</a><span>Stanford HAI · Policy &amp; Governance</span></li><li data-original-title="Not Every Workflow Helps: Discover, Verify, and Assemble Workflows for Agentic RAG"><a href="#story-739d1201e2306dcd43f5">REMEDY-RAG：先驗證，再決定是否重用代理式 RAG 工作流程</a><span>arXiv cs.IR</span></li><li data-original-title="IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents"><a href="#story-ad5fe0c3d9b74269b45b">IMPACT：評估代理工作流程中替換單次模型呼叫的連鎖影響</a><span>arXiv cs.CL</span></li></ul></details>
-<div class="stories"><article class="story lead-story" id="story-1a0727ca55461ad2965d">
+<ul id="source-index" class="source-index"><li data-original-title="Patcher: Post-Hoc Patching of Backdoored Large Language Models"><a href="#story-bedcccbc04ae7bb19096">Patcher：以梯度顯著性定位模型後門觸發詞</a><span>arXiv cs.IR</span></li><li data-original-title="AI Might Be Flooding State Court Houses, but Proving It Is Another Matter | Stanford HAI"><a href="#story-5b496d076125146696ff">史丹佛研究：法律文件中的 AI 偵測結果易受模型設定影響</a><span>Stanford HAI · Policy &amp; Governance</span></li><li data-original-title="Commission launches challenge on AI-powered cybersecurity"><a href="#story-41b77c44db9aeaff0a3b">歐盟啟動 AI 資安挑戰，推動擴大相關解決方案</a><span>European AI Office</span></li></ul></details>
+<div class="stories"><article class="story lead-story" id="story-bedcccbc04ae7bb19096">
       <div class="story-kicker"><span>AI 資安</span><span class="tag essential">本期必讀</span></div>
-      <h3>SRGuard：以逐步推理防範代理人的間接提示注入</h3><p class="original-title" lang="en">SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents</p>
-      <div class="claim-text"><p>作者摘要報告，SRGuard在 AgentDojo 與 AgentDyn 的七組測試中，與 11 種基線防禦比較；在 AgentDojo 測試的攻擊成功率為 0.8% 至 2.3%。</p></div>
-      <aside class="why"><strong>為何入選</strong><p>這是推論：（推論）工具呼叫的安全審查若能追查呼叫依據，有助於降低代理人被外部內容誘導的風險；這項研究提供可供後續檢驗的防禦方向。</p></aside>
-      <p class="takeaway" lang="en">SRGuard uses step-by-step reasoning to assess tool calls against indirect prompt injection.</p>
+      <h3>Patcher：以梯度顯著性定位模型後門觸發詞</h3><p class="original-title" lang="en">Patcher: Post-Hoc Patching of Backdoored Large Language Models</p>
+      <div class="claim-text"><p>作者提出以回應條件式梯度顯著性分數定位後門觸發詞。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：若能從單一失敗案例著手定位後門，可能降低部署模型事後排查的門檻；目前摘要只支持其定位方法，不能據此判定防禦成效。</p></aside>
+      <p class="takeaway" lang="en">Patcher proposes using response-conditioned gradient saliency to localize backdoor triggers.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>這是預印本，僅有摘要證據；測試數字為作者報告，尚非獨立驗證。</p><p class="evidence-label">僅閱讀摘要 · 預印本・審查狀態未確認</p><blockquote cite="https://arxiv.org/abs/2612.12436">On the seven AgentDojo and AgentDyn suites, against 11</blockquote>
-        <p class="evidence-source">arXiv cs.LG · 2026.12.09</p></details>
-        <a class="story-source" href="https://arxiv.org/abs/2612.12436" title="arXiv cs.LG" target="_blank" rel="noopener noreferrer"><span>arXiv cs.LG</span><span aria-hidden="true">↗</span></a>
-        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-09T05:00:00+00:00">2026.12.09</time></span>
+        <p>僅閱讀預印本摘要；所述方法尚非獨立驗證結果，本文不延伸推論其修補效果。</p><p class="evidence-label">僅閱讀摘要 · 預印本・審查狀態未確認</p><blockquote cite="https://arxiv.org/abs/2606.02995">it localizes backdoor triggers by computing response-conditioned gradient-based</blockquote>
+        <p class="evidence-source">arXiv cs.IR · 2026.12.12</p></details>
+        <a class="story-source" href="https://arxiv.org/abs/2606.02995" title="arXiv cs.IR" target="_blank" rel="noopener noreferrer"><span>arXiv cs.IR</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-12T05:00:00+00:00">2026.12.12</time></span>
       </footer>
-    </article><article class="story lead-story" id="story-6c381c34d821486ee8cd">
-      <div class="story-kicker"><span>Agent 與開發</span><span class="tag essential">本期必讀</span></div>
-      <h3>DyVerif：固定查核命題、調整證據流程的多代理事實查核框架</h3><p class="original-title" lang="en">Freeze the Claim, Adapt the Evidence Workflow: Fine-Grained Fact Verification with Multi-Agent Systems</p>
-      <div class="claim-text"><p>DyVerif以受控規劃器選擇檢索、衝突處理與綜整等證據操作，並以確定性防護避免執行流程改變查核目標。</p></div>
-      <aside class="why"><strong>為何入選</strong><p>這是推論：（推論）查核流程若在蒐證時悄悄改變原命題，可能導致結論答非所問；把命題固定下來，有助於提升查核流程的可追溯性。</p></aside>
-      <p class="takeaway" lang="en">DyVerif separates a fixed verification target from adaptive evidence gathering.</p>
+    </article><article class="story lead-story" id="story-5b496d076125146696ff">
+      <div class="story-kicker"><span>AI 治理</span><span class="tag essential">本期必讀</span><span class="tag follow">後續追蹤</span></div>
+      <h3>史丹佛研究：法律文件中的 AI 偵測結果易受模型設定影響</h3><p class="original-title" lang="en">AI Might Be Flooding State Court Houses, but Proving It Is Another Matter | Stanford HAI</p>
+      <div class="claim-text"><p>研究指出，AI 偵測器的結果可能高度敏感於模型設定。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：若偵測結果會隨設定大幅變動，將其直接當成法律程序中的 AI 使用證據可能不可靠；應審慎解讀並交代設定。</p></aside>
+      <p class="takeaway" lang="en">The study highlights how detector estimates can vary with modeling choices in legal filings.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>這是預印本，證據僅涵蓋摘要；未提供全文方法與各資料集的詳細結果。</p><p class="evidence-label">僅閱讀摘要 · 預印本・審查狀態未確認</p><blockquote cite="https://arxiv.org/abs/2612.09804">A guarded planner then selects evidence operators for</blockquote>
-        <p class="evidence-source">arXiv cs.CL · 2026.12.09</p></details>
-        <a class="story-source" href="https://arxiv.org/abs/2612.09804" title="arXiv cs.CL" target="_blank" rel="noopener noreferrer"><span>arXiv cs.CL</span><span aria-hidden="true">↗</span></a>
-        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-09T05:00:00+00:00">2026.12.09</time></span>
-      </footer>
-    </article><article class="story lead-story" id="story-77633053cc4e52b22bb2">
-      <div class="story-kicker"><span>AI 治理</span><span class="tag essential">本期必讀</span></div>
-      <h3>斯坦福文章示警：基準測試限制條款恐壓縮 AI 評測空間</h3><p class="original-title" lang="en">Benchmarking Is Central to AI. But You Might Be Sued for It. | Stanford HAI</p>
-      <div class="claim-text"><p>斯坦福學者指出，限制基準測試的條款逐漸增加，可能阻礙重要的測量與問責工作。</p></div>
-      <aside class="why"><strong>為何入選</strong><p>這是推論：（推論）若合約限制使用者測試或比較產品，可能使外部評估與問責更困難；這是 AI 基準測試治理值得留意的議題。</p></aside>
-      <p class="takeaway" lang="en">Stanford scholars warn that benchmark gag clauses may undermine measurement and accountability.</p>
-      <footer class="source-line">
-        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>文章內容節錄聚焦於基準測試限制條款及其影響，未提供研究資料集與分析方法的完整細節。</p><p class="evidence-label">已擷取網頁文字 · 第一手資料</p><blockquote cite="https://hai.stanford.edu/news/benchmarking-is-central-to-ai-but-you-might-be-sued-for-it">Stanford scholars document the alarming rise of benchmark</blockquote>
+        <p>依史丹佛文章摘要，研究範圍涉及美國州法院文件；提供的片段未交代完整樣本與設定細節，也不宜據此推論 AI 使用造成特定結果。</p><p class="evidence-label">已擷取網頁文字 · 第一手資料</p><blockquote cite="https://hai.stanford.edu/news/ai-might-be-flooding-state-court-houses-but-proving-it-is-another-matter">, and (2) can be highly sensitive to modeling choices.</blockquote>
         <p class="evidence-source">Stanford HAI · Policy &amp; Governance · 日期未確認</p></details>
-        <a class="story-source" href="https://hai.stanford.edu/news/benchmarking-is-central-to-ai-but-you-might-be-sued-for-it" title="Stanford HAI · Policy &amp; Governance" target="_blank" rel="noopener noreferrer"><span>Stanford HAI · Policy &amp; Governance</span><span aria-hidden="true">↗</span></a>
+        <a class="story-source" href="https://hai.stanford.edu/news/ai-might-be-flooding-state-court-houses-but-proving-it-is-another-matter" title="Stanford HAI · Policy &amp; Governance" target="_blank" rel="noopener noreferrer"><span>Stanford HAI · Policy &amp; Governance</span><span aria-hidden="true">↗</span></a>
         <span class="story-date"><span class="meta-full">發布 </span><span>日期未確認</span></span>
       </footer>
-    </article><article class="story " id="story-739d1201e2306dcd43f5">
-      <div class="story-kicker"><span>RAG</span></div>
-      <h3>REMEDY-RAG：先驗證，再決定是否重用代理式 RAG 工作流程</h3><p class="original-title" lang="en">Not Every Workflow Helps: Discover, Verify, and Assemble Workflows for Agentic RAG</p>
-      <div class="claim-text"><p>研究提出 REMEDY-RAG，以 Discover、Verify、Assemble 三階段整理過往流程，並依證據條件學習與驗證流程指派。</p></div>
-      <aside class="why"><strong>為何入選</strong><p>這是推論：（推論）過往有效的流程未必適用新證據情境；先驗證再重用，可能減少無效流程帶來的干擾。</p></aside>
-      <p class="takeaway" lang="en">REMEDY-RAG verifies whether a past workflow fits the current evidence before reuse.</p>
+    </article><article class="story lead-story" id="story-41b77c44db9aeaff0a3b">
+      <div class="story-kicker"><span>AI 資安</span><span class="tag essential">本期必讀</span></div>
+      <h3>歐盟啟動 AI 資安挑戰，推動擴大相關解決方案</h3><p class="original-title" lang="en">Commission launches challenge on AI-powered cybersecurity</p>
+      <div class="claim-text"><p>歐盟執委會宣布啟動挑戰賽，目標是擴大歐洲 AI 資安解決方案。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：以競賽推動 AI 輔助資安解決方案，有望促進技術從研發走向實務應用；公告尚不足以判斷後續落地成效。</p></aside>
+      <p class="takeaway" lang="en">The European Commission has launched a challenge to scale AI-powered cybersecurity solutions.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>這是預印本，僅有摘要證據；本則不引用未包含在可用引文片段中的效能數字。</p><p class="evidence-label">僅閱讀摘要 · 預印本・審查狀態未確認</p><blockquote cite="https://arxiv.org/abs/2612.11788">tive reuse, we propose REMEDY-RAG with three stages:</blockquote>
-        <p class="evidence-source">arXiv cs.IR · 2026.12.09</p></details>
-        <a class="story-source" href="https://arxiv.org/abs/2612.11788" title="arXiv cs.IR" target="_blank" rel="noopener noreferrer"><span>arXiv cs.IR</span><span aria-hidden="true">↗</span></a>
-        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-09T05:00:00+00:00">2026.12.09</time></span>
-      </footer>
-    </article><article class="story " id="story-ad5fe0c3d9b74269b45b">
-      <div class="story-kicker"><span>Agent 與開發</span></div>
-      <h3>IMPACT：評估代理工作流程中替換單次模型呼叫的連鎖影響</h3><p class="original-title" lang="en">IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents</p>
-      <div class="claim-text"><p>作者摘要指出，模型替換後的局部一致性與最終品質可能不一致，資源節省也不一定與任務結果相符。</p></div>
-      <aside class="why"><strong>為何入選</strong><p>這是推論：（推論）評估代理系統是否改用較小模型時，不能只看單次呼叫成本或輸出相似度，也應追蹤後續工作流程與任務結果。</p></aside>
-      <p class="takeaway" lang="en">IMPACT finds that local agreement and resource savings do not reliably predict final task quality.</p>
-      <footer class="source-line">
-        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>這是預印本，證據僅涵蓋摘要；研究結果來自摘要所述的特定代理、任務與執行樣本，不能直接推廣至所有工作流程。</p><p class="evidence-label">僅閱讀摘要 · 預印本・審查狀態未確認</p><blockquote cite="https://arxiv.org/abs/2612.11747">local agreement and final quality often diverge, and</blockquote>
-        <p class="evidence-source">arXiv cs.CL · 2026.12.09</p></details>
-        <a class="story-source" href="https://arxiv.org/abs/2612.11747" title="arXiv cs.CL" target="_blank" rel="noopener noreferrer"><span>arXiv cs.CL</span><span aria-hidden="true">↗</span></a>
-        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-09T05:00:00+00:00">2026.12.09</time></span>
+        <p>僅依歐盟公告片段整理；未提供競賽時程、評選細節或得獎方案，故不推測執行方式與成果。</p><p class="evidence-label">已擷取網頁文字 · 第一手資料</p><blockquote cite="https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity">Challenge to help scale European AI-powered cybersecurity solutions.</blockquote>
+        <p class="evidence-source">European AI Office · 日期未確認</p></details>
+        <a class="story-source" href="https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity" title="European AI Office" target="_blank" rel="noopener noreferrer"><span>European AI Office</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><span>日期未確認</span></span>
       </footer>
     </article></div></section></main>
 <footer class="paper-footer"><a href="#latest">回到本期 ↑</a></footer></div></body></html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; font-src data:; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer"><meta name="description" content="每兩天精選 AI 技術、Agent、RAG、資安與治理資訊，附可查證來源。">
+<title>AI Tech Observer｜2026.12.13</title><link rel="stylesheet" href="../../assets/style.css"><script defer src="../../assets/app.js"></script></head>
+<body><a class="skip-link" href="#latest">跳到本期文章</a><div class="paper"><header class="masthead">
+<h1 lang="en"><a href="../../index.html">AI Tech Observer</a></h1></header>
+<nav class="nav" aria-label="主要導覽"><a href="../../index.html">本期精選</a><a href="../../releases/index.html">模型發布</a><a href="../../archive/index.html">歷期報紙</a></nav>
+<main><section id="latest" aria-labelledby="latest-title" tabindex="-1"><header class="section-heading reading-heading issue-heading"><h2 id="latest-title">本期精選</h2>
+<p class="reading-meta"><time datetime="2026-12-12T19:42:07.333044+00:00"><span class="meta-full">2026.12.13 03:42（台北）</span><span class="meta-short">12.13</span></time> · 3 則 · AI 核對<span class="meta-coverage"> · 蒐集 03:34–03:40 · 回查 7 天</span></p></header>
+<details class="coverage-notes"><summary>蒐集與來源</summary>
+<p>期刊時間 2026.12.13 03:42（台北）</p>
+<p>蒐集 2026.12.13 03:34 至 2026.12.13 03:40 · 回查 7 天</p><ul><li>數發部 · AI 產品與系統評測中心：failed</li><li>Australia AI Safety Institute：failed</li><li>Korea AI Safety Institute：failed</li></ul>
+<search class="source-search" hidden><label for="source-query">搜尋本期來源</label>
+<input id="source-query" type="search" placeholder="來源名稱或文章標題" spellcheck="false" autocorrect="off" autocapitalize="none" enterkeyhint="search">
+<p id="source-search-status" role="status"></p></search>
+<ul id="source-index" class="source-index"><li data-original-title="Patcher: Post-Hoc Patching of Backdoored Large Language Models"><a href="#story-bedcccbc04ae7bb19096">Patcher：以梯度顯著性定位模型後門觸發詞</a><span>arXiv cs.IR</span></li><li data-original-title="AI Might Be Flooding State Court Houses, but Proving It Is Another Matter | Stanford HAI"><a href="#story-5b496d076125146696ff">史丹佛研究：法律文件中的 AI 偵測結果易受模型設定影響</a><span>Stanford HAI · Policy &amp; Governance</span></li><li data-original-title="Commission launches challenge on AI-powered cybersecurity"><a href="#story-41b77c44db9aeaff0a3b">歐盟啟動 AI 資安挑戰，推動擴大相關解決方案</a><span>European AI Office</span></li></ul></details>
+<div class="stories"><article class="story lead-story" id="story-bedcccbc04ae7bb19096">
+      <div class="story-kicker"><span>AI 資安</span><span class="tag essential">本期必讀</span></div>
+      <h3>Patcher：以梯度顯著性定位模型後門觸發詞</h3><p class="original-title" lang="en">Patcher: Post-Hoc Patching of Backdoored Large Language Models</p>
+      <div class="claim-text"><p>作者提出以回應條件式梯度顯著性分數定位後門觸發詞。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：若能從單一失敗案例著手定位後門，可能降低部署模型事後排查的門檻；目前摘要只支持其定位方法，不能據此判定防禦成效。</p></aside>
+      <p class="takeaway" lang="en">Patcher proposes using response-conditioned gradient saliency to localize backdoor triggers.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>僅閱讀預印本摘要；所述方法尚非獨立驗證結果，本文不延伸推論其修補效果。</p><p class="evidence-label">僅閱讀摘要 · 預印本・審查狀態未確認</p><blockquote cite="https://arxiv.org/abs/2606.02995">it localizes backdoor triggers by computing response-conditioned gradient-based</blockquote>
+        <p class="evidence-source">arXiv cs.IR · 2026.12.12</p></details>
+        <a class="story-source" href="https://arxiv.org/abs/2606.02995" title="arXiv cs.IR" target="_blank" rel="noopener noreferrer"><span>arXiv cs.IR</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-12T05:00:00+00:00">2026.12.12</time></span>
+      </footer>
+    </article><article class="story lead-story" id="story-5b496d076125146696ff">
+      <div class="story-kicker"><span>AI 治理</span><span class="tag essential">本期必讀</span><span class="tag follow">後續追蹤</span></div>
+      <h3>史丹佛研究：法律文件中的 AI 偵測結果易受模型設定影響</h3><p class="original-title" lang="en">AI Might Be Flooding State Court Houses, but Proving It Is Another Matter | Stanford HAI</p>
+      <div class="claim-text"><p>研究指出，AI 偵測器的結果可能高度敏感於模型設定。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：若偵測結果會隨設定大幅變動，將其直接當成法律程序中的 AI 使用證據可能不可靠；應審慎解讀並交代設定。</p></aside>
+      <p class="takeaway" lang="en">The study highlights how detector estimates can vary with modeling choices in legal filings.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>依史丹佛文章摘要，研究範圍涉及美國州法院文件；提供的片段未交代完整樣本與設定細節，也不宜據此推論 AI 使用造成特定結果。</p><p class="evidence-label">已擷取網頁文字 · 第一手資料</p><blockquote cite="https://hai.stanford.edu/news/ai-might-be-flooding-state-court-houses-but-proving-it-is-another-matter">, and (2) can be highly sensitive to modeling choices.</blockquote>
+        <p class="evidence-source">Stanford HAI · Policy &amp; Governance · 日期未確認</p></details>
+        <a class="story-source" href="https://hai.stanford.edu/news/ai-might-be-flooding-state-court-houses-but-proving-it-is-another-matter" title="Stanford HAI · Policy &amp; Governance" target="_blank" rel="noopener noreferrer"><span>Stanford HAI · Policy &amp; Governance</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><span>日期未確認</span></span>
+      </footer>
+    </article><article class="story lead-story" id="story-41b77c44db9aeaff0a3b">
+      <div class="story-kicker"><span>AI 資安</span><span class="tag essential">本期必讀</span></div>
+      <h3>歐盟啟動 AI 資安挑戰，推動擴大相關解決方案</h3><p class="original-title" lang="en">Commission launches challenge on AI-powered cybersecurity</p>
+      <div class="claim-text"><p>歐盟執委會宣布啟動挑戰賽，目標是擴大歐洲 AI 資安解決方案。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：以競賽推動 AI 輔助資安解決方案，有望促進技術從研發走向實務應用；公告尚不足以判斷後續落地成效。</p></aside>
+      <p class="takeaway" lang="en">The European Commission has launched a challenge to scale AI-powered cybersecurity solutions.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>僅依歐盟公告片段整理；未提供競賽時程、評選細節或得獎方案，故不推測執行方式與成果。</p><p class="evidence-label">已擷取網頁文字 · 第一手資料</p><blockquote cite="https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity">Challenge to help scale European AI-powered cybersecurity solutions.</blockquote>
+        <p class="evidence-source">European AI Office · 日期未確認</p></details>
+        <a class="story-source" href="https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity" title="European AI Office" target="_blank" rel="noopener noreferrer"><span>European AI Office</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><span>日期未確認</span></span>
+      </footer>
+    </article></div></section></main>
+<footer class="paper-footer"><a href="#latest">回到本期 ↑</a></footer></div></body></html>
