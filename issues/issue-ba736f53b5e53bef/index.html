@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; font-src data:; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer"><meta name="description" content="每兩天精選 AI 技術、Agent、RAG、資安與治理資訊，附可查證來源。">
+<title>AI Tech Observer｜2026.12.24</title><link rel="stylesheet" href="../../assets/style.css"><script defer src="../../assets/app.js"></script></head>
+<body><a class="skip-link" href="#latest">跳到本期文章</a><div class="paper"><header class="masthead">
+<h1 lang="en"><a href="../../index.html">AI Tech Observer</a></h1></header>
+<nav class="nav" aria-label="主要導覽"><a href="../../index.html">本期精選</a><a href="../../releases/index.html">模型發布</a><a href="../../archive/index.html">歷期報紙</a></nav>
+<main><section id="latest" aria-labelledby="latest-title" tabindex="-1"><header class="section-heading reading-heading issue-heading"><h2 id="latest-title">本期精選</h2>
+<p class="reading-meta"><time datetime="2026-12-24T00:23:34.848403+00:00"><span class="meta-full">2026.12.24 08:23（台北）</span><span class="meta-short">12.24</span></time> · 7 則 · AI 核對<span class="meta-coverage"> · 蒐集 08:16–08:21 · 回查 7 天</span></p></header>
+<details class="coverage-notes"><summary>蒐集與來源</summary>
+<p>期刊時間 2026.12.24 08:23（台北）</p>
+<p>蒐集 2026.12.24 08:16 至 2026.12.24 08:21 · 回查 7 天</p><ul><li>數發部 · AI 產品與系統評測中心：failed</li><li>Australia AI Safety Institute：failed</li><li>Korea AI Safety Institute：failed</li></ul>
+<search class="source-search" hidden><label for="source-query">搜尋本期來源</label>
+<input id="source-query" type="search" placeholder="來源名稱或文章標題" spellcheck="false" autocorrect="off" autocapitalize="none" enterkeyhint="search">
+<p id="source-search-status" role="status"></p></search>
+<ul id="source-index" class="source-index"><li data-original-title="Google Agent Development Kit · v1.40.0"><a href="#story-04f365e3534c7676b173">Google ADK 1.40.0 加強代理設定與工具安全</a><span>Google Agent Development Kit</span></li><li data-original-title="臺灣保險大語言模型專案正式啟動，30多家保險業者聯手，明年底釋出第一版InsurLLM"><a href="#story-4f5c099d2bb5f80d87a0">臺灣保險大語言模型 InsurLLM 專案啟動</a><span>iThome</span></li><li data-original-title="Do LLMs Fail for the Same Reason? Diagnosing Reasoning Weaknesses Through Physics"><a href="#story-6d27979a3aea689d7937">PACE 研究：模型解題錯誤未必會穩定重現</a><span>arXiv cs.CL</span></li><li data-original-title="TEA: Trusted Evaluation through Attestation for Verifiable Distributed Speech Model Benchmarking"><a href="#story-c4a2f05192e74eda1b10">TEA 以遠端證明提升語音模型基準測試的可驗證性</a><span>arXiv cs.CR</span></li><li data-original-title="Gemini Enterprise Agent Platform · December 18, 2026"><a href="#story-66d7b37c753b561ffa7e">Google Cloud 預覽 CEL 語意治理政策</a><span>Gemini Enterprise Agent Platform</span></li><li data-original-title="Build agentic workflows for in-house legal teams with AWS Quick and Harvey"><a href="#story-3be9851aa425f46b660e">AWS Quick 串接 Harvey，支援企業法務代理工作流程</a><span>AWS Machine Learning Blog</span></li><li data-original-title="What if your data analytics agent can learn in between requests?"><a href="#story-c0c57f6011b7b19bfe73">GitHub 分享 Qubot 的兩套自動化學習迴圈</a><span>GitHub Blog · AI &amp; ML</span></li></ul></details>
+<div class="stories"><article class="story lead-story" id="story-04f365e3534c7676b173">
+      <div class="story-kicker"><span>Agent 與開發</span><span class="tag essential">本期必讀</span></div>
+      <h3>Google ADK 1.40.0 加強代理設定與工具安全</h3><p class="original-title" lang="en">Google Agent Development Kit · v1.40.0</p>
+      <div class="claim-text"><p>版本說明列出代理設定安全加固，包括封鎖 YAML／ruamel 反序列化進入點。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：【推論】這類框架層的安全加固可降低代理設定與工具整合帶來的風險，對採用 ADK 的開發者具直接參考價值。</p></aside>
+      <p class="takeaway" lang="en">Google ADK 1.40.0 lists multiple security hardening changes for agent configurations and tools.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>依據官方版本說明片段；未提供修補前後的安全測試結果或影響範圍。</p><p class="evidence-label">僅閱讀 Feed 摘錄 · 第一手資料</p><blockquote cite="https://github.com/google/adk-python/releases/tag/v1.40.0">Security Hardening * **agents:** block `yaml` / `ruamel` deserialization entry</blockquote>
+        <p class="evidence-source">Google Agent Development Kit · 2026.12.18</p></details>
+        <a class="story-source" href="https://github.com/google/adk-python/releases/tag/v1.40.0" title="Google Agent Development Kit" target="_blank" rel="noopener noreferrer"><span>Google Agent Development Kit</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-18T01:52:40+00:00">2026.12.18</time></span>
+      </footer>
+    </article><article class="story lead-story" id="story-4f5c099d2bb5f80d87a0">
+      <div class="story-kicker"><span>模型與產品</span><span class="tag essential">本期必讀</span></div>
+      <h3>臺灣保險大語言模型 InsurLLM 專案啟動</h3><p class="original-title" lang="zh-TW">臺灣保險大語言模型專案正式啟動，30多家保險業者聯手，明年底釋出第一版InsurLLM</p>
+      <div class="claim-text"><p>報導指出，InsurLLM 專案已啟動，由國泰人壽召集並有 30 多家保險業者參與。</p><p>專案規劃用一年訓練具臺灣金融保險專業知識的語言模型。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：【推論】多家業者共同建置保險領域模型，是臺灣金融業共用 AI 基礎建設的具體案例；後續成效仍須等待評測與實際應用。</p></aside>
+      <p class="takeaway" lang="en">Taiwan’s InsurLLM project brings insurers together to develop a domain-focused language model.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>來源為 iThome 報導片段，內容是專案啟動與規劃，尚無模型成果或獨立評估。</p><p class="evidence-label">已擷取網頁文字 · 二手報導</p><blockquote cite="https://www.ithome.com.tw/news/181629">由國泰人壽擔任召集單位，聯手30多家保險業者，計畫用一年時</blockquote><blockquote cite="https://www.ithome.com.tw/news/181629">間，訓練出一款具備臺灣金融保險專業知識的大語言模型。</blockquote>
+        <p class="evidence-source">iThome · 日期未確認</p></details>
+        <a class="story-source" href="https://www.ithome.com.tw/news/181629" title="iThome" target="_blank" rel="noopener noreferrer"><span>iThome</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><span>日期未確認</span></span>
+      </footer>
+    </article><article class="story lead-story" id="story-6d27979a3aea689d7937">
+      <div class="story-kicker"><span>模型與產品</span><span class="tag essential">本期必讀</span></div>
+      <h3>PACE 研究：模型解題錯誤未必會穩定重現</h3><p class="original-title" lang="en">Do LLMs Fail for the Same Reason? Diagnosing Reasoning Weaknesses Through Physics</p>
+      <div class="claim-text"><p>研究摘要報告，在原子物理評估中，模型至少一次答錯探測題後，原始錯誤只有 56.4% 的案例會完整重現。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：【推論】若評估只依賴單次作答，可能無法掌握模型錯誤是否穩定；這項發現值得納入推理能力測試設計。</p></aside>
+      <p class="takeaway" lang="en">PACE studies whether language-model reasoning errors recur across repeated evaluations.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>預印本摘要中的原子物理評估結果；不能據此推廣至所有模型或任務。</p><p class="evidence-label">僅閱讀摘要 · 預印本・審查狀態未確認</p><blockquote cite="https://arxiv.org/abs/2612.36769">fully recurs in only 56.4% of cases.</blockquote>
+        <p class="evidence-source">arXiv cs.CL · 2026.12.23</p></details>
+        <a class="story-source" href="https://arxiv.org/abs/2612.36769" title="arXiv cs.CL" target="_blank" rel="noopener noreferrer"><span>arXiv cs.CL</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-23T05:00:00+00:00">2026.12.23</time></span>
+      </footer>
+    </article><article class="story " id="story-c4a2f05192e74eda1b10">
+      <div class="story-kicker"><span>研究與實作</span></div>
+      <h3>TEA 以遠端證明提升語音模型基準測試的可驗證性</h3><p class="original-title" lang="en">TEA: Trusted Evaluation through Attestation for Verifiable Distributed Speech Model Benchmarking</p>
+      <div class="claim-text"><p>作者摘要稱，Whisper tiny.en 原型可偵測未授權變更，執行時間開銷為 17.68%。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：【推論】可驗證的執行紀錄有助於提升分散式基準測試的可信度，但實際效用仍取決於更廣泛的模型與環境測試。</p></aside>
+      <p class="takeaway" lang="en">TEA proposes attested execution provenance for distributed speech-model benchmarking.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>預印本摘要以 Whisper tiny.en 原型為主；報告的 17.68% 執行時間開銷不代表其他模型或部署環境。</p><p class="evidence-label">僅閱讀摘要 · 預印本・審查狀態未確認</p><blockquote cite="https://arxiv.org/abs/2612.37299">detection of unauthorized changes and a 17.68% runtime overhead</blockquote>
+        <p class="evidence-source">arXiv cs.CR · 2026.12.23</p></details>
+        <a class="story-source" href="https://arxiv.org/abs/2612.37299" title="arXiv cs.CR" target="_blank" rel="noopener noreferrer"><span>arXiv cs.CR</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-23T05:00:00+00:00">2026.12.23</time></span>
+      </footer>
+    </article><article class="story " id="story-66d7b37c753b561ffa7e">
+      <div class="story-kicker"><span>Agent 與開發</span></div>
+      <h3>Google Cloud 預覽 CEL 語意治理政策</h3><p class="original-title" lang="en">Gemini Enterprise Agent Platform · December 18, 2026</p>
+      <div class="claim-text"><p>Google Cloud 公告 CEL 語意治理政策已開放預覽。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：【推論】把治理規則以 CEL 表達，可為代理工具呼叫提供較明確的政策管理選項；目前仍是預覽功能。</p></aside>
+      <p class="takeaway" lang="en">Google Cloud announced preview availability for CEL policies for semantic governance.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>依據官方版本說明片段，僅能確認功能進入預覽，未提供使用案例或治理成效評估。</p><p class="evidence-label">僅閱讀 Feed 摘錄 · 發布者主張</p><blockquote cite="https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_18_2026">policies for semantic governance are available in Preview .</blockquote>
+        <p class="evidence-source">Gemini Enterprise Agent Platform · 2026-12-18</p></details>
+        <a class="story-source" href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_18_2026" title="Gemini Enterprise Agent Platform" target="_blank" rel="noopener noreferrer"><span>Gemini Enterprise Agent Platform</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-18">2026-12-18</time></span>
+      </footer>
+    </article><article class="story " id="story-3be9851aa425f46b660e">
+      <div class="story-kicker"><span>Agent 與開發</span></div>
+      <h3>AWS Quick 串接 Harvey，支援企業法務代理工作流程</h3><p class="original-title" lang="en">Build agentic workflows for in-house legal teams with AWS Quick and Harvey</p>
+      <div class="claim-text"><p>文章說明，Model Context Protocol（MCP）連接 AWS Quick 的代理工作區與 Harvey 的法律知識及文件分析。</p><p>文章指出，連接器使用 Harvey MCP server，且該伺服器處於 early access。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：【推論】這項整合展示代理工作區、法律分析與工具介面如何組成法務流程；實際適用性仍需由使用者檢視引用與輸出。</p></aside>
+      <p class="takeaway" lang="en">AWS Quick and Harvey describe a connector-based workflow for in-house legal teams.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>AWS 與 Harvey 合著的產品文章；連接器與伺服器的可用狀態依文章所述，未提供獨立成效驗證。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/">Model Context Protocol (MCP) connects them.</blockquote><blockquote cite="https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/">is in early access.</blockquote>
+        <p class="evidence-source">AWS Machine Learning Blog · 2026.12.23</p></details>
+        <a class="story-source" href="https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/" title="AWS Machine Learning Blog" target="_blank" rel="noopener noreferrer"><span>AWS Machine Learning Blog</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-22T19:38:45+00:00">2026.12.23</time></span>
+      </footer>
+    </article><article class="story " id="story-c0c57f6011b7b19bfe73">
+      <div class="story-kicker"><span>Agent 與開發</span></div>
+      <h3>GitHub 分享 Qubot 的兩套自動化學習迴圈</h3><p class="original-title" lang="en">What if your data analytics agent can learn in between requests?</p>
+      <div class="claim-text"><p>GitHub 文章介紹為 Qubot 建置兩套自動化學習迴圈。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：【推論】在使用者請求之外整理可重用經驗，提供一種改善資料分析代理的工程方向；是否能提升效能仍需看更完整的實測資料。</p></aside>
+      <p class="takeaway" lang="en">GitHub describes two automated learning loops for its internal analytics agent, Qubot.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>GitHub 分享的是內部代理 Qubot 的實作經驗；所提供片段未包含學習迴圈成效的完整數據。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/">So we built two automated learning loops that</blockquote>
+        <p class="evidence-source">GitHub Blog · AI &amp; ML · 2026.12.23</p></details>
+        <a class="story-source" href="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/" title="GitHub Blog · AI &amp; ML" target="_blank" rel="noopener noreferrer"><span>GitHub Blog · AI &amp; ML</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-22T16:00:00+00:00">2026.12.23</time></span>
+      </footer>
+    </article></div></section></main>
+<footer class="paper-footer"><a href="#latest">回到本期 ↑</a></footer></div></body></html>
