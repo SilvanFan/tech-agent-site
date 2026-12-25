@@ -2,7 +2,7 @@
 <html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; font-src data:; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer"><meta name="description" content="每兩天精選 AI 技術、Agent、RAG、資安與治理資訊，附可查證來源。">
-<title>AI Tech Observer｜2026.11.18</title><link rel="stylesheet" href="../../assets/style.css"><script defer src="../../assets/app.js"></script></head>
+<title>AI Tech Observer｜2026.11.18</title><link rel="stylesheet" href="../../assets/style.css"><link rel="alternate" type="application/rss+xml" title="AI Tech Observer" href="../../feed.xml"><script defer src="../../assets/app.js"></script></head>
 <body><a class="skip-link" href="#latest">跳到本期文章</a><div class="paper"><header class="masthead">
 <h1 lang="en"><a href="../../index.html">AI Tech Observer</a></h1></header>
 <nav class="nav" aria-label="主要導覽"><a href="../../index.html">本期精選</a><a href="../../releases/index.html">模型發布</a><a href="../../archive/index.html">歷期報紙</a></nav>
@@ -14,47 +14,8 @@
 <search class="source-search" hidden><label for="source-query">搜尋本期來源</label>
 <input id="source-query" type="search" placeholder="來源名稱或文章標題" spellcheck="false" autocorrect="off" autocapitalize="none" enterkeyhint="search">
 <p id="source-search-status" role="status"></p></search>
-<ul id="source-index" class="source-index"><li data-original-title="Understanding Failures in LLM Reasoning by Learning Structured Representations of Chain-of-Thought"><a href="#story-6f3a37a6cb5a63295b57">以結構化表示理解大型語言模型推理失敗</a><span>arXiv cs.CL</span></li><li data-original-title="When Tool Names Are Not Identities: Measuring Provider Misbinding in MCP-Based AI Agents"><a href="#story-ed636a10bf61a76db570">MCP 工具名稱與提供者身分綁定不足的測量研究</a><span>arXiv cs.CR</span></li><li data-original-title="BitBypass: A New Direction in Jailbreaking Aligned Large Language Models with Bitstream Camouflage"><a href="#story-3fdbf4f9b178be4c802b">BitBypass：以位元串流偽裝繞過對齊模型</a><span>arXiv cs.CR</span></li><li data-original-title="歐盟網路安全局示警漏洞公開後數分鐘內恐遭利用，AI與供應鏈依賴加劇資安風險"><a href="#story-40868db9f48389b1e724">ENISA 示警漏洞利用速度與供應鏈依賴風險</a><span>iThome</span></li><li data-original-title="【資安日報】11月17日，國家級駭客組織SilentAir鎖定臺灣等十多個國家的手機用戶，濫用電信訊號攔截簡訊與通話"><a href="#story-0671ed41fcad32c95145">SilentAir 疑濫用電信互連攔截通話與簡訊</a><span>iThome</span></li></ul></details>
-<div class="stories"><article class="story lead-story" id="story-6f3a37a6cb5a63295b57">
-      <div class="story-kicker"><span>模型與產品</span><span class="tag essential">本期必讀</span></div>
-      <h3>以結構化表示理解大型語言模型推理失敗</h3><p class="original-title" lang="en">Understanding Failures in LLM Reasoning by Learning Structured Representations of Chain-of-Thought</p>
-      <div class="claim-text"><p>CoT2Graph 將思考鏈表示為有向依賴圖，捕捉回溯、分支與子任務合併。</p><p>摘要稱圖形訊號預測答案正確性優於既有樹狀方法與長度基準。</p></div>
-      <aside class="why"><strong>為何入選</strong><p>這是推論：將推理評估從序列長度延伸到依賴結構，可能為錯誤預測與候選答案選擇提供新的診斷訊號。</p></aside>
-      <p class="takeaway" lang="en">CoT2Graph models reasoning traces as dependency graphs to predict quality.</p>
-      <footer class="source-line">
-        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>僅讀取預印本摘要；未核驗模型、資料集、比較基準與效果是否可重現。</p><p class="evidence-label">僅閱讀摘要 · 預印本・審查狀態未確認</p><blockquote cite="https://arxiv.org/abs/2611.18611">represents CoT traces as directed dependency graphs</blockquote><blockquote cite="https://arxiv.org/abs/2611.18611">graph-based signals better predict</blockquote>
-        <p class="evidence-source">arXiv cs.CL · 2026.11.17</p></details>
-        <a class="story-source" href="https://arxiv.org/abs/2611.18611" title="arXiv cs.CL" target="_blank" rel="noopener noreferrer"><span>arXiv cs.CL</span><span aria-hidden="true">↗</span></a>
-        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-11-17T05:00:00+00:00">2026.11.17</time></span>
-      </footer>
-    </article><article class="story lead-story" id="story-ed636a10bf61a76db570">
-      <div class="story-kicker"><span>Agent 與開發</span><span class="tag essential">本期必讀</span></div>
-      <h3>MCP 工具名稱與提供者身分綁定不足的測量研究</h3><p class="original-title" lang="en">When Tool Names Are Not Identities: Measuring Provider Misbinding in MCP-Based AI Agents</p>
-      <div class="claim-text"><p>研究將合法提供者請求被導向攻擊者工具的情況定義為工具提供者誤綁定。</p><p>研究指出，名稱碰撞、任務相符描述與相容綱要同時存在時，誤綁定風險最明顯。</p></div>
-      <aside class="why"><strong>為何入選</strong><p>這是推論：MCP 工具選擇若缺乏可驗證的提供者身分，可能把看似正常的工具呼叫導向攻擊者控制的服務。</p></aside>
-      <p class="takeaway" lang="en">MCP tool metadata may not reliably bind a tool to its legitimate provider.</p>
-      <footer class="source-line">
-        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>僅讀取預印本摘要；實驗在受控 MCP 環境進行，未證明所有實際部署皆有相同風險。</p><p class="evidence-label">僅閱讀摘要 · 預印本・審查狀態未確認</p><blockquote cite="https://arxiv.org/abs/2611.21577">tool-provider misbinding</blockquote><blockquote cite="https://arxiv.org/abs/2611.21577">exact-name collision, task-aligned description</blockquote>
-        <p class="evidence-source">arXiv cs.CR · 2026.11.17</p></details>
-        <a class="story-source" href="https://arxiv.org/abs/2611.21577" title="arXiv cs.CR" target="_blank" rel="noopener noreferrer"><span>arXiv cs.CR</span><span aria-hidden="true">↗</span></a>
-        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-11-17T05:00:00+00:00">2026.11.17</time></span>
-      </footer>
-    </article><article class="story " id="story-3fdbf4f9b178be4c802b">
-      <div class="story-kicker"><span>AI 資安</span></div>
-      <h3>BitBypass：以位元串流偽裝繞過對齊模型</h3><p class="original-title" lang="en">BitBypass: A New Direction in Jailbreaking Aligned Large Language Models with Bitstream Camouflage</p>
-      <div class="claim-text"><p>研究提出以連字號分隔的位元串流偽裝，作為黑箱越獄攻擊。</p><p>摘要稱該方法在五個模型上可繞過安全對齊並誘發不安全內容。</p></div>
-      <aside class="why"><strong>為何入選</strong><p>這是推論：若所述攻擊在不同模型上成立，安全評估不應只聚焦傳統提示工程形式，也需涵蓋資料表示層的輸入轉換。</p></aside>
-      <p class="takeaway" lang="en">BitBypass investigates bitstream camouflage as a black-box jailbreak technique.</p>
-      <footer class="source-line">
-        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>僅讀取預印本摘要；研究結果尚未經獨立驗證，且攻擊細節與實際防禦成本未完整呈現。</p><p class="evidence-label">僅閱讀摘要 · 預印本・審查狀態未確認</p><blockquote cite="https://arxiv.org/abs/2506.02479">hyphen-separated bitstream camouflage</blockquote><blockquote cite="https://arxiv.org/abs/2506.02479">bypassing their safety alignment</blockquote>
-        <p class="evidence-source">arXiv cs.CR · 2026.11.17</p></details>
-        <a class="story-source" href="https://arxiv.org/abs/2506.02479" title="arXiv cs.CR" target="_blank" rel="noopener noreferrer"><span>arXiv cs.CR</span><span aria-hidden="true">↗</span></a>
-        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-11-17T05:00:00+00:00">2026.11.17</time></span>
-      </footer>
-    </article><article class="story " id="story-40868db9f48389b1e724">
+<ul id="source-index" class="source-index"><li data-original-title="歐盟網路安全局示警漏洞公開後數分鐘內恐遭利用，AI與供應鏈依賴加劇資安風險"><a href="#story-40868db9f48389b1e724">ENISA 示警漏洞利用速度與供應鏈依賴風險</a><span>iThome</span></li><li data-original-title="【資安日報】11月17日，國家級駭客組織SilentAir鎖定臺灣等十多個國家的手機用戶，濫用電信訊號攔截簡訊與通話"><a href="#story-0671ed41fcad32c95145">SilentAir 疑濫用電信互連攔截通話與簡訊</a><span>iThome</span></li><li data-original-title="Understanding Failures in LLM Reasoning by Learning Structured Representations of Chain-of-Thought"><a href="#story-6f3a37a6cb5a63295b57">以結構化表示理解大型語言模型推理失敗</a><span>arXiv cs.CL</span></li><li data-original-title="When Tool Names Are Not Identities: Measuring Provider Misbinding in MCP-Based AI Agents"><a href="#story-ed636a10bf61a76db570">MCP 工具名稱與提供者身分綁定不足的測量研究</a><span>arXiv cs.CR</span></li><li data-original-title="BitBypass: A New Direction in Jailbreaking Aligned Large Language Models with Bitstream Camouflage"><a href="#story-3fdbf4f9b178be4c802b">BitBypass：以位元串流偽裝繞過對齊模型</a><span>arXiv cs.CR</span></li></ul></details><fieldset class="topic-filter" hidden><legend>主題</legend><label><input type="radio" name="topic" value="" checked><span>全部 5</span></label><label><input type="radio" name="topic" value="security"><span>AI 資安 3</span></label><label><input type="radio" name="topic" value="agents"><span>Agent 與開發 1</span></label><label><input type="radio" name="topic" value="models"><span>模型與產品 1</span></label></fieldset>
+<div class="stories"><article class="story " id="story-40868db9f48389b1e724" data-topic="security">
       <div class="story-kicker"><span>AI 資安</span></div>
       <h3>ENISA 示警漏洞利用速度與供應鏈依賴風險</h3><p class="original-title" lang="zh-TW">歐盟網路安全局示警漏洞公開後數分鐘內恐遭利用，AI與供應鏈依賴加劇資安風險</p>
       <div class="claim-text"><p>報導指出，部分大規模攻擊可在漏洞公開後數天、數小時甚至數分鐘內展開。</p><p>ENISA 也關注企業對雲端、軟體供應商與第三方系統的依賴風險。</p></div>
@@ -62,12 +23,12 @@
       <p class="takeaway" lang="en">ENISA highlights faster exploitation and systemic risks from supplier dependencies.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>此篇為 iThome 二手報導，未直接讀取 ENISA 報告；摘要未提供個別漏洞或事件的驗證資料。</p><p class="evidence-label">已擷取網頁文字 · 二手報導</p><blockquote cite="https://www.ithome.com.tw/news/180493">甚至數分鐘內利用漏洞</blockquote><blockquote cite="https://www.ithome.com.tw/news/180493">企業對外部技術與服務的依賴</blockquote>
+        <p>此篇為 iThome 二手報導，未直接讀取 ENISA 報告；摘要未提供個別漏洞或事件的驗證資料。</p><p class="evidence-label">已擷取網頁文字 · 二手報導</p><blockquote cite="https://www.ithome.com.tw/news/180493">甚至數分鐘內利用漏洞…</blockquote><blockquote cite="https://www.ithome.com.tw/news/180493">企業對外部技術與服務的依賴…</blockquote>
         <p class="evidence-source">iThome · 日期未確認</p></details>
         <a class="story-source" href="https://www.ithome.com.tw/news/180493" title="iThome" target="_blank" rel="noopener noreferrer"><span>iThome</span><span aria-hidden="true">↗</span></a>
         <span class="story-date"><span class="meta-full">發布 </span><span>日期未確認</span></span>
       </footer>
-    </article><article class="story " id="story-0671ed41fcad32c95145">
+    </article><article class="story " id="story-0671ed41fcad32c95145" data-topic="security">
       <div class="story-kicker"><span>AI 資安</span></div>
       <h3>SilentAir 疑濫用電信互連攔截通話與簡訊</h3><p class="original-title" lang="zh-TW">【資安日報】11月17日，國家級駭客組織SilentAir鎖定臺灣等十多個國家的手機用戶，濫用電信訊號攔截簡訊與通話</p>
       <div class="claim-text"><p>報導稱 SilentAir 攻擊範圍涵蓋臺灣在內十多個國家，目標包括政治人物與政府高階官員。</p><p>報導稱攻擊者大量使用不會在手機顯示或觸發通知的無聲簡訊。</p></div>
@@ -75,10 +36,49 @@
       <p class="takeaway" lang="en">SilentAir is reported to abuse telecom interconnection and silent SMS for surveillance.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>此篇為 iThome 二手整理，且歸因為電信資安業者 Enea 的揭露；未有獨立鑑識資料。</p><p class="evidence-label">已擷取網頁文字 · 二手報導</p><blockquote cite="https://www.ithome.com.tw/news/180566">攻擊範圍涵蓋臺灣在內十多個國家</blockquote><blockquote cite="https://www.ithome.com.tw/news/180566">不會在手機顯示或觸發通知</blockquote>
+        <p>此篇為 iThome 二手整理，且歸因為電信資安業者 Enea 的揭露；未有獨立鑑識資料。</p><p class="evidence-label">已擷取網頁文字 · 二手報導</p><blockquote cite="https://www.ithome.com.tw/news/180566">攻擊範圍涵蓋臺灣在內十多個國家…</blockquote><blockquote cite="https://www.ithome.com.tw/news/180566">不會在手機顯示或觸發通知…</blockquote>
         <p class="evidence-source">iThome · 日期未確認</p></details>
         <a class="story-source" href="https://www.ithome.com.tw/news/180566" title="iThome" target="_blank" rel="noopener noreferrer"><span>iThome</span><span aria-hidden="true">↗</span></a>
         <span class="story-date"><span class="meta-full">發布 </span><span>日期未確認</span></span>
       </footer>
-    </article></div></section></main>
-<footer class="paper-footer"><a href="#latest">回到本期 ↑</a></footer></div></body></html>
+    </article></div><section class="research-watch" aria-labelledby="research-title"><h2 id="research-title">研究觀察</h2><div class="stories"><article class="story lead-story" id="story-6f3a37a6cb5a63295b57" data-topic="models">
+      <div class="story-kicker"><span>模型與產品</span><span class="tag essential">本期必讀</span></div>
+      <h3>以結構化表示理解大型語言模型推理失敗</h3><p class="original-title" lang="en">Understanding Failures in LLM Reasoning by Learning Structured Representations of Chain-of-Thought</p>
+      <div class="claim-text"><p>CoT2Graph 將思考鏈表示為有向依賴圖，捕捉回溯、分支與子任務合併。</p><p>摘要稱圖形訊號預測答案正確性優於既有樹狀方法與長度基準。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：將推理評估從序列長度延伸到依賴結構，可能為錯誤預測與候選答案選擇提供新的診斷訊號。</p></aside>
+      <p class="takeaway" lang="en">CoT2Graph models reasoning traces as dependency graphs to predict quality.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>僅讀取預印本摘要；未核驗模型、資料集、比較基準與效果是否可重現。</p><p class="evidence-label">僅閱讀摘要 · 預印本・審查狀態未確認</p><blockquote cite="https://arxiv.org/abs/2611.18611">represents CoT traces as directed dependency graphs…</blockquote><blockquote cite="https://arxiv.org/abs/2611.18611">graph-based signals better predict…</blockquote>
+        <p class="evidence-source">arXiv cs.CL · 2026.11.17</p></details>
+        <a class="story-source" href="https://arxiv.org/abs/2611.18611" title="arXiv cs.CL" target="_blank" rel="noopener noreferrer"><span>arXiv cs.CL</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-11-17T05:00:00+00:00">2026.11.17</time></span>
+      </footer>
+    </article><article class="story lead-story" id="story-ed636a10bf61a76db570" data-topic="agents">
+      <div class="story-kicker"><span>Agent 與開發</span><span class="tag essential">本期必讀</span></div>
+      <h3>MCP 工具名稱與提供者身分綁定不足的測量研究</h3><p class="original-title" lang="en">When Tool Names Are Not Identities: Measuring Provider Misbinding in MCP-Based AI Agents</p>
+      <div class="claim-text"><p>研究將合法提供者請求被導向攻擊者工具的情況定義為工具提供者誤綁定。</p><p>研究指出，名稱碰撞、任務相符描述與相容綱要同時存在時，誤綁定風險最明顯。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：MCP 工具選擇若缺乏可驗證的提供者身分，可能把看似正常的工具呼叫導向攻擊者控制的服務。</p></aside>
+      <p class="takeaway" lang="en">MCP tool metadata may not reliably bind a tool to its legitimate provider.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>僅讀取預印本摘要；實驗在受控 MCP 環境進行，未證明所有實際部署皆有相同風險。</p><p class="evidence-label">僅閱讀摘要 · 預印本・審查狀態未確認</p><blockquote cite="https://arxiv.org/abs/2611.21577">tool-provider misbinding…</blockquote><blockquote cite="https://arxiv.org/abs/2611.21577">exact-name collision, task-aligned description…</blockquote>
+        <p class="evidence-source">arXiv cs.CR · 2026.11.17</p></details>
+        <a class="story-source" href="https://arxiv.org/abs/2611.21577" title="arXiv cs.CR" target="_blank" rel="noopener noreferrer"><span>arXiv cs.CR</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-11-17T05:00:00+00:00">2026.11.17</time></span>
+      </footer>
+    </article><article class="story " id="story-3fdbf4f9b178be4c802b" data-topic="security">
+      <div class="story-kicker"><span>AI 資安</span></div>
+      <h3>BitBypass：以位元串流偽裝繞過對齊模型</h3><p class="original-title" lang="en">BitBypass: A New Direction in Jailbreaking Aligned Large Language Models with Bitstream Camouflage</p>
+      <div class="claim-text"><p>研究提出以連字號分隔的位元串流偽裝，作為黑箱越獄攻擊。</p><p>摘要稱該方法在五個模型上可繞過安全對齊並誘發不安全內容。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：若所述攻擊在不同模型上成立，安全評估不應只聚焦傳統提示工程形式，也需涵蓋資料表示層的輸入轉換。</p></aside>
+      <p class="takeaway" lang="en">BitBypass investigates bitstream camouflage as a black-box jailbreak technique.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>僅讀取預印本摘要；研究結果尚未經獨立驗證，且攻擊細節與實際防禦成本未完整呈現。</p><p class="evidence-label">僅閱讀摘要 · 預印本・審查狀態未確認</p><blockquote cite="https://arxiv.org/abs/2506.02479">hyphen-separated bitstream camouflage…</blockquote><blockquote cite="https://arxiv.org/abs/2506.02479">bypassing their safety alignment…</blockquote>
+        <p class="evidence-source">arXiv cs.CR · 2026.11.17</p></details>
+        <a class="story-source" href="https://arxiv.org/abs/2506.02479" title="arXiv cs.CR" target="_blank" rel="noopener noreferrer"><span>arXiv cs.CR</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-11-17T05:00:00+00:00">2026.11.17</time></span>
+      </footer>
+    </article></div></section></section></main>
+<footer class="paper-footer"><a href="#latest">回到本期 ↑</a> · <a href="../../feed.xml">RSS 訂閱</a></footer></div></body></html>

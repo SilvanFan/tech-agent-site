@@ -2,7 +2,7 @@
 <html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; font-src data:; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer"><meta name="description" content="每兩天精選 AI 技術、Agent、RAG、資安與治理資訊，附可查證來源。">
-<title>AI Tech Observer｜2026.12.20</title><link rel="stylesheet" href="../../assets/style.css"><script defer src="../../assets/app.js"></script></head>
+<title>AI Tech Observer｜2026.12.20</title><link rel="stylesheet" href="../../assets/style.css"><link rel="alternate" type="application/rss+xml" title="AI Tech Observer" href="../../feed.xml"><script defer src="../../assets/app.js"></script></head>
 <body><a class="skip-link" href="#latest">跳到本期文章</a><div class="paper"><header class="masthead">
 <h1 lang="en"><a href="../../index.html">AI Tech Observer</a></h1></header>
 <nav class="nav" aria-label="主要導覽"><a href="../../index.html">本期精選</a><a href="../../releases/index.html">模型發布</a><a href="../../archive/index.html">歷期報紙</a></nav>
@@ -14,38 +14,38 @@
 <search class="source-search" hidden><label for="source-query">搜尋本期來源</label>
 <input id="source-query" type="search" placeholder="來源名稱或文章標題" spellcheck="false" autocorrect="off" autocapitalize="none" enterkeyhint="search">
 <p id="source-search-status" role="status"></p></search>
-<ul id="source-index" class="source-index"><li data-original-title="Agentic offensive framework used in software supply chain attack affecting hundreds"><a href="#story-dbe3e58ab6846be2558e">微軟：攻擊者濫用代理式框架發動軟體供應鏈攻擊</a><span>Microsoft Security Blog · AI &amp; ML</span></li><li data-original-title="Policy principles for embedding independent evaluators in frontier AI companies"><a href="#story-18c4d44b746c5f8c7875">Anthropic 提出在前沿 AI 公司嵌入獨立評估者的政策原則</a><span>Anthropic News</span></li><li data-original-title="Small model edits can remove AI refusal behavior, but a training-based defense persists"><a href="#story-a70ebebad4f48ceb6c7e">微軟研究：移除模型拒答行為，不代表底層安全防禦失效</a><span>Microsoft Research Blog</span></li><li data-original-title="CI/CD for prompt agents in Microsoft Foundry"><a href="#story-319db5feec3109fb7d62">Microsoft Foundry 為提示代理加入 Git 與 GitHub Actions 部署流程</a><span>Microsoft Foundry Blog</span></li><li data-original-title="Building a CLI for coding agents"><a href="#story-cd48d5936e1429b757bc">LangSmith 調整 CLI，讓程式開發代理更容易處理錯誤</a><span>LangChain Blog</span></li><li data-original-title="Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore"><a href="#story-90c969e3b2294ee0040a">AWS 分享以人為覆核的多代理銀行帳戶工作流程</a><span>AWS Machine Learning Blog</span></li><li data-original-title="繼Claude與Codex之後，Apple Xcode正式整合GitHub Copilot"><a href="#story-2178b5d37e6e516acd37">Apple Xcode 正式整合 GitHub Copilot 代理功能</a><span>iThome</span></li></ul></details>
-<div class="stories"><article class="story lead-story" id="story-dbe3e58ab6846be2558e">
+<ul id="source-index" class="source-index"><li data-original-title="Agentic offensive framework used in software supply chain attack affecting hundreds"><a href="#story-dbe3e58ab6846be2558e">微軟：攻擊者濫用代理式框架發動軟體供應鏈攻擊</a><span>Microsoft Security Blog · AI &amp; ML</span></li><li data-original-title="Policy principles for embedding independent evaluators in frontier AI companies"><a href="#story-18c4d44b746c5f8c7875">Anthropic 提出在前沿 AI 公司嵌入獨立評估者的政策原則</a><span>Anthropic News</span></li><li data-original-title="Small model edits can remove AI refusal behavior, but a training-based defense persists"><a href="#story-a70ebebad4f48ceb6c7e">微軟研究：移除模型拒答行為，不代表底層安全防禦失效</a><span>Microsoft Research Blog</span></li><li data-original-title="CI/CD for prompt agents in Microsoft Foundry"><a href="#story-319db5feec3109fb7d62">Microsoft Foundry 為提示代理加入 Git 與 GitHub Actions 部署流程</a><span>Microsoft Foundry Blog</span></li><li data-original-title="Building a CLI for coding agents"><a href="#story-cd48d5936e1429b757bc">LangSmith 調整 CLI，讓程式開發代理更容易處理錯誤</a><span>LangChain Blog</span></li><li data-original-title="Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore"><a href="#story-90c969e3b2294ee0040a">AWS 分享以人為覆核的多代理銀行帳戶工作流程</a><span>AWS Machine Learning Blog</span></li><li data-original-title="繼Claude與Codex之後，Apple Xcode正式整合GitHub Copilot"><a href="#story-2178b5d37e6e516acd37">Apple Xcode 正式整合 GitHub Copilot 代理功能</a><span>iThome</span></li></ul></details><fieldset class="topic-filter" hidden><legend>主題</legend><label><input type="radio" name="topic" value="" checked><span>全部 7</span></label><label><input type="radio" name="topic" value="security"><span>AI 資安 2</span></label><label><input type="radio" name="topic" value="governance"><span>AI 治理 1</span></label><label><input type="radio" name="topic" value="agents"><span>Agent 與開發 4</span></label></fieldset>
+<div class="stories"><article class="story lead-story" id="story-dbe3e58ab6846be2558e" data-topic="security">
       <div class="story-kicker"><span>AI 資安</span><span class="tag essential">本期必讀</span></div>
       <h3>微軟：攻擊者濫用代理式框架發動軟體供應鏈攻擊</h3><p class="original-title" lang="en">Agentic offensive framework used in software supply chain attack affecting hundreds</p>
       <div class="claim-text"><p>微軟稱，這波攻擊透過 SerDia 更新程式將竊取憑證的惡意軟體送達數百個組織的端點。</p><p>微軟觀察到攻擊者透過遭入侵的更新程式重新傳送收集程式，並反覆調整及執行收集邏輯。</p></div>
-      <aside class="why"><strong>為何入選</strong><p>這是推論：（推論）事件顯示，單一更新管道遭入侵可能擴大成多組織憑證風險，值得供應鏈與維運團隊留意。</p></aside>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：事件顯示，單一更新管道遭入侵可能擴大成多組織憑證風險，值得供應鏈與維運團隊留意。</p></aside>
       <p class="takeaway" lang="en">Microsoft reports that a compromised software updater was used in a credential-theft campaign affecting hundreds of organizations.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>依微軟威脅情資調查摘錄；攻擊者使用代理式框架的判斷應視為微軟分析，摘錄未提供完整調查材料或修補細節。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/">o endpoints across hundreds of organizations.</blockquote><blockquote cite="https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/">Each re-delivery occurred through the compromised updater, allowing</blockquote>
+        <p>依微軟威脅情資調查摘錄；攻擊者使用代理式框架的判斷應視為微軟分析，摘錄未提供完整調查材料或修補細節。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/">o endpoints across hundreds of organizations.</blockquote><blockquote cite="https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/">Each re-delivery occurred through the compromised updater, allowing…</blockquote>
         <p class="evidence-source">Microsoft Security Blog · AI &amp; ML · 2026.12.15</p></details>
         <a class="story-source" href="https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/" title="Microsoft Security Blog · AI &amp; ML" target="_blank" rel="noopener noreferrer"><span>Microsoft Security Blog · AI &amp; ML</span><span aria-hidden="true">↗</span></a>
         <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-14T18:45:07+00:00">2026.12.15</time></span>
       </footer>
-    </article><article class="story lead-story" id="story-18c4d44b746c5f8c7875">
+    </article><article class="story lead-story" id="story-18c4d44b746c5f8c7875" data-topic="governance">
       <div class="story-kicker"><span>AI 治理</span><span class="tag essential">本期必讀</span></div>
       <h3>Anthropic 提出在前沿 AI 公司嵌入獨立評估者的政策原則</h3><p class="original-title" lang="en">Policy principles for embedding independent evaluators in frontier AI companies</p>
       <div class="claim-text"><p>Anthropic 主張，應在整個產業要求嵌入式獨立評估，並呼籲政策制定者於 2027 年立法。</p><p>Anthropic 表示此做法仍在實驗階段，安全細節與商業機密如何保護等問題仍待處理。</p></div>
-      <aside class="why"><strong>為何入選</strong><p>這是推論：（推論）讓外部評估者持續接觸系統，有助於政策制定者依據實證而非僅依賴開發者說法評估風險。</p></aside>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：讓外部評估者持續接觸系統，有助於政策制定者依據實證而非僅依賴開發者說法評估風險。</p></aside>
       <p class="takeaway" lang="en">Anthropic calls for laws requiring embedded independent evaluations of frontier AI systems.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>這是 Anthropic 的政策主張；公司也指出嵌入式評估仍屬實驗階段，相關原則反映其目前觀點。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://www.anthropic.com/news/policy-principles-embedded-evaluators">should be required across the industry, and we</blockquote><blockquote cite="https://www.anthropic.com/news/policy-principles-embedded-evaluators">is still experimental, and there are many open</blockquote>
+        <p>這是 Anthropic 的政策主張；公司也指出嵌入式評估仍屬實驗階段，相關原則反映其目前觀點。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://www.anthropic.com/news/policy-principles-embedded-evaluators">should be required across the industry, and we…</blockquote><blockquote cite="https://www.anthropic.com/news/policy-principles-embedded-evaluators">is still experimental, and there are many open…</blockquote>
         <p class="evidence-source">Anthropic News · 2026.12.15</p></details>
         <a class="story-source" href="https://www.anthropic.com/news/policy-principles-embedded-evaluators" title="Anthropic News" target="_blank" rel="noopener noreferrer"><span>Anthropic News</span><span aria-hidden="true">↗</span></a>
         <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-15T00:00:00+00:00">2026.12.15</time></span>
       </footer>
-    </article><article class="story lead-story" id="story-a70ebebad4f48ceb6c7e">
+    </article><article class="story lead-story" id="story-a70ebebad4f48ceb6c7e" data-topic="security">
       <div class="story-kicker"><span>AI 資安</span><span class="tag essential">本期必讀</span></div>
       <h3>微軟研究：移除模型拒答行為，不代表底層安全防禦失效</h3><p class="original-title" lang="en">Small model edits can remove AI refusal behavior, but a training-based defense persists</p>
       <div class="claim-text"><p>微軟研究團隊指出，移除拒答行為不一定會擊敗另一層安全防禦。</p></div>
-      <aside class="why"><strong>為何入選</strong><p>這是推論：（推論）研究提醒安全評估不宜只看模型是否拒答，也應檢視其他防禦措施能否在拒答能力改變後維持效果。</p></aside>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：研究提醒安全評估不宜只看模型是否拒答，也應檢視其他防禦措施能否在拒答能力改變後維持效果。</p></aside>
       <p class="takeaway" lang="en">Microsoft researchers report that a training-based defense can persist even when refusal behavior is removed.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
@@ -54,57 +54,57 @@
         <a class="story-source" href="https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/" title="Microsoft Research Blog" target="_blank" rel="noopener noreferrer"><span>Microsoft Research Blog</span><span aria-hidden="true">↗</span></a>
         <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-14T17:01:03+00:00">2026.12.15</time></span>
       </footer>
-    </article><article class="story " id="story-319db5feec3109fb7d62">
+    </article><article class="story " id="story-319db5feec3109fb7d62" data-topic="agents">
       <div class="story-kicker"><span>Agent 與開發</span></div>
       <h3>Microsoft Foundry 為提示代理加入 Git 與 GitHub Actions 部署流程</h3><p class="original-title" lang="en">CI/CD for prompt agents in Microsoft Foundry</p>
       <div class="claim-text"><p>Microsoft Foundry 的提示代理流程可透過 GitHub Actions 部署，並在新版本正式上線前進行測試。</p><p>文章註明，azd 對提示代理的支援目前仍在預覽階段。</p></div>
-      <aside class="why"><strong>為何入選</strong><p>這是推論：（推論）將代理定義納入版本控制與部署檢查，有助團隊審查變更並降低未檢測更新直接影響線上流量的風險。</p></aside>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：將代理定義納入版本控制與部署檢查，有助團隊審查變更並降低未檢測更新直接影響線上流量的風險。</p></aside>
       <p class="takeaway" lang="en">Microsoft Foundry documents a GitHub Actions workflow for reviewing and deploying prompt-agent versions.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>依 Microsoft Foundry 官方操作說明；文章指出 azd 的提示代理支援仍為預覽，本文未提供獨立使用者成效評估。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/">changes in Git, deploy with GitHub Actions, and</blockquote><blockquote cite="https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/">Prompt agent support in azd is in preview,</blockquote>
+        <p>依 Microsoft Foundry 官方操作說明；文章指出 azd 的提示代理支援仍為預覽，本文未提供獨立使用者成效評估。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/">changes in Git, deploy with GitHub Actions, and…</blockquote><blockquote cite="https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/">Prompt agent support in azd is in preview,…</blockquote>
         <p class="evidence-source">Microsoft Foundry Blog · 2026.12.16</p></details>
         <a class="story-source" href="https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/" title="Microsoft Foundry Blog" target="_blank" rel="noopener noreferrer"><span>Microsoft Foundry Blog</span><span aria-hidden="true">↗</span></a>
         <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-15T17:00:08+00:00">2026.12.16</time></span>
       </footer>
-    </article><article class="story " id="story-cd48d5936e1429b757bc">
+    </article><article class="story " id="story-cd48d5936e1429b757bc" data-topic="agents">
       <div class="story-kicker"><span>Agent 與開發</span></div>
       <h3>LangSmith 調整 CLI，讓程式開發代理更容易處理錯誤</h3><p class="original-title" lang="en">Building a CLI for coding agents</p>
       <div class="claim-text"><p>LangChain 表示，CLI 的各個結束代碼會對應到單一失敗類型，供代理判斷後續處理方式。</p></div>
-      <aside class="why"><strong>為何入選</strong><p>這是推論：（推論）明確的錯誤分類可減少代理猜測下一步的空間，對提高工具介面可靠性具有工程參考價值。</p></aside>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：明確的錯誤分類可減少代理猜測下一步的空間，對提高工具介面可靠性具有工程參考價值。</p></aside>
       <p class="takeaway" lang="en">LangChain says its CLI maps exit codes to specific failure types to help agents respond appropriately.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>這是 LangChain 對自家 CLI 的工程說明；所提供摘錄未呈現基準測試細節或獨立驗證。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://www.langchain.com/blog/building-a-cli-for-coding-agents">now maps to one kind of failure, so</blockquote>
+        <p>這是 LangChain 對自家 CLI 的工程說明；所提供摘錄未呈現基準測試細節或獨立驗證。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://www.langchain.com/blog/building-a-cli-for-coding-agents">now maps to one kind of failure, so…</blockquote>
         <p class="evidence-source">LangChain Blog · 2026.12.18</p></details>
         <a class="story-source" href="https://www.langchain.com/blog/building-a-cli-for-coding-agents" title="LangChain Blog" target="_blank" rel="noopener noreferrer"><span>LangChain Blog</span><span aria-hidden="true">↗</span></a>
         <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-18T01:20:00+00:00">2026.12.18</time></span>
       </footer>
-    </article><article class="story " id="story-90c969e3b2294ee0040a">
+    </article><article class="story " id="story-90c969e3b2294ee0040a" data-topic="agents">
       <div class="story-kicker"><span>Agent 與開發</span></div>
       <h3>AWS 分享以人為覆核的多代理銀行帳戶工作流程</h3><p class="original-title" lang="en">Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore</p>
       <div class="claim-text"><p>AWS 描述的多代理流程包含準備銀行申請文件及閱讀銀行往來等工作。</p></div>
-      <aside class="why"><strong>為何入選</strong><p>這是推論：（推論）案例呈現多代理如何分擔文件準備與銀行往來處理，可供評估高文件量、需人工把關流程的設計參考。</p></aside>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：案例呈現多代理如何分擔文件準備與銀行往來處理，可供評估高文件量、需人工把關流程的設計參考。</p></aside>
       <p class="takeaway" lang="en">AWS describes a human-in-the-loop multi-agent workflow for handling bank-account processes.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>這是 AWS 描述其內部財務流程的廠商案例；摘錄未提供獨立驗證，也不足以判定實際成效。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/">each request, prepare its documents, read bank correspondence,</blockquote>
+        <p>這是 AWS 描述其內部財務流程的廠商案例；摘錄未提供獨立驗證，也不足以判定實際成效。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/">each request, prepare its documents, read bank correspondence,…</blockquote>
         <p class="evidence-source">AWS Machine Learning Blog · 2026.12.16</p></details>
         <a class="story-source" href="https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/" title="AWS Machine Learning Blog" target="_blank" rel="noopener noreferrer"><span>AWS Machine Learning Blog</span><span aria-hidden="true">↗</span></a>
         <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-15T16:32:34+00:00">2026.12.16</time></span>
       </footer>
-    </article><article class="story " id="story-2178b5d37e6e516acd37">
+    </article><article class="story " id="story-2178b5d37e6e516acd37" data-topic="agents">
       <div class="story-kicker"><span>Agent 與開發</span></div>
       <h3>Apple Xcode 正式整合 GitHub Copilot 代理功能</h3><p class="original-title" lang="zh-TW">繼Claude與Codex之後，Apple Xcode正式整合GitHub Copilot</p>
       <div class="claim-text"><p>報導指出，Xcode 內建開發助理可委派 Copilot 分析既有專案、撰寫程式碼及進行跨檔案修改。</p></div>
-      <aside class="why"><strong>為何入選</strong><p>這是推論：（推論）代理功能進入 IDE 內建助理，讓開發者能在既有工具中委派跨檔案工作，值得 Xcode 使用者關注。</p></aside>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：代理功能進入 IDE 內建助理，讓開發者能在既有工具中委派跨檔案工作，值得 Xcode 使用者關注。</p></aside>
       <p class="takeaway" lang="en">Xcode’s built-in development assistant can delegate project analysis and multi-file coding tasks to GitHub Copilot.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>此篇為 iThome 報導；所提供摘錄描述功能與整合方式，未呈現獨立的品質或效能評估。</p><p class="evidence-label">已擷取網頁文字 · 二手報導</p><blockquote cite="https://www.ithome.com.tw/news/181478">式開發助理，委派AI代理人分析既有專案、撰寫程式碼及跨檔案</blockquote>
+        <p>此篇為 iThome 報導；所提供摘錄描述功能與整合方式，未呈現獨立的品質或效能評估。</p><p class="evidence-label">已擷取網頁文字 · 二手報導</p><blockquote cite="https://www.ithome.com.tw/news/181478">式開發助理，委派AI代理人分析既有專案、撰寫程式碼及跨檔案…</blockquote>
         <p class="evidence-source">iThome · 日期未確認</p></details>
         <a class="story-source" href="https://www.ithome.com.tw/news/181478" title="iThome" target="_blank" rel="noopener noreferrer"><span>iThome</span><span aria-hidden="true">↗</span></a>
         <span class="story-date"><span class="meta-full">發布 </span><span>日期未確認</span></span>
       </footer>
     </article></div></section></main>
-<footer class="paper-footer"><a href="#latest">回到本期 ↑</a></footer></div></body></html>
+<footer class="paper-footer"><a href="#latest">回到本期 ↑</a> · <a href="../../feed.xml">RSS 訂閱</a></footer></div></body></html>

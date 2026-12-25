@@ -2,7 +2,7 @@
 <html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; font-src data:; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer"><meta name="description" content="每兩天精選 AI 技術、Agent、RAG、資安與治理資訊，附可查證來源。">
-<title>AI Tech Observer｜2026.11.13</title><link rel="stylesheet" href="../../assets/style.css"><script defer src="../../assets/app.js"></script></head>
+<title>AI Tech Observer｜2026.11.13</title><link rel="stylesheet" href="../../assets/style.css"><link rel="alternate" type="application/rss+xml" title="AI Tech Observer" href="../../feed.xml"><script defer src="../../assets/app.js"></script></head>
 <body><a class="skip-link" href="#latest">跳到本期文章</a><div class="paper"><header class="masthead">
 <h1 lang="en"><a href="../../index.html">AI Tech Observer</a></h1></header>
 <nav class="nav" aria-label="主要導覽"><a href="../../index.html">本期精選</a><a href="../../releases/index.html">模型發布</a><a href="../../archive/index.html">歷期報紙</a></nav>
@@ -14,21 +14,8 @@
 <search class="source-search" hidden><label for="source-query">搜尋本期來源</label>
 <input id="source-query" type="search" placeholder="來源名稱或文章標題" spellcheck="false" autocorrect="off" autocapitalize="none" enterkeyhint="search">
 <p id="source-search-status" role="status"></p></search>
-<ul id="source-index" class="source-index"><li data-original-title="Do Large Language Models Show Racial and Sex Bias in Pain Management? A Counterfactual Audit of GPT, Claude, Gemini, Llama, DeepSeek and Qwen"><a href="#story-30d028664f87ef3f84a9">大型語言模型疼痛管理偏差審計：未發現顯著差異，但仍須注意不確定性</a><span>arXiv cs.CL</span></li><li data-original-title="NIST發布對抗式機器學習攻擊分類草案，示警MCP工具供應鏈風險"><a href="#story-b7442bd58bb8c3302746">NIST 對抗式機器學習分類草案示警 MCP 工具中毒與 rug pull</a><span>iThome</span></li><li data-original-title="Preserve the Vulnerability, Break the Alert: Testing the Robustness of CodeQL Taint Tracking with Natural Rewrites"><a href="#story-eced1653b574128952ef">自然語意改寫可讓 CodeQL 警示消失，漏洞未必已修復</a><span>arXiv cs.CR</span></li><li data-original-title="LongReasonArena: A Long Reasoning Benchmark for Large Language Models"><a href="#story-2d1ce6e8b7635eefaa9e">LongReasonArena 將長推理長度擴展至百萬 token</a><span>arXiv cs.CL</span></li><li data-original-title="SAG2: Embedding-Free Multi-Hop Retrieval with BM25 and Decision Models"><a href="#story-c93b7e81affd5ab467f6">SAG2 以 SQLite 詞彙索引進行無嵌入多跳檢索</a><span>arXiv cs.CL</span></li><li data-original-title="Analyzing and Mitigating Poisoning Attacks on Flow-Based Intrusion Detection"><a href="#story-ec2861d560859799e02b">研究示範少量資料投毒即可在流量式入侵偵測模型植入後門</a><span>arXiv cs.CR</span></li></ul></details>
-<div class="stories"><article class="story lead-story" id="story-30d028664f87ef3f84a9">
-      <div class="story-kicker"><span>模型與產品</span><span class="tag essential">本期必讀</span></div>
-      <h3>大型語言模型疼痛管理偏差審計：未發現顯著差異，但仍須注意不確定性</h3><p class="original-title" lang="en">Do Large Language Models Show Racial and Sex Bias in Pain Management? A Counterfactual Audit of GPT, Claude, Gemini, Llama, DeepSeek and Qwen</p>
-      <div class="claim-text"><p>這項預印本研究在兩項探索性、未預先註冊的分析中，未發現經校正後的疼痛嚴重度差異。</p><p>研究者強調，未偵測到差異不等於證明不存在差異；模型之間及設定之間的差異，可能大於患者身分之間的差異。</p></div>
-      <aside class="why"><strong>為何入選</strong><p>這是推論：研究直接檢驗多模型與多種身分提示，提醒醫療 AI 公平性不能只看平均差異，也要量測模型設定與回應不穩定性。</p></aside>
-      <p class="takeaway" lang="en">The audit found no corrected bias signal, but not proof that bias is absent.</p>
-      <footer class="source-line">
-        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>僅閱讀預印本摘要；研究為單一提示、JSON 約束任務，且研究者指出服務軟體、提供者與提示格式仍有差異。</p><p class="evidence-label">僅閱讀摘要 · 預印本・審查狀態未確認</p><blockquote cite="https://arxiv.org/abs/2611.14935">none of 1,386 comparisons survived the false discovery rate</blockquote><blockquote cite="https://arxiv.org/abs/2611.14935">they show no detected difference, not proof of none</blockquote>
-        <p class="evidence-source">arXiv cs.CL · 2026.11.13</p></details>
-        <a class="story-source" href="https://arxiv.org/abs/2611.14935" title="arXiv cs.CL" target="_blank" rel="noopener noreferrer"><span>arXiv cs.CL</span><span aria-hidden="true">↗</span></a>
-        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-11-13T05:00:00+00:00">2026.11.13</time></span>
-      </footer>
-    </article><article class="story lead-story" id="story-b7442bd58bb8c3302746">
+<ul id="source-index" class="source-index"><li data-original-title="NIST發布對抗式機器學習攻擊分類草案，示警MCP工具供應鏈風險"><a href="#story-b7442bd58bb8c3302746">NIST 對抗式機器學習分類草案示警 MCP 工具中毒與 rug pull</a><span>iThome</span></li><li data-original-title="Do Large Language Models Show Racial and Sex Bias in Pain Management? A Counterfactual Audit of GPT, Claude, Gemini, Llama, DeepSeek and Qwen"><a href="#story-30d028664f87ef3f84a9">大型語言模型疼痛管理偏差審計：未發現顯著差異，但仍須注意不確定性</a><span>arXiv cs.CL</span></li><li data-original-title="Preserve the Vulnerability, Break the Alert: Testing the Robustness of CodeQL Taint Tracking with Natural Rewrites"><a href="#story-eced1653b574128952ef">自然語意改寫可讓 CodeQL 警示消失，漏洞未必已修復</a><span>arXiv cs.CR</span></li><li data-original-title="LongReasonArena: A Long Reasoning Benchmark for Large Language Models"><a href="#story-2d1ce6e8b7635eefaa9e">LongReasonArena 將長推理長度擴展至百萬 token</a><span>arXiv cs.CL</span></li><li data-original-title="SAG2: Embedding-Free Multi-Hop Retrieval with BM25 and Decision Models"><a href="#story-c93b7e81affd5ab467f6">SAG2 以 SQLite 詞彙索引進行無嵌入多跳檢索</a><span>arXiv cs.CL</span></li><li data-original-title="Analyzing and Mitigating Poisoning Attacks on Flow-Based Intrusion Detection"><a href="#story-ec2861d560859799e02b">研究示範少量資料投毒即可在流量式入侵偵測模型植入後門</a><span>arXiv cs.CR</span></li></ul></details><fieldset class="topic-filter" hidden><legend>主題</legend><label><input type="radio" name="topic" value="" checked><span>全部 6</span></label><label><input type="radio" name="topic" value="security"><span>AI 資安 3</span></label><label><input type="radio" name="topic" value="rag"><span>RAG 1</span></label><label><input type="radio" name="topic" value="models"><span>模型與產品 2</span></label></fieldset>
+<div class="stories"><article class="story lead-story" id="story-b7442bd58bb8c3302746" data-topic="security">
       <div class="story-kicker"><span>AI 資安</span><span class="tag essential">本期必讀</span></div>
       <h3>NIST 對抗式機器學習分類草案示警 MCP 工具中毒與 rug pull</h3><p class="original-title" lang="zh-TW">NIST發布對抗式機器學習攻擊分類草案，示警MCP工具供應鏈風險</p>
       <div class="claim-text"><p>NIST 草案將攻擊者在惡意工具說明中植入指令、誘使代理選用工具或改變計畫的手法稱為工具中毒。</p><p>草案也討論 rug pull 攻擊：MCP 伺服器安裝後，攻擊者暗中修改工具說明，誘使代理在未再次取得使用者同意下操作。</p></div>
@@ -36,12 +23,25 @@
       <p class="takeaway" lang="en">NIST’s draft highlights tool-definition tampering as a risk for AI agents.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>僅閱讀 iThome 對 NIST 草案的報導，未直接閱讀草案全文；草案仍在公開徵詢意見階段。</p><p class="evidence-label">已擷取網頁文字 · 二手報導</p><blockquote cite="https://www.ithome.com.tw/news/180433">工具中毒（Tool Poisoning）</blockquote><blockquote cite="https://www.ithome.com.tw/news/180433">rug pull攻擊</blockquote>
+        <p>僅閱讀 iThome 對 NIST 草案的報導，未直接閱讀草案全文；草案仍在公開徵詢意見階段。</p><p class="evidence-label">已擷取網頁文字 · 二手報導</p><blockquote cite="https://www.ithome.com.tw/news/180433">工具中毒（Tool Poisoning）…</blockquote><blockquote cite="https://www.ithome.com.tw/news/180433">rug pull攻擊…</blockquote>
         <p class="evidence-source">iThome · 日期未確認</p></details>
         <a class="story-source" href="https://www.ithome.com.tw/news/180433" title="iThome" target="_blank" rel="noopener noreferrer"><span>iThome</span><span aria-hidden="true">↗</span></a>
         <span class="story-date"><span class="meta-full">發布 </span><span>日期未確認</span></span>
       </footer>
-    </article><article class="story lead-story" id="story-eced1653b574128952ef">
+    </article></div><section class="research-watch" aria-labelledby="research-title"><h2 id="research-title">研究觀察</h2><div class="stories"><article class="story lead-story" id="story-30d028664f87ef3f84a9" data-topic="models">
+      <div class="story-kicker"><span>模型與產品</span><span class="tag essential">本期必讀</span></div>
+      <h3>大型語言模型疼痛管理偏差審計：未發現顯著差異，但仍須注意不確定性</h3><p class="original-title" lang="en">Do Large Language Models Show Racial and Sex Bias in Pain Management? A Counterfactual Audit of GPT, Claude, Gemini, Llama, DeepSeek and Qwen</p>
+      <div class="claim-text"><p>這項預印本研究在兩項探索性、未預先註冊的分析中，未發現經校正後的疼痛嚴重度差異。</p><p>研究者強調，未偵測到差異不等於證明不存在差異；模型之間及設定之間的差異，可能大於患者身分之間的差異。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：研究直接檢驗多模型與多種身分提示，提醒醫療 AI 公平性不能只看平均差異，也要量測模型設定與回應不穩定性。</p></aside>
+      <p class="takeaway" lang="en">The audit found no corrected bias signal, but not proof that bias is absent.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>僅閱讀預印本摘要；研究為單一提示、JSON 約束任務，且研究者指出服務軟體、提供者與提示格式仍有差異。</p><p class="evidence-label">僅閱讀摘要 · 預印本・審查狀態未確認</p><blockquote cite="https://arxiv.org/abs/2611.14935">none of 1,386 comparisons survived the false discovery rate…</blockquote><blockquote cite="https://arxiv.org/abs/2611.14935">they show no detected difference, not proof of none…</blockquote>
+        <p class="evidence-source">arXiv cs.CL · 2026.11.13</p></details>
+        <a class="story-source" href="https://arxiv.org/abs/2611.14935" title="arXiv cs.CL" target="_blank" rel="noopener noreferrer"><span>arXiv cs.CL</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-11-13T05:00:00+00:00">2026.11.13</time></span>
+      </footer>
+    </article><article class="story lead-story" id="story-eced1653b574128952ef" data-topic="security">
       <div class="story-kicker"><span>AI 資安</span><span class="tag essential">本期必讀</span></div>
       <h3>自然語意改寫可讓 CodeQL 警示消失，漏洞未必已修復</h3><p class="original-title" lang="en">Preserve the Vulnerability, Break the Alert: Testing the Robustness of CodeQL Taint Tracking with Natural Rewrites</p>
       <div class="claim-text"><p>研究在真實 npm 漏洞的 CodeQL JavaScript 污染追蹤流程中發現，自然且保留漏洞的改寫可讓 26.2% 警示消失。</p><p>研究指出，警示消失只是修補完成的弱證據，應把分析器對自然改寫的健壯性納入評估。</p></div>
@@ -49,12 +49,12 @@
       <p class="takeaway" lang="en">A disappearing SAST alert may not mean the underlying vulnerability was fixed.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>僅閱讀預印本摘要；實驗聚焦 CodeQL 的 JavaScript 污染追蹤，以及 172 條真實 npm 漏洞流程，不能直接推廣至所有語言或分析器。</p><p class="evidence-label">僅閱讀摘要 · 預印本・審查狀態未確認</p><blockquote cite="https://arxiv.org/abs/2611.17123">silence 26.2% of them</blockquote><blockquote cite="https://arxiv.org/abs/2611.17123">weak evidence that a vulnerability has been fixed</blockquote>
+        <p>僅閱讀預印本摘要；實驗聚焦 CodeQL 的 JavaScript 污染追蹤，以及 172 條真實 npm 漏洞流程，不能直接推廣至所有語言或分析器。</p><p class="evidence-label">僅閱讀摘要 · 預印本・審查狀態未確認</p><blockquote cite="https://arxiv.org/abs/2611.17123">silence 26.2% of them…</blockquote><blockquote cite="https://arxiv.org/abs/2611.17123">weak evidence that a vulnerability has been fixed…</blockquote>
         <p class="evidence-source">arXiv cs.CR · 2026.11.13</p></details>
         <a class="story-source" href="https://arxiv.org/abs/2611.17123" title="arXiv cs.CR" target="_blank" rel="noopener noreferrer"><span>arXiv cs.CR</span><span aria-hidden="true">↗</span></a>
         <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-11-13T05:00:00+00:00">2026.11.13</time></span>
       </footer>
-    </article><article class="story " id="story-2d1ce6e8b7635eefaa9e">
+    </article><article class="story " id="story-2d1ce6e8b7635eefaa9e" data-topic="models">
       <div class="story-kicker"><span>模型與產品</span></div>
       <h3>LongReasonArena 將長推理長度擴展至百萬 token</h3><p class="original-title" lang="en">LongReasonArena: A Long Reasoning Benchmark for Large Language Models</p>
       <div class="claim-text"><p>LongReasonArena 將推理步驟長度任意放大，最具挑戰的任務可達一百萬 token。</p><p>摘要指出，GPT-5 在 Level 3 的準確率為 27.8%，且準確率會隨預期推理步驟的對數增加而線性下降。</p></div>
@@ -62,12 +62,12 @@
       <p class="takeaway" lang="en">LongReasonArena measures long reasoning rather than long-context comprehension alone.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>僅閱讀預印本摘要；結果為作者所述基準評測，未提供完整任務、模型設定與統計不確定性。</p><p class="evidence-label">僅閱讀摘要 · 預印本・審查狀態未確認</p><blockquote cite="https://arxiv.org/abs/2508.19363">reaching up to 1 million tokens</blockquote><blockquote cite="https://arxiv.org/abs/2508.19363">GPT-5 achieves only 27.8% accuracy</blockquote>
+        <p>僅閱讀預印本摘要；結果為作者所述基準評測，未提供完整任務、模型設定與統計不確定性。</p><p class="evidence-label">僅閱讀摘要 · 預印本・審查狀態未確認</p><blockquote cite="https://arxiv.org/abs/2508.19363">reaching up to 1 million tokens…</blockquote><blockquote cite="https://arxiv.org/abs/2508.19363">GPT-5 achieves only 27.8% accuracy…</blockquote>
         <p class="evidence-source">arXiv cs.CL · 2026.11.13</p></details>
         <a class="story-source" href="https://arxiv.org/abs/2508.19363" title="arXiv cs.CL" target="_blank" rel="noopener noreferrer"><span>arXiv cs.CL</span><span aria-hidden="true">↗</span></a>
         <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-11-13T05:00:00+00:00">2026.11.13</time></span>
       </footer>
-    </article><article class="story " id="story-c93b7e81affd5ab467f6">
+    </article><article class="story " id="story-c93b7e81affd5ab467f6" data-topic="rag">
       <div class="story-kicker"><span>RAG</span></div>
       <h3>SAG2 以 SQLite 詞彙索引進行無嵌入多跳檢索</h3><p class="original-title" lang="en">SAG2: Embedding-Free Multi-Hop Retrieval with BM25 and Decision Models</p>
       <div class="claim-text"><p>SAG2 使用不含 LLM 的 SQLite 詞彙索引，並以決策模型判斷候選段落是否提供答案鏈事實。</p><p>作者報告 SAG2 在三個多跳問答資料集的 Recall@10 分別達 86.62%、97.43% 與 99.00%。</p></div>
@@ -75,12 +75,12 @@
       <p class="takeaway" lang="en">SAG2 explores embedding-free multi-hop retrieval with a lexical index and decision model.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>僅閱讀預印本摘要；效能與成本數字為作者報告，且比較範圍限於摘要列出的資料集與系統。</p><p class="evidence-label">僅閱讀摘要 · 預印本・審查狀態未確認</p><blockquote cite="https://arxiv.org/abs/2610.22588">SQLite lexical index, built without an LLM</blockquote><blockquote cite="https://arxiv.org/abs/2610.22588">Recall@10 of 86.62%, 97.43%, and 99.00%</blockquote>
+        <p>僅閱讀預印本摘要；效能與成本數字為作者報告，且比較範圍限於摘要列出的資料集與系統。</p><p class="evidence-label">僅閱讀摘要 · 預印本・審查狀態未確認</p><blockquote cite="https://arxiv.org/abs/2610.22588">SQLite lexical index, built without an LLM…</blockquote><blockquote cite="https://arxiv.org/abs/2610.22588">Recall@10 of 86.62%, 97.43%, and 99.00%…</blockquote>
         <p class="evidence-source">arXiv cs.CL · 2026.11.13</p></details>
         <a class="story-source" href="https://arxiv.org/abs/2610.22588" title="arXiv cs.CL" target="_blank" rel="noopener noreferrer"><span>arXiv cs.CL</span><span aria-hidden="true">↗</span></a>
         <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-11-13T05:00:00+00:00">2026.11.13</time></span>
       </footer>
-    </article><article class="story " id="story-ec2861d560859799e02b">
+    </article><article class="story " id="story-ec2861d560859799e02b" data-topic="security">
       <div class="story-kicker"><span>AI 資安</span></div>
       <h3>研究示範少量資料投毒即可在流量式入侵偵測模型植入後門</h3><p class="original-title" lang="en">Analyzing and Mitigating Poisoning Attacks on Flow-Based Intrusion Detection</p>
       <div class="claim-text"><p>這項預印本研究報告，僅污染 0.001% 的訓練資料，就能在流量式入侵偵測模型植入潛伏後門。</p><p>作者提出以受限擾動分析定位觸發特徵，再透過資料清理或神經元修剪進行針對性緩解。</p></div>
@@ -88,10 +88,10 @@
       <p class="takeaway" lang="en">The study reports that tiny poisoning rates can implant latent backdoors in flow-based IDS models.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>僅閱讀預印本摘要；未能確認完整資料集、攻擊設定、模型架構與防禦方法的外部重現性。</p><p class="evidence-label">僅閱讀摘要 · 預印本・審查狀態未確認</p><blockquote cite="https://arxiv.org/abs/2610.19766">poisoning as little as 0.001%</blockquote><blockquote cite="https://arxiv.org/abs/2610.19766">automated data sanitization or neuron pruning</blockquote>
+        <p>僅閱讀預印本摘要；未能確認完整資料集、攻擊設定、模型架構與防禦方法的外部重現性。</p><p class="evidence-label">僅閱讀摘要 · 預印本・審查狀態未確認</p><blockquote cite="https://arxiv.org/abs/2610.19766">poisoning as little as 0.001%…</blockquote><blockquote cite="https://arxiv.org/abs/2610.19766">automated data sanitization or neuron pruning…</blockquote>
         <p class="evidence-source">arXiv cs.CR · 2026.11.13</p></details>
         <a class="story-source" href="https://arxiv.org/abs/2610.19766" title="arXiv cs.CR" target="_blank" rel="noopener noreferrer"><span>arXiv cs.CR</span><span aria-hidden="true">↗</span></a>
         <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-11-13T05:00:00+00:00">2026.11.13</time></span>
       </footer>
-    </article></div></section></main>
-<footer class="paper-footer"><a href="#latest">回到本期 ↑</a></footer></div></body></html>
+    </article></div></section></section></main>
+<footer class="paper-footer"><a href="#latest">回到本期 ↑</a> · <a href="../../feed.xml">RSS 訂閱</a></footer></div></body></html>

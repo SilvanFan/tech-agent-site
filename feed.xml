@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>AI Tech Observer</title>
+    <link>https://silvanfan.github.io/tech-agent-site/</link>
+    <language>zh-Hant-TW</language>
+    <description>AI 技術、Agent、RAG、資安與治理趨勢，附可查證來源。</description>
+    <lastBuildDate>Fri, 25 Dec 2026 00:37:45 +0000</lastBuildDate>
+    <item>
+      <title>Cloudflare觀察到 AI 輔助攻擊加速調整手法，測試環境也可能暴露內部資料</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-7e71c8ad5c3b82c5/index.html#story-391166f27b04671355ea</link>
+      <category>AI 資安</category>
+      <description>Cloudflare表示，部分 AI 代理會根據目標系統回傳的錯誤訊息分析失敗原因，再調整攻擊手法。 Cloudflare舉出一個公開測試環境案例，其中存有逾 4,200 份測試報告與內部軟體開發文件。（來源：iThome https://www.ithome.com.tw/news/181635）</description>
+      <pubDate>Fri, 25 Dec 2026 00:37:45 +0000</pubDate>
+      <guid isPermaLink="false">issue-7e71c8ad5c3b82c5/391166f27b04671355ea</guid>
+    </item>
+    <item>
+      <title>Google DeepMind分享 AI 代理執行時的安全監督設計與部署情況</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-7e71c8ad5c3b82c5/index.html#story-3df0162a4f68cdb9525d</link>
+      <category>Agent 與開發</category>
+      <description>Google DeepMind表示，監督代理設計為讓一般工作不中斷、阻擋偵測到的威脅，並讓高風險操作暫停待核准或直接停止。 Google表示，該系統已用於保護內部數千萬次開發者操作。（來源：Google DeepMind Blog https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/）</description>
+      <pubDate>Fri, 25 Dec 2026 00:37:45 +0000</pubDate>
+      <guid isPermaLink="false">issue-7e71c8ad5c3b82c5/3df0162a4f68cdb9525d</guid>
+    </item>
+    <item>
+      <title>NIST發布 SI RMF 2.0 初步草案，延續四大風險管理功能</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-7e71c8ad5c3b82c5/index.html#story-0b9ae432896b2bc2661c</link>
+      <category>AI 治理</category>
+      <description>數發部 AI 產品與系統評測中心指出，NIST已公布《超級智慧風險管理框架》SI RMF 2.0 初步公開草案。 草案延續治理、風險辨識、衡量與管理四大核心功能。（來源：數發部 · AI 產品與系統評測中心 https://www.aiec.org.tw/%E5%85%AC%E5%91%8A%E5%B0%88%E5%8D%80/-/asset_publisher/ojfr/content/nist-%E5%85%AC%E5%B8%83-si-rmf-2.0-%E9%A2%A8%E9%9A%AA%E7%AE%A1%E7%90%86%E6%A1%86%E6%9E%B6%E8%8D%89%E6%A1%88）</description>
+      <pubDate>Fri, 25 Dec 2026 00:37:45 +0000</pubDate>
+      <guid isPermaLink="false">issue-7e71c8ad5c3b82c5/0b9ae432896b2bc2661c</guid>
+    </item>
+    <item>
+      <title>OpenAI檢視研究代理的設計決策與人類監督落差</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-7e71c8ad5c3b82c5/index.html#story-55ec1bd4e6a6cc10ad18</link>
+      <category>Agent 與開發</category>
+      <description>OpenAI表示，不計批次工作流程，Codex做出的研究設計決策從4月至11月增加16倍，同期流量增加8倍。 OpenAI指出，代理愈來愈常做出會影響研究測試內容及結果解讀的設計決策。（來源：OpenAI Newsroom https://openai.com/index/human-oversight-of-ai-research/）</description>
+      <pubDate>Fri, 25 Dec 2026 00:37:45 +0000</pubDate>
+      <guid isPermaLink="false">issue-7e71c8ad5c3b82c5/55ec1bd4e6a6cc10ad18</guid>
+    </item>
+    <item>
+      <title>Amazon Bedrock AgentCore 導入第三方防護機制</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-7e71c8ad5c3b82c5/index.html#story-99bfe6a1aca0fd4c5ac0</link>
+      <category>Agent 與開發</category>
+      <description>AWS表示，AgentCore policy可在選定的代理動作執行前，作出一致的允許或拒絕決策。（來源：AWS Machine Learning Blog https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/）</description>
+      <pubDate>Fri, 25 Dec 2026 00:37:45 +0000</pubDate>
+      <guid isPermaLink="false">issue-7e71c8ad5c3b82c5/99bfe6a1aca0fd4c5ac0</guid>
+    </item>
+    <item>
+      <title>待辦事項應用 Things 公開測試 MCP 整合</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-7e71c8ad5c3b82c5/index.html#story-ffc4db7543a2a95299df</link>
+      <category>Agent 與開發</category>
+      <description>Things宣布以公開測試版支援 Model Context Protocol（MCP）。 報導指出，Things提供的兩種 MCP 伺服器分別在使用者 Mac 本機與雲端執行。（來源：TechCrunch · AI https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/）</description>
+      <pubDate>Fri, 25 Dec 2026 00:37:45 +0000</pubDate>
+      <guid isPermaLink="false">issue-7e71c8ad5c3b82c5/ffc4db7543a2a95299df</guid>
+    </item>
+    <item>
+      <title>GitHub Copilot for JetBrains 加入自動化排程與 MCP 詢問支援</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-7e71c8ad5c3b82c5/index.html#story-9e2b77cc67b95ab3652b</link>
+      <category>Agent 與開發</category>
+      <description>GitHub表示，這次更新為 Copilot 自動化加入更多排程選項，並支援 cron 觸發。 更新也加入 MCP elicitation 支援，並可在自訂 HTTP proxy 設定中排除內部主機。（來源：GitHub Changelog https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/）</description>
+      <pubDate>Fri, 25 Dec 2026 00:37:45 +0000</pubDate>
+      <guid isPermaLink="false">issue-7e71c8ad5c3b82c5/9e2b77cc67b95ab3652b</guid>
+    </item>
+    <item>
+      <title>Google ADK 1.40.0 加強代理設定與工具安全</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-ba736f53b5e53bef/index.html#story-04f365e3534c7676b173</link>
+      <category>Agent 與開發</category>
+      <description>版本說明列出代理設定安全加固，包括封鎖 YAML／ruamel 反序列化進入點。（來源：Google Agent Development Kit https://github.com/google/adk-python/releases/tag/v1.40.0）</description>
+      <pubDate>Thu, 24 Dec 2026 00:23:34 +0000</pubDate>
+      <guid isPermaLink="false">issue-ba736f53b5e53bef/04f365e3534c7676b173</guid>
+    </item>
+    <item>
+      <title>臺灣保險大語言模型 InsurLLM 專案啟動</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-ba736f53b5e53bef/index.html#story-4f5c099d2bb5f80d87a0</link>
+      <category>模型與產品</category>
+      <description>報導指出，InsurLLM 專案已啟動，由國泰人壽召集並有 30 多家保險業者參與。 專案規劃用一年訓練具臺灣金融保險專業知識的語言模型。（來源：iThome https://www.ithome.com.tw/news/181629）</description>
+      <pubDate>Thu, 24 Dec 2026 00:23:34 +0000</pubDate>
+      <guid isPermaLink="false">issue-ba736f53b5e53bef/4f5c099d2bb5f80d87a0</guid>
+    </item>
+    <item>
+      <title>PACE 研究：模型解題錯誤未必會穩定重現</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-ba736f53b5e53bef/index.html#story-6d27979a3aea689d7937</link>
+      <category>模型與產品</category>
+      <description>研究摘要報告，在原子物理評估中，模型至少一次答錯探測題後，原始錯誤只有 56.4% 的案例會完整重現。（來源：arXiv cs.CL https://arxiv.org/abs/2612.36769）</description>
+      <pubDate>Thu, 24 Dec 2026 00:23:34 +0000</pubDate>
+      <guid isPermaLink="false">issue-ba736f53b5e53bef/6d27979a3aea689d7937</guid>
+    </item>
+    <item>
+      <title>TEA 以遠端證明提升語音模型基準測試的可驗證性</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-ba736f53b5e53bef/index.html#story-c4a2f05192e74eda1b10</link>
+      <category>研究與實作</category>
+      <description>作者摘要稱，Whisper tiny.en 原型可偵測未授權變更，執行時間開銷為 17.68%。（來源：arXiv cs.CR https://arxiv.org/abs/2612.37299）</description>
+      <pubDate>Thu, 24 Dec 2026 00:23:34 +0000</pubDate>
+      <guid isPermaLink="false">issue-ba736f53b5e53bef/c4a2f05192e74eda1b10</guid>
+    </item>
+    <item>
+      <title>Google Cloud 預覽 CEL 語意治理政策</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-ba736f53b5e53bef/index.html#story-66d7b37c753b561ffa7e</link>
+      <category>Agent 與開發</category>
+      <description>Google Cloud 公告 CEL 語意治理政策已開放預覽。（來源：Gemini Enterprise Agent Platform https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_18_2026）</description>
+      <pubDate>Thu, 24 Dec 2026 00:23:34 +0000</pubDate>
+      <guid isPermaLink="false">issue-ba736f53b5e53bef/66d7b37c753b561ffa7e</guid>
+    </item>
+    <item>
+      <title>AWS Quick 串接 Harvey，支援企業法務代理工作流程</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-ba736f53b5e53bef/index.html#story-3be9851aa425f46b660e</link>
+      <category>Agent 與開發</category>
+      <description>文章說明，Model Context Protocol（MCP）連接 AWS Quick 的代理工作區與 Harvey 的法律知識及文件分析。 文章指出，連接器使用 Harvey MCP server，且該伺服器處於 early access。（來源：AWS Machine Learning Blog https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/）</description>
+      <pubDate>Thu, 24 Dec 2026 00:23:34 +0000</pubDate>
+      <guid isPermaLink="false">issue-ba736f53b5e53bef/3be9851aa425f46b660e</guid>
+    </item>
+    <item>
+      <title>GitHub 分享 Qubot 的兩套自動化學習迴圈</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-ba736f53b5e53bef/index.html#story-c0c57f6011b7b19bfe73</link>
+      <category>Agent 與開發</category>
+      <description>GitHub 文章介紹為 Qubot 建置兩套自動化學習迴圈。（來源：GitHub Blog · AI &amp; ML https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/）</description>
+      <pubDate>Thu, 24 Dec 2026 00:23:34 +0000</pubDate>
+      <guid isPermaLink="false">issue-ba736f53b5e53bef/c0c57f6011b7b19bfe73</guid>
+    </item>
+    <item>
+      <title>TACT-Bench：測試工具使用代理面對適應性對話威脅</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-c1aa9878e1db8bea/index.html#story-d59f1ddcb4b89280ea6c</link>
+      <category>Agent 與開發</category>
+      <description>研究報告指出，TACT-Base 的攻擊誘發失敗率比四種相容的攻擊基準高 17.53%。 TACT-TrustPrime 的攻擊誘發失敗率又增加 17.01%。（來源：arXiv cs.CR https://arxiv.org/abs/2611.31756）</description>
+      <pubDate>Mon, 21 Dec 2026 22:44:50 +0000</pubDate>
+      <guid isPermaLink="false">issue-c1aa9878e1db8bea/d59f1ddcb4b89280ea6c</guid>
+    </item>
+    <item>
+      <title>Glassbox：探測小型語言模型內部訊號以改善驗證與推理</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-c1aa9878e1db8bea/index.html#story-9be2f67f71da1e7853c3</link>
+      <category>模型與產品</category>
+      <description>作者報告，在數學、法律與醫療基準上，Qwen3.5-9B 注意力頭探針偵測錯誤 GPT 答案的平均 AUROC 為 0.824，高於同模型提示為評審時的 0.789。（來源：arXiv cs.LG https://arxiv.org/abs/2612.29452）</description>
+      <pubDate>Mon, 21 Dec 2026 22:44:50 +0000</pubDate>
+      <guid isPermaLink="false">issue-c1aa9878e1db8bea/9be2f67f71da1e7853c3</guid>
+    </item>
+    <item>
+      <title>PACE-Bench：評估大型語言模型的運動科學推理與安全運動處方</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-c1aa9878e1db8bea/index.html#story-a83e2d2f97977420d708</link>
+      <category>模型與產品</category>
+      <description>摘要指出，取得最高原始處方分數的模型，也曾在高風險情境提供未經授權的運動計畫。 套用安全閘門後，GPT-6.2-sol 在該評測中以 87.85 分排名第一。（來源：arXiv cs.AI https://arxiv.org/abs/2612.28470）</description>
+      <pubDate>Mon, 21 Dec 2026 22:44:50 +0000</pubDate>
+      <guid isPermaLink="false">issue-c1aa9878e1db8bea/a83e2d2f97977420d708</guid>
+    </item>
+    <item>
+      <title>從人類到視覺語言模型的規範推理</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-c1aa9878e1db8bea/index.html#story-d1371f29e1f96ddce684</link>
+      <category>模型與產品</category>
+      <description>作者指出，微調可能讓模型更謹慎，但不一定能穩定改善其區分安全與不安全情境的能力。（來源：arXiv cs.CL https://arxiv.org/abs/2612.30604）</description>
+      <pubDate>Mon, 21 Dec 2026 22:44:50 +0000</pubDate>
+      <guid isPermaLink="false">issue-c1aa9878e1db8bea/d1371f29e1f96ddce684</guid>
+    </item>
+    <item>
+      <title>以代理原生可重用工具原語打造大型語言模型工具使用框架</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-c1aa9878e1db8bea/index.html#story-1e3247c50966c193d813</link>
+      <category>Agent 與開發</category>
+      <description>作者介紹 ToolFace，這是一個收錄 25,519 個函式的集中式工具庫。（來源：arXiv cs.AI https://arxiv.org/abs/2609.01736）</description>
+      <pubDate>Mon, 21 Dec 2026 22:44:50 +0000</pubDate>
+      <guid isPermaLink="false">issue-c1aa9878e1db8bea/1e3247c50966c193d813</guid>
+    </item>
+    <item>
+      <title>TRIM：從模型中間狀態進行免訓練檢索</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-c1aa9878e1db8bea/index.html#story-d5aa5b3639ee71eac106</link>
+      <category>RAG</category>
+      <description>作者報告，TRIM 的提早退出檢索流程保留了完整深度 nDCG@10 的 91.6%。（來源：arXiv cs.IR https://arxiv.org/abs/2612.29933）</description>
+      <pubDate>Mon, 21 Dec 2026 22:44:50 +0000</pubDate>
+      <guid isPermaLink="false">issue-c1aa9878e1db8bea/d5aa5b3639ee71eac106</guid>
+    </item>
+    <item>
+      <title>Google Agent Development Kit 2.17.1 更新</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-c1aa9878e1db8bea/index.html#story-e329d83fa782d5c29906</link>
+      <category>Agent 與開發</category>
+      <description>Google ADK 更新會將工作階段 ID 傳遞給 LiteLLM 代理，以利下游追蹤情境。 更新也擴大對未標版本號 Gemini 模型名稱的支援。（來源：Google Agent Development Kit https://github.com/google/adk-python/releases/tag/v2.17.1）</description>
+      <pubDate>Mon, 21 Dec 2026 22:44:50 +0000</pubDate>
+      <guid isPermaLink="false">issue-c1aa9878e1db8bea/e329d83fa782d5c29906</guid>
+    </item>
+    <item>
+      <title>微軟：攻擊者濫用代理式框架發動軟體供應鏈攻擊</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-7e5dd3ae73e45214/index.html#story-dbe3e58ab6846be2558e</link>
+      <category>AI 資安</category>
+      <description>微軟稱，這波攻擊透過 SerDia 更新程式將竊取憑證的惡意軟體送達數百個組織的端點。 微軟觀察到攻擊者透過遭入侵的更新程式重新傳送收集程式，並反覆調整及執行收集邏輯。（來源：Microsoft Security Blog · AI &amp; ML https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/）</description>
+      <pubDate>Sat, 19 Dec 2026 16:00:55 +0000</pubDate>
+      <guid isPermaLink="false">issue-7e5dd3ae73e45214/dbe3e58ab6846be2558e</guid>
+    </item>
+    <item>
+      <title>Anthropic 提出在前沿 AI 公司嵌入獨立評估者的政策原則</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-7e5dd3ae73e45214/index.html#story-18c4d44b746c5f8c7875</link>
+      <category>AI 治理</category>
+      <description>Anthropic 主張，應在整個產業要求嵌入式獨立評估，並呼籲政策制定者於 2027 年立法。 Anthropic 表示此做法仍在實驗階段，安全細節與商業機密如何保護等問題仍待處理。（來源：Anthropic News https://www.anthropic.com/news/policy-principles-embedded-evaluators）</description>
+      <pubDate>Sat, 19 Dec 2026 16:00:55 +0000</pubDate>
+      <guid isPermaLink="false">issue-7e5dd3ae73e45214/18c4d44b746c5f8c7875</guid>
+    </item>
+    <item>
+      <title>微軟研究：移除模型拒答行為，不代表底層安全防禦失效</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-7e5dd3ae73e45214/index.html#story-a70ebebad4f48ceb6c7e</link>
+      <category>AI 資安</category>
+      <description>微軟研究團隊指出，移除拒答行為不一定會擊敗另一層安全防禦。（來源：Microsoft Research Blog https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/）</description>
+      <pubDate>Sat, 19 Dec 2026 16:00:55 +0000</pubDate>
+      <guid isPermaLink="false">issue-7e5dd3ae73e45214/a70ebebad4f48ceb6c7e</guid>
+    </item>
+    <item>
+      <title>Microsoft Foundry 為提示代理加入 Git 與 GitHub Actions 部署流程</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-7e5dd3ae73e45214/index.html#story-319db5feec3109fb7d62</link>
+      <category>Agent 與開發</category>
+      <description>Microsoft Foundry 的提示代理流程可透過 GitHub Actions 部署，並在新版本正式上線前進行測試。 文章註明，azd 對提示代理的支援目前仍在預覽階段。（來源：Microsoft Foundry Blog https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/）</description>
+      <pubDate>Sat, 19 Dec 2026 16:00:55 +0000</pubDate>
+      <guid isPermaLink="false">issue-7e5dd3ae73e45214/319db5feec3109fb7d62</guid>
+    </item>
+    <item>
+      <title>LangSmith 調整 CLI，讓程式開發代理更容易處理錯誤</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-7e5dd3ae73e45214/index.html#story-cd48d5936e1429b757bc</link>
+      <category>Agent 與開發</category>
+      <description>LangChain 表示，CLI 的各個結束代碼會對應到單一失敗類型，供代理判斷後續處理方式。（來源：LangChain Blog https://www.langchain.com/blog/building-a-cli-for-coding-agents）</description>
+      <pubDate>Sat, 19 Dec 2026 16:00:55 +0000</pubDate>
+      <guid isPermaLink="false">issue-7e5dd3ae73e45214/cd48d5936e1429b757bc</guid>
+    </item>
+    <item>
+      <title>AWS 分享以人為覆核的多代理銀行帳戶工作流程</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-7e5dd3ae73e45214/index.html#story-90c969e3b2294ee0040a</link>
+      <category>Agent 與開發</category>
+      <description>AWS 描述的多代理流程包含準備銀行申請文件及閱讀銀行往來等工作。（來源：AWS Machine Learning Blog https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/）</description>
+      <pubDate>Sat, 19 Dec 2026 16:00:55 +0000</pubDate>
+      <guid isPermaLink="false">issue-7e5dd3ae73e45214/90c969e3b2294ee0040a</guid>
+    </item>
+    <item>
+      <title>Apple Xcode 正式整合 GitHub Copilot 代理功能</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-7e5dd3ae73e45214/index.html#story-2178b5d37e6e516acd37</link>
+      <category>Agent 與開發</category>
+      <description>報導指出，Xcode 內建開發助理可委派 Copilot 分析既有專案、撰寫程式碼及進行跨檔案修改。（來源：iThome https://www.ithome.com.tw/news/181478）</description>
+      <pubDate>Sat, 19 Dec 2026 16:00:55 +0000</pubDate>
+      <guid isPermaLink="false">issue-7e5dd3ae73e45214/2178b5d37e6e516acd37</guid>
+    </item>
+    <item>
+      <title>AgentOrdeal：以可重現基準評估自主 AI 代理安全性</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-c72bfc7456790b01/index.html#story-5a2c1697815885303762</link>
+      <category>AI 資安</category>
+      <description>作者報告，在映射的安全情境中，LLM 輔助重播最初僅偵測到 45 起事件中的 3 起（6.7%）。（來源：arXiv cs.CR https://arxiv.org/abs/2612.25601）</description>
+      <pubDate>Thu, 17 Dec 2026 13:02:39 +0000</pubDate>
+      <guid isPermaLink="false">issue-c72bfc7456790b01/5a2c1697815885303762</guid>
+    </item>
+    <item>
+      <title>微軟：NemesIIS 蠕蟲擴大 IIS 漏洞的自動化傳播風險</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-c72bfc7456790b01/index.html#story-2db0cc67e94953b6f3d2</link>
+      <category>AI 資安</category>
+      <description>微軟表示，NemesIIS（CVE-2026-142748）蠕蟲正鎖定執行 ASP.NET on .NET Framework 的對外 IIS 伺服器。 遭入侵後，蠕蟲會建立持續性、掃描其他易受攻擊的 IIS 伺服器，並嘗試繼續擴散。（來源：Microsoft Security Blog · AI &amp; ML https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/）</description>
+      <pubDate>Thu, 17 Dec 2026 13:02:39 +0000</pubDate>
+      <guid isPermaLink="false">issue-c72bfc7456790b01/2db0cc67e94953b6f3d2</guid>
+    </item>
+    <item>
+      <title>日本數位廳發布政府資訊系統 AI 驅動開發指引</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-c72bfc7456790b01/index.html#story-824e183848c15e865de8</link>
+      <category>AI 治理</category>
+      <description>報導指出，日本數位廳指引涵蓋 AI 工具選擇、機敏資料管理、政府資訊採購、軟體品質及資安。（來源：iThome https://www.ithome.com.tw/news/181446）</description>
+      <pubDate>Thu, 17 Dec 2026 13:02:39 +0000</pubDate>
+      <guid isPermaLink="false">issue-c72bfc7456790b01/824e183848c15e865de8</guid>
+    </item>
+    <item>
+      <title>Google ADK 2.17.0 加入分類路由與 MCP 伺服器匯出功能</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-c72bfc7456790b01/index.html#story-d78cbd0e7ca3591ecd92</link>
+      <category>Agent 與開發</category>
+      <description>ADK 2.17.0 擴充分類器能力，加入多問題路由及 Vertex AI Decisions API 支援。 此版本可將完整 ADK App 匯出為 MCP 伺服器。（來源：Google Agent Development Kit https://github.com/google/adk-python/releases/tag/v2.17.0）</description>
+      <pubDate>Thu, 17 Dec 2026 13:02:39 +0000</pubDate>
+      <guid isPermaLink="false">issue-c72bfc7456790b01/d78cbd0e7ca3591ecd92</guid>
+    </item>
+    <item>
+      <title>研究：檢索效益可作為小型 RAG 模型偏好訊號，但不足以代表語意正確</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-c72bfc7456790b01/index.html#story-a8c0709539f2dc9eb38a</link>
+      <category>RAG</category>
+      <description>作者指出，依答案結果建立的偏好訊號，尚不足以作為語意正確或忠實使用證據的充分代理指標。（來源：arXiv cs.IR https://arxiv.org/abs/2612.25176）</description>
+      <pubDate>Thu, 17 Dec 2026 13:02:39 +0000</pubDate>
+      <guid isPermaLink="false">issue-c72bfc7456790b01/a8c0709539f2dc9eb38a</guid>
+    </item>
+  </channel>
+</rss>

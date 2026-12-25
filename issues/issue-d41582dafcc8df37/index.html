@@ -2,7 +2,7 @@
 <html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; font-src data:; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer"><meta name="description" content="每兩天精選 AI 技術、Agent、RAG、資安與治理資訊，附可查證來源。">
-<title>AI Tech Observer｜2026.11.07</title><link rel="stylesheet" href="../../assets/style.css"><script defer src="../../assets/app.js"></script></head>
+<title>AI Tech Observer｜2026.11.07</title><link rel="stylesheet" href="../../assets/style.css"><link rel="alternate" type="application/rss+xml" title="AI Tech Observer" href="../../feed.xml"><script defer src="../../assets/app.js"></script></head>
 <body><a class="skip-link" href="#latest">跳到本期文章</a><div class="paper"><header class="masthead">
 <h1 lang="en"><a href="../../index.html">AI Tech Observer</a></h1></header>
 <nav class="nav" aria-label="主要導覽"><a href="../../index.html">本期精選</a><a href="../../releases/index.html">模型發布</a><a href="../../archive/index.html">歷期報紙</a></nav>
@@ -14,8 +14,8 @@
 <search class="source-search" hidden><label for="source-query">搜尋本期來源</label>
 <input id="source-query" type="search" placeholder="來源名稱或文章標題" spellcheck="false" autocorrect="off" autocapitalize="none" enterkeyhint="search">
 <p id="source-search-status" role="status"></p></search>
-<ul id="source-index" class="source-index"><li data-original-title="Progress on provable inference for large language models"><a href="#story-43862ef771dfba655e31">Anthropic公布可驗證推論研究進展</a><span>Anthropic Research</span></li><li data-original-title="How scientists use Claude"><a href="#story-7951c5b8003d194fd80a">Anthropic分析科學家如何使用Claude</a><span>Anthropic Research</span></li><li data-original-title="How We Optimized Browser Use for Deep Agents"><a href="#story-449a5ebbef16a4baad1e">LangChain分享如何最佳化Deep Agents瀏覽器操作</a><span>LangChain Blog</span></li><li data-original-title="Managed Deep Agents v0.10: Browser Use and Async Subagents"><a href="#story-572d42d7bf6d0efe0ab6">Managed Deep Agents v0.10加入瀏覽器與非同步子代理</a><span>LangChain Blog</span></li><li data-original-title="Partnering with Hacktron to find vulnerabilities in OpenAI’s systems"><a href="#story-a0a44ed09dc9a1089b4e">OpenAI與Hacktron合作尋找系統漏洞</a><span>OpenAI Newsroom</span></li><li data-original-title="OpenAI揭露AI助理個人化瓶頸，模型仍難善用過往對話"><a href="#story-883f68419f9581b126bc">OpenAI研究顯示AI助理仍難有效運用歷史對話</a><span>iThome</span></li><li data-original-title="How Claude marks AI-generated content | Claude Help Center"><a href="#story-042fb889688a1d90f49e">Anthropic擴大Claude文字浮水印支援並說明限制</a><span>Claude Help Center</span></li></ul></details><p>本期重選版本 · <a href="../../issues/issue-7452344c1f4f3ecd/index.html">查看前一版</a></p>
-<div class="stories"><article class="story lead-story" id="story-43862ef771dfba655e31">
+<ul id="source-index" class="source-index"><li data-original-title="Progress on provable inference for large language models"><a href="#story-43862ef771dfba655e31">Anthropic公布可驗證推論研究進展</a><span>Anthropic Research</span></li><li data-original-title="How scientists use Claude"><a href="#story-7951c5b8003d194fd80a">Anthropic分析科學家如何使用Claude</a><span>Anthropic Research</span></li><li data-original-title="How We Optimized Browser Use for Deep Agents"><a href="#story-449a5ebbef16a4baad1e">LangChain分享如何最佳化Deep Agents瀏覽器操作</a><span>LangChain Blog</span></li><li data-original-title="Managed Deep Agents v0.10: Browser Use and Async Subagents"><a href="#story-572d42d7bf6d0efe0ab6">Managed Deep Agents v0.10加入瀏覽器與非同步子代理</a><span>LangChain Blog</span></li><li data-original-title="Partnering with Hacktron to find vulnerabilities in OpenAI’s systems"><a href="#story-a0a44ed09dc9a1089b4e">OpenAI與Hacktron合作尋找系統漏洞</a><span>OpenAI Newsroom</span></li><li data-original-title="OpenAI揭露AI助理個人化瓶頸，模型仍難善用過往對話"><a href="#story-883f68419f9581b126bc">OpenAI研究顯示AI助理仍難有效運用歷史對話</a><span>iThome</span></li><li data-original-title="How Claude marks AI-generated content | Claude Help Center"><a href="#story-042fb889688a1d90f49e">Anthropic擴大Claude文字浮水印支援並說明限制</a><span>Claude Help Center</span></li></ul></details><p>本期重選版本 · <a href="../../issues/issue-7452344c1f4f3ecd/index.html">查看前一版</a></p><fieldset class="topic-filter" hidden><legend>主題</legend><label><input type="radio" name="topic" value="" checked><span>全部 7</span></label><label><input type="radio" name="topic" value="security"><span>AI 資安 1</span></label><label><input type="radio" name="topic" value="agents"><span>Agent 與開發 2</span></label><label><input type="radio" name="topic" value="models"><span>模型與產品 4</span></label></fieldset>
+<div class="stories"><article class="story lead-story" id="story-43862ef771dfba655e31" data-topic="models">
       <div class="story-kicker"><span>模型與產品</span><span class="tag essential">本期必讀</span></div>
       <h3>Anthropic公布可驗證推論研究進展</h3><p class="original-title" lang="en">Progress on provable inference for large language models</p>
       <div class="claim-text"><p>Anthropic發布FlashProve開源原型，探索以零知識證明驗證回應是否由指定模型產生。</p><p>在Llama 4 Maverick量化模型測試中，單次1,024-token請求的證明大小約為19 MB，但GPU時間約是vLLM的70至95倍。</p></div>
@@ -23,12 +23,12 @@
       <p class="takeaway" lang="en">Anthropic released FlashProve, an open-source prototype for provable inference.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>內容為Anthropic研究文章與其報告的結果，主要是原型展示；未見獨立重現或生產環境驗證。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://www.anthropic.com/research/provable-inference">open-source performant prototype</blockquote><blockquote cite="https://www.anthropic.com/research/provable-inference">proof size of ~19 MB</blockquote>
+        <p>內容為Anthropic研究文章與其報告的結果，主要是原型展示；未見獨立重現或生產環境驗證。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://www.anthropic.com/research/provable-inference">open-source performant prototype…</blockquote><blockquote cite="https://www.anthropic.com/research/provable-inference">proof size of ~19 MB…</blockquote>
         <p class="evidence-source">Anthropic Research · 2026.11.02</p></details>
         <a class="story-source" href="https://www.anthropic.com/research/provable-inference" title="Anthropic Research" target="_blank" rel="noopener noreferrer"><span>Anthropic Research</span><span aria-hidden="true">↗</span></a>
         <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-11-02T00:00:00+00:00">2026.11.02</time></span>
       </footer>
-    </article><article class="story lead-story" id="story-7951c5b8003d194fd80a">
+    </article><article class="story lead-story" id="story-7951c5b8003d194fd80a" data-topic="models">
       <div class="story-kicker"><span>模型與產品</span><span class="tag essential">本期必讀</span></div>
       <h3>Anthropic分析科學家如何使用Claude</h3><p class="original-title" lang="en">How scientists use Claude</p>
       <div class="claim-text"><p>Anthropic以隱私保護方法分析20.7萬個Claude與Claude Code研究工作階段。</p><p>報告指出，資料分析約占Claude工作階段的三分之一，研究人員較少用Claude進行想法生成與資料蒐集。</p></div>
@@ -36,12 +36,12 @@
       <p class="takeaway" lang="en">Anthropic studied how scientists use Claude across research fields and tasks.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>研究分析的是Anthropic消費方案工作階段的分類資料；樣本、分類器與研究方法由Anthropic說明，未見外部驗證。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://www.anthropic.com/research/how-researchers-use-claude">207,000 Claude and Claude Code research sessions</blockquote><blockquote cite="https://www.anthropic.com/research/how-researchers-use-claude">about one-third of sessions</blockquote>
+        <p>研究分析的是Anthropic消費方案工作階段的分類資料；樣本、分類器與研究方法由Anthropic說明，未見外部驗證。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://www.anthropic.com/research/how-researchers-use-claude">207,000 Claude and Claude Code research sessions…</blockquote><blockquote cite="https://www.anthropic.com/research/how-researchers-use-claude">about one-third of sessions…</blockquote>
         <p class="evidence-source">Anthropic Research · 2026.11.05</p></details>
         <a class="story-source" href="https://www.anthropic.com/research/how-researchers-use-claude" title="Anthropic Research" target="_blank" rel="noopener noreferrer"><span>Anthropic Research</span><span aria-hidden="true">↗</span></a>
         <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-11-05T00:00:00+00:00">2026.11.05</time></span>
       </footer>
-    </article><article class="story " id="story-449a5ebbef16a4baad1e">
+    </article><article class="story " id="story-449a5ebbef16a4baad1e" data-topic="agents">
       <div class="story-kicker"><span>Agent 與開發</span></div>
       <h3>LangChain分享如何最佳化Deep Agents瀏覽器操作</h3><p class="original-title" lang="en">How We Optimized Browser Use for Deep Agents</p>
       <div class="claim-text"><p>LangChain比較七種工具組合後，宣稱Stagehand在WebVoyager的100項任務中通過率最高，達90%。</p><p>LangChain指出Stagehand的程式碼模式可減少模型往返，並讓每項任務平均使用10個步驟，而Playwright MCP為26個。</p></div>
@@ -49,12 +49,12 @@
       <p class="takeaway" lang="en">LangChain reports that tool design strongly affects browser-agent cost and success.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>數據來自LangChain自選工具、模型與基準測試；屬發布者測試結果，未代表所有網站或代理設定。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents">passed the most (90%)</blockquote><blockquote cite="https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents">averaged 10 steps per task</blockquote>
+        <p>數據來自LangChain自選工具、模型與基準測試；屬發布者測試結果，未代表所有網站或代理設定。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents">passed the most (90%)…</blockquote><blockquote cite="https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents">averaged 10 steps per task…</blockquote>
         <p class="evidence-source">LangChain Blog · 2026.11.04</p></details>
         <a class="story-source" href="https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents" title="LangChain Blog" target="_blank" rel="noopener noreferrer"><span>LangChain Blog</span><span aria-hidden="true">↗</span></a>
         <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-11-03T16:00:00+00:00">2026.11.04</time></span>
       </footer>
-    </article><article class="story " id="story-572d42d7bf6d0efe0ab6">
+    </article><article class="story " id="story-572d42d7bf6d0efe0ab6" data-topic="agents">
       <div class="story-kicker"><span>Agent 與開發</span></div>
       <h3>Managed Deep Agents v0.10加入瀏覽器與非同步子代理</h3><p class="original-title" lang="en">Managed Deep Agents v0.10: Browser Use and Async Subagents</p>
       <div class="claim-text"><p>LangChain表示Managed Deep Agents v0.10新增瀏覽器使用與非同步子代理，讓長任務在背景執行。</p><p>登入時可將瀏覽器交給使用者操作，使密碼不進入模型訊息或追蹤記錄。</p></div>
@@ -62,12 +62,12 @@
       <p class="takeaway" lang="en">Managed Deep Agents v0.10 adds browser use and asynchronous subagents.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>內容是LangChain的產品公告與功能說明；未提供跨平台安全性或實際部署成效的獨立評估。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://www.langchain.com/blog/managed-deep-agents-browser-use-and-asynchronous-subagents">adds browser use</blockquote><blockquote cite="https://www.langchain.com/blog/managed-deep-agents-browser-use-and-asynchronous-subagents">your password never ends up</blockquote>
+        <p>內容是LangChain的產品公告與功能說明；未提供跨平台安全性或實際部署成效的獨立評估。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://www.langchain.com/blog/managed-deep-agents-browser-use-and-asynchronous-subagents">adds browser use…</blockquote><blockquote cite="https://www.langchain.com/blog/managed-deep-agents-browser-use-and-asynchronous-subagents">your password never ends up…</blockquote>
         <p class="evidence-source">LangChain Blog · 2026.10.30</p></details>
         <a class="story-source" href="https://www.langchain.com/blog/managed-deep-agents-browser-use-and-asynchronous-subagents" title="LangChain Blog" target="_blank" rel="noopener noreferrer"><span>LangChain Blog</span><span aria-hidden="true">↗</span></a>
         <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-10-29T16:54:00+00:00">2026.10.30</time></span>
       </footer>
-    </article><article class="story " id="story-a0a44ed09dc9a1089b4e">
+    </article><article class="story " id="story-a0a44ed09dc9a1089b4e" data-topic="security">
       <div class="story-kicker"><span>AI 資安</span></div>
       <h3>OpenAI與Hacktron合作尋找系統漏洞</h3><p class="original-title" lang="en">Partnering with Hacktron to find vulnerabilities in OpenAI’s systems</p>
       <div class="claim-text"><p>OpenAI宣布與Hacktron合作尋找漏洞、測試第三方服務連線並強化防禦。</p></div>
@@ -75,12 +75,12 @@
       <p class="takeaway" lang="en">OpenAI is partnering with Hacktron to find vulnerabilities and strengthen defenses.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>證據僅為OpenAI Newsroom的摘要，沒有合作範圍、測試方法或成果細節；屬發布者主張。</p><p class="evidence-label">僅閱讀 Feed 摘錄 · 發布者主張</p><blockquote cite="https://openai.com/index/partnering-with-hacktron">partnering with Hacktron to find vulnerabilities</blockquote>
+        <p>證據僅為OpenAI Newsroom的摘要，沒有合作範圍、測試方法或成果細節；屬發布者主張。</p><p class="evidence-label">僅閱讀 Feed 摘錄 · 發布者主張</p><blockquote cite="https://openai.com/index/partnering-with-hacktron">partnering with Hacktron to find vulnerabilities…</blockquote>
         <p class="evidence-source">OpenAI Newsroom · 2026.11.06</p></details>
         <a class="story-source" href="https://openai.com/index/partnering-with-hacktron" title="OpenAI Newsroom" target="_blank" rel="noopener noreferrer"><span>OpenAI Newsroom</span><span aria-hidden="true">↗</span></a>
         <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-11-06T08:00:00+00:00">2026.11.06</time></span>
       </footer>
-    </article><article class="story " id="story-883f68419f9581b126bc">
+    </article><article class="story " id="story-883f68419f9581b126bc" data-topic="models">
       <div class="story-kicker"><span>模型與產品</span></div>
       <h3>OpenAI研究顯示AI助理仍難有效運用歷史對話</h3><p class="original-title" lang="zh-TW">OpenAI揭露AI助理個人化瓶頸，模型仍難善用過往對話</p>
       <div class="claim-text"><p>iThome報導OpenAI的LifeVal評測涵蓋169項日常任務，模型在需要從歷史對話取得資訊的條件中平均達標率為33.33%。</p><p>當背景資訊被模擬放入歷史對話，相關條件達標率由55.8%降至41.5%。</p></div>
@@ -88,12 +88,12 @@
       <p class="takeaway" lang="en">OpenAI’s LifeVal report highlights persistent limits in using conversational history.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>證據來自iThome對OpenAI研究的報導；完整任務資料集與評測程式未釋出，且未提供論文所用模型的完整資訊。</p><p class="evidence-label">已擷取網頁文字 · 二手報導</p><blockquote cite="https://www.ithome.com.tw/news/180267">平均達標率僅33.33%</blockquote><blockquote cite="https://www.ithome.com.tw/news/180267">達標率從55.8%降至41.5%</blockquote>
+        <p>證據來自iThome對OpenAI研究的報導；完整任務資料集與評測程式未釋出，且未提供論文所用模型的完整資訊。</p><p class="evidence-label">已擷取網頁文字 · 二手報導</p><blockquote cite="https://www.ithome.com.tw/news/180267">平均達標率僅33.33%…</blockquote><blockquote cite="https://www.ithome.com.tw/news/180267">達標率從55.8%降至41.5%…</blockquote>
         <p class="evidence-source">iThome · 日期未確認</p></details>
         <a class="story-source" href="https://www.ithome.com.tw/news/180267" title="iThome" target="_blank" rel="noopener noreferrer"><span>iThome</span><span aria-hidden="true">↗</span></a>
         <span class="story-date"><span class="meta-full">發布 </span><span>日期未確認</span></span>
       </footer>
-    </article><article class="story " id="story-042fb889688a1d90f49e">
+    </article><article class="story " id="story-042fb889688a1d90f49e" data-topic="models">
       <div class="story-kicker"><span>模型與產品</span><span class="tag follow">後續追蹤</span></div>
       <h3>Anthropic擴大Claude文字浮水印支援並說明限制</h3><p class="original-title" lang="en">How Claude marks AI-generated content | Claude Help Center</p>
       <div class="claim-text"><p>Anthropic說明，支援模型的生成文字會嵌入浮水印，檔案則可加入C2PA內容憑證。</p><p>官方提醒，偵測到Claude標記只表示內容可能曾由Claude生成或處理，並不能單獨確認完整來源。</p></div>
@@ -101,10 +101,10 @@
       <p class="takeaway" lang="en">Anthropic is expanding Claude marking while emphasizing that detection is not conclusive.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>內容來自Anthropic說明文件；浮水印偵測仍是私人預覽，且部分模型、參數與平台存在支援限制。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content">Generated text will carry embedded watermarks</blockquote><blockquote cite="https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content">not fully conclusive</blockquote>
+        <p>內容來自Anthropic說明文件；浮水印偵測仍是私人預覽，且部分模型、參數與平台存在支援限制。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content">Generated text will carry embedded watermarks…</blockquote><blockquote cite="https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content">not fully conclusive…</blockquote>
         <p class="evidence-source">Claude Help Center · 2026.11.04</p></details>
         <a class="story-source" href="https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content" title="Claude Help Center" target="_blank" rel="noopener noreferrer"><span>Claude Help Center</span><span aria-hidden="true">↗</span></a>
         <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-11-03T18:42:50+00:00">2026.11.04</time></span>
       </footer>
     </article></div></section></main>
-<footer class="paper-footer"><a href="#latest">回到本期 ↑</a></footer></div></body></html>
+<footer class="paper-footer"><a href="#latest">回到本期 ↑</a> · <a href="../../feed.xml">RSS 訂閱</a></footer></div></body></html>

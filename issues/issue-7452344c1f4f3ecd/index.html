@@ -2,7 +2,7 @@
 <html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; font-src data:; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer"><meta name="description" content="每兩天精選 AI 技術、Agent、RAG、資安與治理資訊，附可查證來源。">
-<title>AI Tech Observer｜2026.11.07</title><link rel="stylesheet" href="../../assets/style.css"><script defer src="../../assets/app.js"></script></head>
+<title>AI Tech Observer｜2026.11.07</title><link rel="stylesheet" href="../../assets/style.css"><link rel="alternate" type="application/rss+xml" title="AI Tech Observer" href="../../feed.xml"><script defer src="../../assets/app.js"></script></head>
 <body><a class="skip-link" href="#latest">跳到本期文章</a><div class="paper"><header class="masthead">
 <h1 lang="en"><a href="../../index.html">AI Tech Observer</a></h1></header>
 <nav class="nav" aria-label="主要導覽"><a href="../../index.html">本期精選</a><a href="../../releases/index.html">模型發布</a><a href="../../archive/index.html">歷期報紙</a></nav>
@@ -14,8 +14,8 @@
 <search class="source-search" hidden><label for="source-query">搜尋本期來源</label>
 <input id="source-query" type="search" placeholder="來源名稱或文章標題" spellcheck="false" autocorrect="off" autocapitalize="none" enterkeyhint="search">
 <p id="source-search-status" role="status"></p></search>
-<ul id="source-index" class="source-index"><li data-original-title="GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents"><a href="#story-9434ac3945d97bda5d81">GPT-6 Cyber：漏洞研究能力提升，評測結果須連同授權範圍閱讀</a><span>OpenAI</span></li><li data-original-title="How Claude marks AI-generated content"><a href="#story-042fb889688a1d90f49e">Claude 內容溯源：文字浮水印與 C2PA 需分開理解</a><span>Claude Help Center</span></li><li data-original-title="llm 0.37"><a href="#story-8fbbc27028afdfad518c">LLM 0.37：增加相容端點設定，擴充多模態 embedding 介面</a><span>Simon Willison</span></li><li data-original-title="datasette-agent 0.5a0"><a href="#story-abbb96cf14716a168d88">Datasette Agent 0.5a0：讓對話與資料表、查詢頁面並排</a><span>Simon Willison</span></li><li data-original-title="Qwen 3.8 27B on my laptop can interpret model weights, too"><a href="#story-f1a111e72742f0df3d87">Qwen 本機權重辨識實驗：有成功案例，也有失敗邊界</a><span>Simon Willison</span></li></ul></details>
-<div class="stories"><article class="story lead-story" id="story-9434ac3945d97bda5d81">
+<ul id="source-index" class="source-index"><li data-original-title="GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents"><a href="#story-9434ac3945d97bda5d81">GPT-6 Cyber：漏洞研究能力提升，評測結果須連同授權範圍閱讀</a><span>OpenAI</span></li><li data-original-title="How Claude marks AI-generated content"><a href="#story-042fb889688a1d90f49e">Claude 內容溯源：文字浮水印與 C2PA 需分開理解</a><span>Claude Help Center</span></li><li data-original-title="llm 0.37"><a href="#story-8fbbc27028afdfad518c">LLM 0.37：增加相容端點設定，擴充多模態 embedding 介面</a><span>Simon Willison</span></li><li data-original-title="datasette-agent 0.5a0"><a href="#story-abbb96cf14716a168d88">Datasette Agent 0.5a0：讓對話與資料表、查詢頁面並排</a><span>Simon Willison</span></li><li data-original-title="Qwen 3.8 27B on my laptop can interpret model weights, too"><a href="#story-f1a111e72742f0df3d87">Qwen 本機權重辨識實驗：有成功案例，也有失敗邊界</a><span>Simon Willison</span></li></ul></details><fieldset class="topic-filter" hidden><legend>主題</legend><label><input type="radio" name="topic" value="" checked><span>全部 5</span></label><label><input type="radio" name="topic" value="security"><span>AI 資安 1</span></label><label><input type="radio" name="topic" value="governance"><span>AI 治理 1</span></label><label><input type="radio" name="topic" value="rag"><span>RAG 1</span></label><label><input type="radio" name="topic" value="agents"><span>Agent 與開發 1</span></label><label><input type="radio" name="topic" value="research"><span>研究與實作 1</span></label></fieldset>
+<div class="stories"><article class="story lead-story" id="story-9434ac3945d97bda5d81" data-topic="security">
       <div class="story-kicker"><span>AI 資安</span><span class="tag essential">本期必讀</span></div>
       <h3>GPT-6 Cyber：漏洞研究能力提升，評測結果須連同授權範圍閱讀</h3><p class="original-title" lang="en">GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents</p>
       <div class="claim-text"><p>OpenAI 公布 GPT-6 Cyber 在 ExploitGym 的成績為 48.5%，前代 GPT-5.6 Cyber 為 32.1%。</p><p>OpenAI 表示，研究團隊運用該模型在 Firefox 找出 81 個先前未知的高嚴重性弱點。</p></div>
@@ -23,12 +23,12 @@
       <p class="takeaway" lang="en">OpenAI reports stronger exploit research results; benchmark scores do not replace scoped security evaluation.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>依據 OpenAI 官方公告與本次保存的短摘錄；數字為發布者報告，本站未獨立重現。特定基準與研究活動的結果，不能直接換算為任意環境的掃描成功率。</p><p class="evidence-label">文件短摘錄 · 發布者主張</p><blockquote cite="https://openai.com/index/introducing-gpt-6-cyber/">GPT‑6 Cyber scores 48.5%, up from 32.1% for GPT‑5.6 Cyber.</blockquote><blockquote cite="https://openai.com/index/introducing-gpt-6-cyber/">81 previously unknown high-severity vulnerabilities in Firefox</blockquote>
+        <p>依據 OpenAI 官方公告與本次保存的短摘錄；數字為發布者報告，本站未獨立重現。特定基準與研究活動的結果，不能直接換算為任意環境的掃描成功率。</p><p class="evidence-label">文件短摘錄 · 發布者主張</p><blockquote cite="https://openai.com/index/introducing-gpt-6-cyber/">GPT‑6 Cyber scores 48.5%, up from 32.1% for GPT‑5.6 Cyber.</blockquote><blockquote cite="https://openai.com/index/introducing-gpt-6-cyber/">81 previously unknown high-severity vulnerabilities in Firefox…</blockquote>
         <p class="evidence-source">OpenAI · 2026-11-05</p></details>
         <a class="story-source" href="https://openai.com/index/introducing-gpt-6-cyber/" title="OpenAI" target="_blank" rel="noopener noreferrer"><span>OpenAI</span><span aria-hidden="true">↗</span></a>
         <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-11-05">2026-11-05</time></span>
       </footer>
-    </article><article class="story lead-story" id="story-042fb889688a1d90f49e">
+    </article><article class="story lead-story" id="story-042fb889688a1d90f49e" data-topic="governance">
       <div class="story-kicker"><span>AI 治理</span><span class="tag essential">本期必讀</span></div>
       <h3>Claude 內容溯源：文字浮水印與 C2PA 需分開理解</h3><p class="original-title" lang="en">How Claude marks AI-generated content</p>
       <div class="claim-text"><p>Anthropic 說明，Claude 使用文字內嵌浮水印，以及檔案的 Content Credentials（C2PA）標記內容。</p><p>官方明確指出，沒有偵測到標記，不代表內容未經 AI 生成或處理。</p></div>
@@ -36,12 +36,12 @@
       <p class="takeaway" lang="en">Text watermarks and C2PA are provenance signals; an absent mark does not prove human authorship.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>依據官方說明與短摘錄；頁面僅顯示本週更新，無法確認精確發布日期。不同模型、平台與內容類型的支援範圍不同；這些標記不能單獨證明完整來源，也不是法律遵循認證。</p><p class="evidence-label">文件短摘錄 · 發布者主張</p><blockquote cite="https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content">watermarks embedded in text</blockquote><blockquote cite="https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content">Content Credentials (C2PA)</blockquote><blockquote cite="https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content">Lack of a detected mark doesn’t mean the content wasn’t AI-generated or processed.</blockquote>
+        <p>依據官方說明與短摘錄；頁面僅顯示本週更新，無法確認精確發布日期。不同模型、平台與內容類型的支援範圍不同；這些標記不能單獨證明完整來源，也不是法律遵循認證。</p><p class="evidence-label">文件短摘錄 · 發布者主張</p><blockquote cite="https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content">watermarks embedded in text…</blockquote><blockquote cite="https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content">Content Credentials (C2PA)…</blockquote><blockquote cite="https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content">Lack of a detected mark doesn’t mean the content wasn’t AI-generated or processed.</blockquote>
         <p class="evidence-source">Claude Help Center · 日期未確認</p></details>
         <a class="story-source" href="https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content" title="Claude Help Center" target="_blank" rel="noopener noreferrer"><span>Claude Help Center</span><span aria-hidden="true">↗</span></a>
         <span class="story-date"><span class="meta-full">發布 </span><span>日期未確認</span></span>
       </footer>
-    </article><article class="story lead-story" id="story-8fbbc27028afdfad518c">
+    </article><article class="story lead-story" id="story-8fbbc27028afdfad518c" data-topic="rag">
       <div class="story-kicker"><span>RAG</span><span class="tag essential">本期必讀</span></div>
       <h3>LLM 0.37：增加相容端點設定，擴充多模態 embedding 介面</h3><p class="original-title" lang="en">llm 0.37</p>
       <div class="claim-text"><p>Simon Willison 發布 LLM 0.37，新增 llm openai endpoint add 命令，方便設定使用 OpenAI 相容端點的模型。</p><p>此版讓 embedding 介面接受不同二進位內容型別；作者以能處理文字、音訊、圖片與影片的 Gemini Embedding 2 為例。</p></div>
@@ -49,12 +49,12 @@
       <p class="takeaway" lang="en">LLM 0.37 expands endpoint configuration and typed embedding inputs for multimodal model integrations.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>依據作者版本公告，未在本站環境測試各供應商整合。介面擴充不代表所有模型都支援多模態，也不代表第三方 API 免費。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://simonwillison.net/2026/Nov/2/llm/">llm openai endpoint add</blockquote><blockquote cite="https://simonwillison.net/2026/Nov/2/llm/">different binary content may have different content-type</blockquote><blockquote cite="https://simonwillison.net/2026/Nov/2/llm/">embed text, audio, images, and video</blockquote>
+        <p>依據作者版本公告，未在本站環境測試各供應商整合。介面擴充不代表所有模型都支援多模態，也不代表第三方 API 免費。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://simonwillison.net/2026/Nov/2/llm/">llm openai endpoint add…</blockquote><blockquote cite="https://simonwillison.net/2026/Nov/2/llm/">different binary content may have different content-type…</blockquote><blockquote cite="https://simonwillison.net/2026/Nov/2/llm/">embed text, audio, images, and video…</blockquote>
         <p class="evidence-source">Simon Willison · 2026.11.03</p></details>
         <a class="story-source" href="https://simonwillison.net/2026/Nov/2/llm/" title="Simon Willison" target="_blank" rel="noopener noreferrer"><span>Simon Willison</span><span aria-hidden="true">↗</span></a>
         <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-11-02T23:49:30+00:00">2026.11.03</time></span>
       </footer>
-    </article><article class="story " id="story-abbb96cf14716a168d88">
+    </article><article class="story " id="story-abbb96cf14716a168d88" data-topic="agents">
       <div class="story-kicker"><span>Agent 與開發</span></div>
       <h3>Datasette Agent 0.5a0：讓對話與資料表、查詢頁面並排</h3><p class="original-title" lang="en">datasette-agent 0.5a0</p>
       <div class="claim-text"><p>Datasette Agent 0.5a0 新增 panel，讓 Agent 對話在資料表或查詢等 Datasette 頁面旁顯示。</p><p>作者說明，搭配 datasette-apps 可以透過提示建立以資料庫為基礎的應用，再由旁邊的對話修改。</p></div>
@@ -62,12 +62,12 @@
       <p class="takeaway" lang="en">Datasette Agent adds a side panel that keeps database pages and agent chat visible together.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>這是作者的 alpha 版本公告。介面展示並非權限隔離、SQL 安全或正式環境可靠性的驗證；本站未操作其託管服務。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://simonwillison.net/2026/Nov/3/datasette-agent/">it lets the agent chat open and then sit next to pages from Datasette</blockquote><blockquote cite="https://simonwillison.net/2026/Nov/3/datasette-agent/">prompt a database-backed app into existence</blockquote>
+        <p>這是作者的 alpha 版本公告。介面展示並非權限隔離、SQL 安全或正式環境可靠性的驗證；本站未操作其託管服務。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://simonwillison.net/2026/Nov/3/datasette-agent/">it lets the agent chat open and then sit next to pages from Datasette…</blockquote><blockquote cite="https://simonwillison.net/2026/Nov/3/datasette-agent/">prompt a database-backed app into existence…</blockquote>
         <p class="evidence-source">Simon Willison · 2026.11.04</p></details>
         <a class="story-source" href="https://simonwillison.net/2026/Nov/3/datasette-agent/" title="Simon Willison" target="_blank" rel="noopener noreferrer"><span>Simon Willison</span><span aria-hidden="true">↗</span></a>
         <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-11-03T23:13:45+00:00">2026.11.04</time></span>
       </footer>
-    </article><article class="story " id="story-f1a111e72742f0df3d87">
+    </article><article class="story " id="story-f1a111e72742f0df3d87" data-topic="research">
       <div class="story-kicker"><span>研究與實作</span></div>
       <h3>Qwen 本機權重辨識實驗：有成功案例，也有失敗邊界</h3><p class="original-title" lang="en">Qwen 3.8 27B on my laptop can interpret model weights, too</p>
       <div class="claim-text"><p>Simon Willison 以本機 Qwen 3.8 27B 嘗試從小型遊戲網路權重辨識行為，聚焦不使用工具的設定。</p><p>作者記錄了多個辨識案例，也明確指出 Freeway 提示測試失敗。</p></div>
@@ -75,10 +75,10 @@
       <p class="takeaway" lang="en">A local Qwen experiment explores behavior inference from tiny policy weights, with clear failures and scope limits.</p>
       <footer class="source-line">
         <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
-        <p>單一作者的探索性重現，不是大型模型的通用可解釋性證明，也沒有證明能偵測模型投毒或後門。小型遊戲、長推論時間與未成功案例限制了可推廣性。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/">Can LLMs understand model behaviors from weights?</blockquote><blockquote cite="https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/">failed at the Freeway prompt</blockquote>
+        <p>單一作者的探索性重現，不是大型模型的通用可解釋性證明，也沒有證明能偵測模型投毒或後門。小型遊戲、長推論時間與未成功案例限制了可推廣性。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/">Can LLMs understand model behaviors from weights?</blockquote><blockquote cite="https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/">failed at the Freeway prompt…</blockquote>
         <p class="evidence-source">Simon Willison · 2026.11.04</p></details>
         <a class="story-source" href="https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/" title="Simon Willison" target="_blank" rel="noopener noreferrer"><span>Simon Willison</span><span aria-hidden="true">↗</span></a>
         <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-11-03T16:29:48+00:00">2026.11.04</time></span>
       </footer>
     </article></div></section></main>
-<footer class="paper-footer"><a href="#latest">回到本期 ↑</a></footer></div></body></html>
+<footer class="paper-footer"><a href="#latest">回到本期 ↑</a> · <a href="../../feed.xml">RSS 訂閱</a></footer></div></body></html>

@@ -27,3 +27,29 @@ if (sourceSearch) {
   filterSources();
   sourceSearch.hidden = false;
 }
+
+const topicFilter = document.querySelector(".topic-filter");
+
+if (topicFilter) {
+  const stories = Array.from(document.querySelectorAll(".story"));
+  const research = document.querySelector(".research-watch");
+
+  function filterStories() {
+    const topic = topicFilter.querySelector("input:checked").value;
+    for (const story of stories) story.hidden = Boolean(topic) && story.dataset.topic !== topic;
+    if (research) research.hidden = !research.querySelector(".story:not([hidden])");
+  }
+
+  // A link from the source list must always reach its story.
+  window.addEventListener("hashchange", () => {
+    const target = document.getElementById(location.hash.slice(1));
+    if (target?.closest("[hidden]")) {
+      topicFilter.querySelector('input[value=""]').checked = true;
+      filterStories();
+      target.scrollIntoView();
+    }
+  });
+  topicFilter.addEventListener("change", filterStories);
+  filterStories();
+  topicFilter.hidden = false;
+}

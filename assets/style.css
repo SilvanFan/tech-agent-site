@@ -82,6 +82,13 @@ details > summary { min-block-size: 44px; padding-block: .55rem; }
 .source-index a { display: flex; align-items: center; min-block-size: 44px; }
 .source-index span { display: block; }
 
+.topic-filter { display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin: 1rem 0 0; padding: 0; border: 0; min-inline-size: 0; }
+.topic-filter[hidden] { display: none; }
+.topic-filter legend { float: inline-start; margin-inline-end: 1rem; padding: 0; font-weight: 700; line-height: 44px; }
+.topic-filter label { display: inline-flex; align-items: center; gap: .4rem; min-block-size: 44px; cursor: pointer; }
+.topic-filter input { inline-size: 1.1rem; block-size: 1.1rem; margin: 0; accent-color: var(--accent); }
+.research-watch { margin-block-start: 2rem; }
+.research-watch h2 { margin: 0; padding: .55rem 0; border-block-start: 1px solid var(--line); font-size: 1.35rem; line-height: 1.45; }
 .stories {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -101,6 +108,7 @@ details > summary { min-block-size: 44px; padding-block: .55rem; }
 .why strong { font-size: .875rem; color: var(--accent); }
 .why p { margin: .15rem 0; font-size: .9375rem; }
 .takeaway { font-style: italic; font-size: .9375rem; }
+.related-coverage { font-size: .875rem; overflow-wrap: anywhere; }
 .story-evidence p { margin: .4rem 0; }
 .evidence-label { color: var(--stamp); }
 blockquote { margin: .5rem 0; padding-inline-start: .75rem; border-inline-start: 1px solid var(--line); overflow-wrap: anywhere; }
@@ -184,7 +192,7 @@ blockquote { margin: .5rem 0; padding-inline-start: .75rem; border-inline-start:
 @media print {
   body { background: white; }
   .paper { margin: 0; padding: 0; background: white; box-shadow: none; }
-  .nav, .skip-link, .preview-banner { display: none; }
+  .nav, .skip-link, .preview-banner, .topic-filter { display: none; }
   .stories, .release-grid { display: block; }
   .story, .release-card { break-inside: avoid; }
 }
