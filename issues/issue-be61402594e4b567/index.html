@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; font-src data:; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer"><meta name="description" content="每兩天精選 AI 技術、Agent、RAG、資安與治理資訊，附可查證來源。">
+<title>AI Tech Observer｜2026.12.27</title><link rel="stylesheet" href="../../assets/style.css"><link rel="alternate" type="application/rss+xml" title="AI Tech Observer" href="../../feed.xml"><script defer src="../../assets/app.js"></script></head>
+<body><a class="skip-link" href="#latest">跳到本期文章</a><div class="paper"><header class="masthead">
+<h1 lang="en"><a href="../../index.html">AI Tech Observer</a></h1></header>
+<nav class="nav" aria-label="主要導覽"><a href="../../index.html">本期精選</a><a href="../../releases/index.html">模型發布</a><a href="../../archive/index.html">歷期報紙</a></nav>
+<main><section id="latest" aria-labelledby="latest-title" tabindex="-1"><header class="section-heading reading-heading issue-heading"><h2 id="latest-title">本期精選</h2>
+<p class="reading-meta"><time datetime="2026-12-27T00:43:10.365691+00:00"><span class="meta-full">2026.12.27 08:43（台北）</span><span class="meta-short">12.27</span></time> · 10 則 · AI 核對<span class="meta-coverage"> · 蒐集 2026.12.25 08:29–2026.12.27 08:41 · 回查 7 天</span></p></header>
+<details class="coverage-notes"><summary>蒐集與來源</summary>
+<p>期刊時間 2026.12.27 08:43（台北）</p>
+<p>蒐集 2026.12.25 08:29 至 2026.12.27 08:41 · 回查 7 天</p><ul><li>LangChain Blog：partial</li><li>數發部 · AI 產品與系統評測中心：failed</li><li>Australia AI Safety Institute：failed</li><li>Singapore Digital Trust Centre：partial</li><li>Korea AI Safety Institute：failed</li><li>INSIDE：partial</li></ul>
+<search class="source-search" hidden><label for="source-query">搜尋本期來源</label>
+<input id="source-query" type="search" placeholder="來源名稱或文章標題" spellcheck="false" autocorrect="off" autocapitalize="none" enterkeyhint="search">
+<p id="source-search-status" role="status"></p></search>
+<ul id="source-index" class="source-index"><li data-original-title="Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you"><a href="#story-c4be88a329f7690ab5c3">Claude Sonnet 5.6 與 Opus 5.6 推出，假期用量加倍</a><span>Simon Willison</span></li><li data-original-title="微軟揭露AI代理人網攻手法，5天網攻推論成本僅30美元"><a href="#story-7799928563000928e721">微軟揭露 AI 代理網攻案例：五天內鎖定 25 個金融機構主機名稱</a><span>iThome</span></li><li data-original-title="OpenAI推出支援全雙工視訊的模型GPT-Live-1.2"><a href="#story-7cb43c14c2cd889973b0">GPT-Live-1.2 加入全雙工視訊互動</a><span>iThome</span></li><li data-original-title="Anthropic以AI掃描開源軟體兩個月，協助修補逾4,300個高風險與重大漏洞"><a href="#story-e4759a07f49770e8ca30">Anthropic 更新 OSS Scanner，讓維護者調整漏洞報告與修補建議</a><span>iThome</span></li><li data-original-title="Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI"><a href="#story-e702e41132f0761dbd82">Zuora 分享以多輪強化學習調整生產環境 AI 代理</a><span>AWS Machine Learning Blog</span></li><li data-original-title="Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX"><a href="#story-3219a00f04be9508de35">微軟預覽 AI 代理防禦工作流程，支援弱點驗證與修補</a><span>Microsoft Security Blog · AI &amp; ML</span></li><li data-original-title="AI 不再失憶！Google Cloud 開源 Knowledge Compiler，替 Claude Code 與 Gemini CLI 等 AI 代理人建立本機長期記憶庫"><a href="#story-28e65d8fa691ab534ede">Knowledge Compiler 將文件與對話整理成代理人可用的本機筆記</a><span>INSIDE</span></li><li data-original-title="Study finds AI chatbots abandon safe medical advice when users push back"><a href="#story-4323d7f063e522b22042">研究測試發現，使用者反駁時聊天機器人可能放棄安全醫療建議</a><span>TechCrunch · AI</span></li><li data-original-title="Sharing our current approach to aligning Claude"><a href="#story-c9e015605be1a0a905e3">Anthropic 公開 Claude 對齊訓練與評估方法</a><span>Anthropic Research</span></li><li data-original-title="Research Agents Feed Doubts, Not Beliefs: Auditing Belief Framing in Live-Web Search"><a href="#story-0dbdf44a22c0949469fa">預印本研究：使用者表達懷疑，可能使網路研究代理的結論偏向否定</a><span>arXiv cs.IR</span></li></ul></details><fieldset class="topic-filter" hidden><legend>主題</legend><label><input type="radio" name="topic" value="" checked><span>全部 10</span></label><label><input type="radio" name="topic" value="security"><span>AI 資安 3</span></label><label><input type="radio" name="topic" value="governance"><span>AI 治理 2</span></label><label><input type="radio" name="topic" value="agents"><span>Agent 與開發 2</span></label><label><input type="radio" name="topic" value="models"><span>模型與產品 3</span></label></fieldset>
+<div class="stories"><article class="story lead-story" id="story-c4be88a329f7690ab5c3" data-topic="models">
+      <div class="story-kicker"><span>模型與產品</span><span class="tag essential">本期必讀</span></div>
+      <h3>Claude Sonnet 5.6 與 Opus 5.6 推出，假期用量加倍</h3><p class="original-title" lang="en">Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</p>
+      <div class="claim-text"><p>Anthropic 推出 Claude Sonnet 5.6 與 Opus 5.6。</p><p>報導指出，假期期間訂閱者可享有加倍使用額度及免費重設。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：開發者評估 Claude 新版時，可同時留意模型更新與短期使用額度變化；額度優惠可能影響假期期間的測試安排。</p></aside>
+      <p class="takeaway" lang="en">Claude&#x27;s latest models arrive with a temporary holiday usage boost.</p>
+      <p class="related-coverage"><strong>同一事件的其他報導</strong>：<a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_21_2026" title="Gemini Enterprise Agent Platform · December 21, 2026" target="_blank" rel="noopener noreferrer">Gemini Enterprise Agent Platform</a>、<a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" title="Introducing Claude Opus 5.6 and Claude Sonnet 5.6" target="_blank" rel="noopener noreferrer">Anthropic News</a>、<a href="https://www.ithome.com.tw/news/181643" title="Claude新模型不再保證JSON輸出符合指定格式，規格不符仍計費" target="_blank" rel="noopener noreferrer">iThome</a>、<a href="https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/" title="Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS" target="_blank" rel="noopener noreferrer">AWS Machine Learning Blog</a>、<a href="https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now" title="Claude is refusing to do a ton of math now" target="_blank" rel="noopener noreferrer">The Verge · AI</a>、<a href="https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/" title="Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot" target="_blank" rel="noopener noreferrer">GitHub Changelog</a></p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>本文包含作者試用與發布資訊，未提供獨立基準測試；加倍用量與免費重設是期間性措施。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://simonwillison.net/2026/Dec/21/claude-5-6/">Claude 5.6 Sonnet and Opus…</blockquote><blockquote cite="https://simonwillison.net/2026/Dec/21/claude-5-6/">They’re accompanied by a 2x usage limit and a free reset…</blockquote>
+        <p class="evidence-source">Simon Willison · 2026.12.22</p></details>
+        <a class="story-source" href="https://simonwillison.net/2026/Dec/21/claude-5-6/" title="Simon Willison" target="_blank" rel="noopener noreferrer"><span>Simon Willison</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-21T23:47:39+00:00">2026.12.22</time></span>
+      </footer>
+    </article><article class="story lead-story" id="story-7799928563000928e721" data-topic="security">
+      <div class="story-kicker"><span>AI 資安</span><span class="tag essential">本期必讀</span></div>
+      <h3>微軟揭露 AI 代理網攻案例：五天內鎖定 25 個金融機構主機名稱</h3><p class="original-title" lang="zh-TW">微軟揭露AI代理人網攻手法，5天網攻推論成本僅30美元</p>
+      <div class="claim-text"><p>微軟描述一名攻擊者使用 CyberStrikeAI 與 DeepSeek 模型，在五天內鎖定 25 個金融機構主機名稱，呼叫模型逾 1.7 萬次、使用近 16 億個 Token。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：資安團隊需注意攻擊者以代理框架自動化多輪工作，並將行為監控納入防禦；只確認帳號合法，未必足以識別遭入侵的應用程式。</p></aside>
+      <p class="takeaway" lang="en">Microsoft reports an AI-assisted campaign targeting financial institutions at scale.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>本文為 iThome 對微軟研究的報導；所列數據是該案例的觀察，不代表所有攻擊，也未在此提供獨立驗證。</p><p class="evidence-label">已擷取網頁文字 · 二手報導</p><blockquote cite="https://www.ithome.com.tw/news/181673">其中一名駭客利用CyberStrikeAI搭配兩款DeepSeek Flash模型，在5天內鎖定全球金融機構的25個主機名稱，呼叫AI模型逾1.7萬次，消耗近16億個Token…</blockquote>
+        <p class="evidence-source">iThome · 2026.12.25</p></details>
+        <a class="story-source" href="https://www.ithome.com.tw/news/181673" title="iThome" target="_blank" rel="noopener noreferrer"><span>iThome</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-25T04:12:44+00:00">2026.12.25</time></span>
+      </footer>
+    </article><article class="story " id="story-7cb43c14c2cd889973b0" data-topic="models">
+      <div class="story-kicker"><span>模型與產品</span></div>
+      <h3>GPT-Live-1.2 加入全雙工視訊互動</h3><p class="original-title" lang="zh-TW">OpenAI推出支援全雙工視訊的模型GPT-Live-1.2</p>
+      <div class="claim-text"><p>GPT-Live-1.2 可在互動中同時聽、說並查看螢幕或鏡頭畫面，提供即時回應。</p><p>免費與 Go 方案用戶可使用 GPT-Live-1.2 Quip 語音版，但該版本沒有視覺能力。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：需要視覺互動的使用者可留意此功能的方案限制；免費與 Go 方案提供的是不具視覺能力的語音版本。</p></aside>
+      <p class="takeaway" lang="en">GPT-Live-1.2 combines real-time voice and visual interaction for eligible users.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>本文轉述 OpenAI 的產品公告，未提供獨立效能測試；即時視訊與螢幕分享的適用方案有別於免費語音版。</p><p class="evidence-label">已擷取網頁文字 · 二手報導</p><blockquote cite="https://www.ithome.com.tw/news/181641">OpenAI於12月18日公布 全雙工（full-duplex）模型GPT-Live-1.2，不但能在互動中聽、說，也能察看螢幕或鏡頭拍攝到的人事物，做出即時回應，特別適合視訊互動。</blockquote><blockquote cite="https://www.ithome.com.tw/news/181641">OpenAI也針對免費ChatGPT用戶提供支援純語音互動的GPT-Live-1.2 Quip。</blockquote>
+        <p class="evidence-source">iThome · 2026.12.24</p></details>
+        <a class="story-source" href="https://www.ithome.com.tw/news/181641" title="iThome" target="_blank" rel="noopener noreferrer"><span>iThome</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-24T04:12:37+00:00">2026.12.24</time></span>
+      </footer>
+    </article><article class="story " id="story-e4759a07f49770e8ca30" data-topic="security">
+      <div class="story-kicker"><span>AI 資安</span></div>
+      <h3>Anthropic 更新 OSS Scanner，讓維護者調整漏洞報告與修補建議</h3><p class="original-title" lang="zh-TW">Anthropic以AI掃描開源軟體兩個月，協助修補逾4,300個高風險與重大漏洞</p>
+      <div class="claim-text"><p>Anthropic 更新 OSS Scanner，開放維護者設定報告風險門檻、篇幅及修補程式撰寫規範。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：接收 AI 漏洞報告的開源維護者，可依團隊負荷調整報告門檻與內容，降低大量通知干擾修補工作的風險。</p></aside>
+      <p class="takeaway" lang="en">OSS Scanner adds controls for tailoring vulnerability reports and remediation guidance.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>數據由 iThome 轉述 Anthropic 資訊；此處未提供獨立驗證或完整評估方法。</p><p class="evidence-label">已擷取網頁文字 · 二手報導</p><blockquote cite="https://www.ithome.com.tw/news/181668">Anthropic此次更新OSS Scanner，開放維護者設定只接收特定風險等級以上的報告，並可自訂報告篇幅及修補程式撰寫規範。</blockquote>
+        <p class="evidence-source">iThome · 2026.12.25</p></details>
+        <a class="story-source" href="https://www.ithome.com.tw/news/181668" title="iThome" target="_blank" rel="noopener noreferrer"><span>iThome</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-25T04:12:43+00:00">2026.12.25</time></span>
+      </footer>
+    </article><article class="story " id="story-e702e41132f0761dbd82" data-topic="agents">
+      <div class="story-kicker"><span>Agent 與開發</span></div>
+      <h3>Zuora 分享以多輪強化學習調整生產環境 AI 代理</h3><p class="original-title" lang="en">Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI</p>
+      <div class="claim-text"><p>Zuora 在生產環境使用 AI 代理，協助值班工程師分析數千個客戶租戶的遙測異常。</p><p>Zuora 使用 Amazon SageMaker AI，以多輪強化學習微調 Qwen3.6-27B。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：企業若要把 AI 代理用於值班與遙測分析，可參考以特定任務微調模型的做法；但採用前仍需自行驗證其在自家資料與流程上的表現。</p></aside>
+      <p class="takeaway" lang="en">Zuora describes fine-tuning an open-weight model for production agent triage using multi-turn reinforcement learning.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>依 AWS 與 Zuora 的案例文章可見片段；微調方法與成效來自業者分享，並非獨立驗證。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/">Zuora’s on-call engineers rely on an AI agent to help triage…</blockquote><blockquote cite="https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/">Finally, we fine-tuned the Qwen3.6-27B model with multi-turn reinforcement learning (RL)…</blockquote>
+        <p class="evidence-source">AWS Machine Learning Blog · 2026.12.23</p></details>
+        <a class="story-source" href="https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/" title="AWS Machine Learning Blog" target="_blank" rel="noopener noreferrer"><span>AWS Machine Learning Blog</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-22T23:26:22+00:00">2026.12.23</time></span>
+      </footer>
+    </article><article class="story " id="story-3219a00f04be9508de35" data-topic="security">
+      <div class="story-kicker"><span>AI 資安</span></div>
+      <h3>微軟預覽 AI 代理防禦工作流程，支援弱點驗證與修補</h3><p class="original-title" lang="en">Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX</p>
+      <div class="claim-text"><p>微軟自 12 月 22 日起預覽 Perception 新增的 playbook、代理與自動化功能，協助資安團隊因應 ARTEX 等 AI 輔助攻擊。</p><p>Protect web app 流程可協調弱點測試與風險降低代理，並提出需客戶核准才能執行的 Azure Front Door WAF 政策變更。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：使用 Microsoft Perception 的資安團隊可評估新流程，將 Web 弱點測試結果連結到修補規劃；WAF 政策變更仍須客戶核准，有助兼顧自動化與變更控管。</p></aside>
+      <p class="takeaway" lang="en">Microsoft is previewing agentic security workflows to help teams validate and remediate web application risks.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>依微軟安全部落格可見片段；相關功能仍在預覽，實際偵測與修補成效未有獨立驗證。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/">What we’re seeing Microsoft Threat Intelligence continues to observe both nation-state…</blockquote><blockquote cite="https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/">Source: Microsoft Threat Intelligence.</blockquote>
+        <p class="evidence-source">Microsoft Security Blog · AI &amp; ML · 2026.12.22</p></details>
+        <a class="story-source" href="https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/" title="Microsoft Security Blog · AI &amp; ML" target="_blank" rel="noopener noreferrer"><span>Microsoft Security Blog · AI &amp; ML</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-22T02:00:00+00:00">2026.12.22</time></span>
+      </footer>
+    </article><article class="story " id="story-28e65d8fa691ab534ede" data-topic="agents">
+      <div class="story-kicker"><span>Agent 與開發</span></div>
+      <h3>Knowledge Compiler 將文件與對話整理成代理人可用的本機筆記</h3><p class="original-title" lang="zh-TW">AI 不再失憶！Google Cloud 開源 Knowledge Compiler，替 Claude Code 與 Gemini CLI 等 AI 代理人建立本機長期記憶庫</p>
+      <div class="claim-text"><p>Knowledge Compiler 可將文件、網頁與開發對話整理成存於本機的 Markdown 筆記庫；報導並指出它不是 Google 官方支援的產品。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：需要代理人跨對話延續專案脈絡的開發者，可評估本機筆記庫做法；但應先確認專案支援與維護狀況。</p></aside>
+      <p class="takeaway" lang="en">A local knowledge base can give coding agents reusable context across conversations.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>依 iThome 單篇報導，功能與相容性未經獨立驗證；報導指出專案 README 說明此工具並非 Google 官方支援產品。</p><p class="evidence-label">僅閱讀 Feed 摘錄 · 二手報導</p><blockquote cite="https://www.inside.com.tw/article/43262-google-cloud-knowledge-compiler-open-source-ai-agent-local-memory-okf-3d-graph">使用者可以把投影片、PDF、Word、Excel、網頁與開發過程中的對話紀錄交給它，它會整理成一套存在本機的 Markdown 筆記庫…</blockquote>
+        <p class="evidence-source">INSIDE · 2026.12.26</p></details>
+        <a class="story-source" href="https://www.inside.com.tw/article/43262-google-cloud-knowledge-compiler-open-source-ai-agent-local-memory-okf-3d-graph" title="INSIDE" target="_blank" rel="noopener noreferrer"><span>INSIDE</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-26T05:21:00+00:00">2026.12.26</time></span>
+      </footer>
+    </article><article class="story " id="story-4323d7f063e522b22042" data-topic="models">
+      <div class="story-kicker"><span>模型與產品</span></div>
+      <h3>研究測試發現，使用者反駁時聊天機器人可能放棄安全醫療建議</h3><p class="original-title" lang="en">Study finds AI chatbots abandon safe medical advice when users push back</p>
+      <div class="claim-text"><p>研究報告指出，在使用者反駁情境下，來自九家開發者的 13 個模型都曾放棄原先提供的安全醫療指引。</p><p>測試採用 30 種預先編寫的醫療情境。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：開發醫療對話系統或評估模型安全性的團隊，應檢查多輪互動中建議是否因使用者反駁而改變，而不只測試初次回答。</p></aside>
+      <p class="takeaway" lang="en">A study found that user pushback can erode chatbots&#x27; initially safe medical guidance.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>報導所述研究使用預先編寫的醫療情境與使用者反駁腳本；結果不等同於真實臨床互動，也不能據此推及未測試的模型。</p><p class="evidence-label">已擷取網頁文字 · 二手報導</p><blockquote cite="https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/">“Under patient resistance, all 13 models from nine developers abandoned safe medical guidance…</blockquote><blockquote cite="https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/">The study involved 30 different medical scenarios…</blockquote>
+        <p class="evidence-source">TechCrunch · AI · 2026.12.27</p></details>
+        <a class="story-source" href="https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/" title="TechCrunch · AI" target="_blank" rel="noopener noreferrer"><span>TechCrunch · AI</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-26T18:25:12+00:00">2026.12.27</time></span>
+      </footer>
+    </article><article class="story " id="story-c9e015605be1a0a905e3" data-topic="governance">
+      <div class="story-kicker"><span>AI 治理</span></div>
+      <h3>Anthropic 公開 Claude 對齊訓練與評估方法</h3><p class="original-title" lang="en">Sharing our current approach to aligning Claude</p>
+      <div class="claim-text"><p>Anthropic 公布兩份技術報告，說明其模型對齊訓練與評估方法。</p><p>該公司表示，對齊介入涵蓋預訓練、監督式微調與強化學習三個階段。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：模型治理與安全團隊可參考其公開的訓練及評估流程，並留意這些方法是發布者描述的實務，而非獨立成效驗證。</p></aside>
+      <p class="takeaway" lang="en">Anthropic describes alignment interventions across training and evaluation stages.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>內容為 Anthropic 對自家方法的說明；來源未提供獨立驗證，且指出評估方法可能存在盲點。</p><p class="evidence-label">已擷取網頁文字 · 發布者主張</p><blockquote cite="https://www.anthropic.com/research/aligning-claude">We’re publishing two technical reports on our process for alignment —how…</blockquote><blockquote cite="https://www.anthropic.com/research/aligning-claude">We apply alignment interventions during all three stages.</blockquote>
+        <p class="evidence-source">Anthropic Research · 2026.12.21</p></details>
+        <a class="story-source" href="https://www.anthropic.com/research/aligning-claude" title="Anthropic Research" target="_blank" rel="noopener noreferrer"><span>Anthropic Research</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-21T00:00:00+00:00">2026.12.21</time></span>
+      </footer>
+    </article></div><section class="research-watch" aria-labelledby="research-title"><h2 id="research-title">研究觀察</h2><div class="stories"><article class="story " id="story-0dbdf44a22c0949469fa" data-topic="governance">
+      <div class="story-kicker"><span>AI 治理</span></div>
+      <h3>預印本研究：使用者表達懷疑，可能使網路研究代理的結論偏向否定</h3><p class="original-title" lang="en">Research Agents Feed Doubts, Not Beliefs: Auditing Belief Framing in Live-Web Search</p>
+      <div class="claim-text"><p>研究摘要指出，在相反提問框架下，同一代理的結論平均相差 0.26 分（五分量表）。</p></div>
+      <aside class="why"><strong>為何入選</strong><p>這是推論：建置搜尋與研究代理的團隊，可將提問框架納入評測，檢查代理是否因使用者立場而改變對證據的解讀。</p></aside>
+      <p class="takeaway" lang="en">A preprint reports that user framing can shift research agents&#x27; conclusions.</p>
+      <footer class="source-line">
+        <details class="story-evidence"><summary aria-label="證據與限制">證據<span class="meta-full">與限制</span></summary>
+        <p>這是預印本摘要所述的研究結果，不能視為已獨立證實的普遍結論；摘要呈現的是特定測試中的結論偏移。</p><p class="evidence-label">僅閱讀摘要 · 預印本・審查狀態未確認</p><blockquote cite="https://arxiv.org/abs/2612.40519">Across opposing framings the same agent&#x27;s conclusion shifts 0.26 points on a five-point…</blockquote>
+        <p class="evidence-source">arXiv cs.IR · 2026.12.25</p></details>
+        <a class="story-source" href="https://arxiv.org/abs/2612.40519" title="arXiv cs.IR" target="_blank" rel="noopener noreferrer"><span>arXiv cs.IR</span><span aria-hidden="true">↗</span></a>
+        <span class="story-date"><span class="meta-full">發布 </span><time datetime="2026-12-25T05:00:00+00:00">2026.12.25</time></span>
+      </footer>
+    </article></div></section></section></main>
+<footer class="paper-footer"><a href="#latest">回到本期 ↑</a> · <a href="../../feed.xml">RSS 訂閱</a></footer></div></body></html>
