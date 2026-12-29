@@ -5,7 +5,87 @@
     <link>https://silvanfan.github.io/tech-agent-site/</link>
     <language>zh-Hant-TW</language>
     <description>AI 技術、Agent、RAG、資安與治理趨勢，附可查證來源。</description>
-    <lastBuildDate>Sun, 27 Dec 2026 00:43:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:47:22 +0000</lastBuildDate>
+    <item>
+      <title>WEX以共用MCP閘道管理員工與AI代理身分</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-5209e06e79150ad3/index.html#story-29a94ad86f3e69249e3e</link>
+      <category>Agent 與開發</category>
+      <description>WEX與AWS專業服務團隊建置了共用MCP閘道，讓人員與代理透過集中服務連接企業系統。 WEX的設計讓請求攜帶由Okta核發的身分。（來源：AWS Machine Learning Blog https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/）</description>
+      <pubDate>Tue, 29 Dec 2026 07:47:22 +0000</pubDate>
+      <guid isPermaLink="false">issue-5209e06e79150ad3/29a94ad86f3e69249e3e</guid>
+    </item>
+    <item>
+      <title>美國超級智慧工作小組要求聯邦機關運用現行法規因應AI風險</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-5209e06e79150ad3/index.html#story-e94eebdc92f3cc2bf460</link>
+      <category>AI 治理</category>
+      <description>超級智慧工作小組發布備忘錄，要求聯邦機關運用現行法律及監管權限處理AI風險。 報導指出，備忘錄並未排除新增規範，而是要求機關先充分運用既有法律。（來源：iThome https://www.ithome.com.tw/news/181759）</description>
+      <pubDate>Tue, 29 Dec 2026 07:47:22 +0000</pubDate>
+      <guid isPermaLink="false">issue-5209e06e79150ad3/e94eebdc92f3cc2bf460</guid>
+    </item>
+    <item>
+      <title>AWS預覽代管式OpenAI代理服務</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-5209e06e79150ad3/index.html#story-e866f46456a6f44be1da</link>
+      <category>Agent 與開發</category>
+      <description>AWS預覽Amazon Bedrock Managed Agents for OpenAI，提供代管代理迴圈。 AWS表示推論與工作階段狀態留在Bedrock。（來源：AWS Machine Learning Blog https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/）</description>
+      <pubDate>Tue, 29 Dec 2026 07:47:22 +0000</pubDate>
+      <guid isPermaLink="false">issue-5209e06e79150ad3/e866f46456a6f44be1da</guid>
+    </item>
+    <item>
+      <title>美國四州要求尖端AI模型接受獨立審查</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-5209e06e79150ad3/index.html#story-166f6a9476fa0500e625</link>
+      <category>模型與產品</category>
+      <description>羅德島、肯塔基、新罕布夏與新墨西哥州尋求法院頒布禁令，要求涉案企業在獨立審查確認安全性前，不得繼續開發或發布更先進的AI模型。（來源：INSIDE https://www.inside.com.tw/article/43281-four-us-states-sue-openai-anthropic-over-ai-safety-standards）</description>
+      <pubDate>Tue, 29 Dec 2026 07:47:22 +0000</pubDate>
+      <guid isPermaLink="false">issue-5209e06e79150ad3/166f6a9476fa0500e625</guid>
+    </item>
+    <item>
+      <title>Anthropic撤除Claude Desktop裝置掃描測試模組</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-5209e06e79150ad3/index.html#story-963acfa14774111cff39</link>
+      <category>模型與產品</category>
+      <description>Anthropic表示，Claude Desktop內的模組是防範帳號濫用的測試，且已撤銷。 報導指出，Claude Desktop 20.3155.2已從Windows與macOS版本移除該模組。（來源：iThome https://www.ithome.com.tw/news/181737）</description>
+      <pubDate>Tue, 29 Dec 2026 07:47:22 +0000</pubDate>
+      <guid isPermaLink="false">issue-5209e06e79150ad3/963acfa14774111cff39</guid>
+    </item>
+    <item>
+      <title>Google Gemini Helium for Cyber進入一般可用階段</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-5209e06e79150ad3/index.html#story-c77add4ea704fdf6c3b0</link>
+      <category>Agent 與開發</category>
+      <description>Google發布說明稱，Gemini Helium for Cyber已一般可用，但短期僅透過Fairwind Program許可名單提供。 該模型僅能透過Gemini平台API的global與us端點使用。（來源：Gemini Enterprise Agent Platform https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_23_2026）</description>
+      <pubDate>Tue, 29 Dec 2026 07:47:22 +0000</pubDate>
+      <guid isPermaLink="false">issue-5209e06e79150ad3/c77add4ea704fdf6c3b0</guid>
+    </item>
+    <item>
+      <title>微軟揭露攻擊者公開暴露代理框架與工作資料</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-5209e06e79150ad3/index.html#story-2ad78352372629f68aa2</link>
+      <category>Agent 與開發</category>
+      <description>微軟表示，研究人員發現數百台公開開放、由攻擊者控制且託管代理式攻擊框架的伺服器。（來源：Microsoft Security Blog · AI &amp; ML https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/）</description>
+      <pubDate>Tue, 29 Dec 2026 07:47:22 +0000</pubDate>
+      <guid isPermaLink="false">issue-5209e06e79150ad3/2ad78352372629f68aa2</guid>
+    </item>
+    <item>
+      <title>AWS推出在程式開發代理工作階段撰寫AgentCore政策的技能</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-5209e06e79150ad3/index.html#story-8045730627f53b74f167</link>
+      <category>Agent 與開發</category>
+      <description>AWS表示，writing-agentcore-policy技能可在程式開發代理工作階段中，把政策文件或單一規則轉成Dogwood政策。 該技能會讀取工具定義、拆分規則，並辨識哪些規則可對應至工具結構與政策語言。（來源：AWS Machine Learning Blog https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/）</description>
+      <pubDate>Tue, 29 Dec 2026 07:47:22 +0000</pubDate>
+      <guid isPermaLink="false">issue-5209e06e79150ad3/8045730627f53b74f167</guid>
+    </item>
+    <item>
+      <title>研究者質疑以困惑度作為AI研發節奏指標的盲點</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-5209e06e79150ad3/index.html#story-018aafb49a16e42e3851</link>
+      <category>模型與產品</category>
+      <description>報導指出，GPT-4o與o1在OpenAI考慮用來調節AI發展速度的一項困惑度指標上呈現相同結果，儘管兩者推理能力有差異。（來源：TechCrunch · AI https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/）</description>
+      <pubDate>Tue, 29 Dec 2026 07:47:22 +0000</pubDate>
+      <guid isPermaLink="false">issue-5209e06e79150ad3/018aafb49a16e42e3851</guid>
+    </item>
+    <item>
+      <title>Google DeepMind為Gemini新增密碼分析防護</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-5209e06e79150ad3/index.html#story-a696edd28276d6cb91fa</link>
+      <category>模型與產品</category>
+      <description>Google表示將更新生成式AI禁止用途政策，明確禁止使用其模型降低廣泛使用之密碼學的安全性。 Google表示已開始在最新Gemini模型Carbon與Neon推出防護，目標是阻止模型被用來破解常見密碼方案或削弱其安全假設。（來源：Google DeepMind Blog https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/）</description>
+      <pubDate>Tue, 29 Dec 2026 07:47:22 +0000</pubDate>
+      <guid isPermaLink="false">issue-5209e06e79150ad3/a696edd28276d6cb91fa</guid>
+    </item>
     <item>
       <title>Claude Sonnet 5.6 與 Opus 5.6 推出，假期用量加倍</title>
       <link>https://silvanfan.github.io/tech-agent-site/issues/issue-be61402594e4b567/index.html#story-c4be88a329f7690ab5c3</link>
@@ -253,62 +333,6 @@
       <description>Google ADK 更新會將工作階段 ID 傳遞給 LiteLLM 代理，以利下游追蹤情境。 更新也擴大對未標版本號 Gemini 模型名稱的支援。（來源：Google Agent Development Kit https://github.com/google/adk-python/releases/tag/v2.17.1）</description>
       <pubDate>Mon, 21 Dec 2026 22:44:50 +0000</pubDate>
       <guid isPermaLink="false">issue-c1aa9878e1db8bea/e329d83fa782d5c29906</guid>
-    </item>
-    <item>
-      <title>微軟：攻擊者濫用代理式框架發動軟體供應鏈攻擊</title>
-      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-7e5dd3ae73e45214/index.html#story-dbe3e58ab6846be2558e</link>
-      <category>AI 資安</category>
-      <description>微軟稱，這波攻擊透過 SerDia 更新程式將竊取憑證的惡意軟體送達數百個組織的端點。 微軟觀察到攻擊者透過遭入侵的更新程式重新傳送收集程式，並反覆調整及執行收集邏輯。（來源：Microsoft Security Blog · AI &amp; ML https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/）</description>
-      <pubDate>Sat, 19 Dec 2026 16:00:55 +0000</pubDate>
-      <guid isPermaLink="false">issue-7e5dd3ae73e45214/dbe3e58ab6846be2558e</guid>
-    </item>
-    <item>
-      <title>Anthropic 提出在前沿 AI 公司嵌入獨立評估者的政策原則</title>
-      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-7e5dd3ae73e45214/index.html#story-18c4d44b746c5f8c7875</link>
-      <category>AI 治理</category>
-      <description>Anthropic 主張，應在整個產業要求嵌入式獨立評估，並呼籲政策制定者於 2027 年立法。 Anthropic 表示此做法仍在實驗階段，安全細節與商業機密如何保護等問題仍待處理。（來源：Anthropic News https://www.anthropic.com/news/policy-principles-embedded-evaluators）</description>
-      <pubDate>Sat, 19 Dec 2026 16:00:55 +0000</pubDate>
-      <guid isPermaLink="false">issue-7e5dd3ae73e45214/18c4d44b746c5f8c7875</guid>
-    </item>
-    <item>
-      <title>微軟研究：移除模型拒答行為，不代表底層安全防禦失效</title>
-      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-7e5dd3ae73e45214/index.html#story-a70ebebad4f48ceb6c7e</link>
-      <category>AI 資安</category>
-      <description>微軟研究團隊指出，移除拒答行為不一定會擊敗另一層安全防禦。（來源：Microsoft Research Blog https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/）</description>
-      <pubDate>Sat, 19 Dec 2026 16:00:55 +0000</pubDate>
-      <guid isPermaLink="false">issue-7e5dd3ae73e45214/a70ebebad4f48ceb6c7e</guid>
-    </item>
-    <item>
-      <title>Microsoft Foundry 為提示代理加入 Git 與 GitHub Actions 部署流程</title>
-      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-7e5dd3ae73e45214/index.html#story-319db5feec3109fb7d62</link>
-      <category>Agent 與開發</category>
-      <description>Microsoft Foundry 的提示代理流程可透過 GitHub Actions 部署，並在新版本正式上線前進行測試。 文章註明，azd 對提示代理的支援目前仍在預覽階段。（來源：Microsoft Foundry Blog https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/）</description>
-      <pubDate>Sat, 19 Dec 2026 16:00:55 +0000</pubDate>
-      <guid isPermaLink="false">issue-7e5dd3ae73e45214/319db5feec3109fb7d62</guid>
-    </item>
-    <item>
-      <title>LangSmith 調整 CLI，讓程式開發代理更容易處理錯誤</title>
-      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-7e5dd3ae73e45214/index.html#story-cd48d5936e1429b757bc</link>
-      <category>Agent 與開發</category>
-      <description>LangChain 表示，CLI 的各個結束代碼會對應到單一失敗類型，供代理判斷後續處理方式。（來源：LangChain Blog https://www.langchain.com/blog/building-a-cli-for-coding-agents）</description>
-      <pubDate>Sat, 19 Dec 2026 16:00:55 +0000</pubDate>
-      <guid isPermaLink="false">issue-7e5dd3ae73e45214/cd48d5936e1429b757bc</guid>
-    </item>
-    <item>
-      <title>AWS 分享以人為覆核的多代理銀行帳戶工作流程</title>
-      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-7e5dd3ae73e45214/index.html#story-90c969e3b2294ee0040a</link>
-      <category>Agent 與開發</category>
-      <description>AWS 描述的多代理流程包含準備銀行申請文件及閱讀銀行往來等工作。（來源：AWS Machine Learning Blog https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/）</description>
-      <pubDate>Sat, 19 Dec 2026 16:00:55 +0000</pubDate>
-      <guid isPermaLink="false">issue-7e5dd3ae73e45214/90c969e3b2294ee0040a</guid>
-    </item>
-    <item>
-      <title>Apple Xcode 正式整合 GitHub Copilot 代理功能</title>
-      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-7e5dd3ae73e45214/index.html#story-2178b5d37e6e516acd37</link>
-      <category>Agent 與開發</category>
-      <description>報導指出，Xcode 內建開發助理可委派 Copilot 分析既有專案、撰寫程式碼及進行跨檔案修改。（來源：iThome https://www.ithome.com.tw/news/181478）</description>
-      <pubDate>Sat, 19 Dec 2026 16:00:55 +0000</pubDate>
-      <guid isPermaLink="false">issue-7e5dd3ae73e45214/2178b5d37e6e516acd37</guid>
     </item>
   </channel>
 </rss>
