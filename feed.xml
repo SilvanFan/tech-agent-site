@@ -5,7 +5,87 @@
     <link>https://silvanfan.github.io/tech-agent-site/</link>
     <language>zh-Hant-TW</language>
     <description>AI 技術、Agent、RAG、資安與治理趨勢，附可查證來源。</description>
-    <lastBuildDate>Tue, 29 Dec 2026 07:47:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:45:00 +0000</lastBuildDate>
+    <item>
+      <title>MyData身分驗證弱點遭利用，數發部檢討API安全</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-040fab3ae61fcace/index.html#story-ddf480f5461e0256c63b</link>
+      <category>AI 資安</category>
+      <description>數發部研判，攻擊者利用AI工具繞過MyData身分驗證，造成戶籍資料遭不當下載的風險。 有弱點的身分驗證程式上線前後曾經過多次資安檢測、滲透測試及AI源碼檢測，仍未發現問題。（來源：iThome https://www.ithome.com.tw/news/181788）</description>
+      <pubDate>Thu, 31 Dec 2026 10:45:00 +0000</pubDate>
+      <guid isPermaLink="false">issue-040fab3ae61fcace/ddf480f5461e0256c63b</guid>
+    </item>
+    <item>
+      <title>攻擊者鎖定LiteLLM，竊取企業AI模型供應商API金鑰</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-040fab3ae61fcace/index.html#story-6f8251c6e1a33efdf3ad</link>
+      <category>模型與產品</category>
+      <description>資安公司觀察到兩組攻擊者鎖定開源AI閘道LiteLLM，企圖竊取企業儲存的模型供應商API金鑰。 研究人員確認攻擊者取得可用於多家AI服務的9組金鑰，並向模型供應商發出測試請求。（來源：iThome https://www.ithome.com.tw/news/181771）</description>
+      <pubDate>Thu, 31 Dec 2026 10:45:00 +0000</pubDate>
+      <guid isPermaLink="false">issue-040fab3ae61fcace/6f8251c6e1a33efdf3ad</guid>
+    </item>
+    <item>
+      <title>Google 測試環境遭駭，Gemini 4 兩款模型程式碼遭竊</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-040fab3ae61fcace/index.html#story-9f96136dd727f4b49c39</link>
+      <category>模型與產品</category>
+      <description>Google 證實，攻擊者從其雲端測試環境取得 Gemini 4 Hydrogen 與 Carbon 的程式碼副本。（來源：INSIDE https://www.inside.com.tw/article/43287-google-gemini-4-hydrogen-carbon-code-theft）</description>
+      <pubDate>Thu, 31 Dec 2026 10:45:00 +0000</pubDate>
+      <guid isPermaLink="false">issue-040fab3ae61fcace/9f96136dd727f4b49c39</guid>
+    </item>
+    <item>
+      <title>微軟揭露攻擊者濫用Ivanti ITSM整合帳密入侵企業租用戶</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-040fab3ae61fcace/index.html#story-d08a695ee97c84cb5a98</link>
+      <category>AI 資安</category>
+      <description>Ivanti證實，存放整合憑證的資料庫曾遭存取。 微軟指出，在受影響的租用戶中，攻擊者透過Microsoft Graph盤點使用者與應用程式。（來源：Microsoft Security Blog · AI &amp; ML https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/）</description>
+      <pubDate>Thu, 31 Dec 2026 10:45:00 +0000</pubDate>
+      <guid isPermaLink="false">issue-040fab3ae61fcace/d08a695ee97c84cb5a98</guid>
+    </item>
+    <item>
+      <title>Firecrawl 為 ChatGPT 與 Claude 加入人物搜尋功能</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-040fab3ae61fcace/index.html#story-fec2cde3264b1d441e5a</link>
+      <category>模型與產品</category>
+      <description>Firecrawl 為 ChatGPT 與 Claude 提供人物搜尋，可依職位、公司與地點查找職場檔案。 Firecrawl 表示，人物搜尋使用 Alexandria 資料庫，串接超過 65 家人物資料供應商。（來源：INSIDE https://www.inside.com.tw/article/43285-firecrawl-people-search-chatgpt-claude-250-million-profiles-65-providers-alexandria）</description>
+      <pubDate>Thu, 31 Dec 2026 10:45:00 +0000</pubDate>
+      <guid isPermaLink="false">issue-040fab3ae61fcace/fec2cde3264b1d441e5a</guid>
+    </item>
+    <item>
+      <title>Dropbox以AWS Quick自動化產品發布準備流程</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-040fab3ae61fcace/index.html#story-9fa3ae2fe186655014e5</link>
+      <category>RAG</category>
+      <description>AWS表示，Dropbox以AWS Quick建置自動化管線，將多日的發布準備流程縮短至數分鐘產出文件供編輯審核。 Dropbox的發布資料原本分散於20多個系統，包括JIRA、Confluence與Figma。（來源：AWS Machine Learning Blog https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/）</description>
+      <pubDate>Thu, 31 Dec 2026 10:45:00 +0000</pubDate>
+      <guid isPermaLink="false">issue-040fab3ae61fcace/9fa3ae2fe186655014e5</guid>
+    </item>
+    <item>
+      <title>SageMaker推論最佳化建議功能支援HyperPod叢集</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-040fab3ae61fcace/index.html#story-610b85876180905a7503</link>
+      <category>模型與產品</category>
+      <description>AWS表示，推論建議功能已支援由Amazon EKS協調的HyperPod叢集，並包含模型最佳化。 該功能會自動執行推論設定調校流程，依使用者選定的目標產生建議。（來源：AWS Machine Learning Blog https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/）</description>
+      <pubDate>Thu, 31 Dec 2026 10:45:00 +0000</pubDate>
+      <guid isPermaLink="false">issue-040fab3ae61fcace/610b85876180905a7503</guid>
+    </item>
+    <item>
+      <title>Proofpoint完成收購Varonis，規畫整合資料與AI代理安全技術</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-040fab3ae61fcace/index.html#story-46c573e15d8bdcb5964a</link>
+      <category>Agent 與開發</category>
+      <description>Proofpoint已完成以約63億美元收購Varonis，Varonis成為其全資子公司。 Proofpoint表示將整合雙方的資料安全與AI安全技術，擴大企業資料、人員及AI代理的防護範圍。（來源：iThome https://www.ithome.com.tw/news/181789）</description>
+      <pubDate>Thu, 31 Dec 2026 10:45:00 +0000</pubDate>
+      <guid isPermaLink="false">issue-040fab3ae61fcace/46c573e15d8bdcb5964a</guid>
+    </item>
+    <item>
+      <title>微軟提出企業 AI 代理安全管理要求</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-040fab3ae61fcace/index.html#story-3604f05e6714e346ad82</link>
+      <category>AI 資安</category>
+      <description>微軟指出，AI 代理的身分、存取權限與操作行為已是企業資安管理議題。 微軟提出四項需持續且同步執行的 AI 代理安全管理要求。（來源：iThome https://www.ithome.com.tw/news/181812）</description>
+      <pubDate>Thu, 31 Dec 2026 10:45:00 +0000</pubDate>
+      <guid isPermaLink="false">issue-040fab3ae61fcace/3604f05e6714e346ad82</guid>
+    </item>
+    <item>
+      <title>南韓完成約3,000個核心系統資安檢查，提前部署自主資安AI模型</title>
+      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-040fab3ae61fcace/index.html#story-e6e637e640f0953ec03c</link>
+      <category>AI 資安</category>
+      <description>南韓表示已完成金融、電信及公部門約3,000個核心資訊系統的資安檢查，並運用AI檢測關鍵基礎設施。 南韓政府計畫在原訂完成時間之前，於明年1月將自主資安AI模型的階段性版本投入實際應用。（來源：iThome https://www.ithome.com.tw/news/181845）</description>
+      <pubDate>Thu, 31 Dec 2026 10:45:00 +0000</pubDate>
+      <guid isPermaLink="false">issue-040fab3ae61fcace/e6e637e640f0953ec03c</guid>
+    </item>
     <item>
       <title>WEX以共用MCP閘道管理員工與AI代理身分</title>
       <link>https://silvanfan.github.io/tech-agent-site/issues/issue-5209e06e79150ad3/index.html#story-29a94ad86f3e69249e3e</link>
@@ -277,62 +357,6 @@
       <description>GitHub 文章介紹為 Qubot 建置兩套自動化學習迴圈。（來源：GitHub Blog · AI &amp; ML https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/）</description>
       <pubDate>Thu, 24 Dec 2026 00:23:34 +0000</pubDate>
       <guid isPermaLink="false">issue-ba736f53b5e53bef/c0c57f6011b7b19bfe73</guid>
-    </item>
-    <item>
-      <title>TACT-Bench：測試工具使用代理面對適應性對話威脅</title>
-      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-c1aa9878e1db8bea/index.html#story-d59f1ddcb4b89280ea6c</link>
-      <category>Agent 與開發</category>
-      <description>研究報告指出，TACT-Base 的攻擊誘發失敗率比四種相容的攻擊基準高 17.53%。 TACT-TrustPrime 的攻擊誘發失敗率又增加 17.01%。（來源：arXiv cs.CR https://arxiv.org/abs/2611.31756）</description>
-      <pubDate>Mon, 21 Dec 2026 22:44:50 +0000</pubDate>
-      <guid isPermaLink="false">issue-c1aa9878e1db8bea/d59f1ddcb4b89280ea6c</guid>
-    </item>
-    <item>
-      <title>Glassbox：探測小型語言模型內部訊號以改善驗證與推理</title>
-      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-c1aa9878e1db8bea/index.html#story-9be2f67f71da1e7853c3</link>
-      <category>模型與產品</category>
-      <description>作者報告，在數學、法律與醫療基準上，Qwen3.5-9B 注意力頭探針偵測錯誤 GPT 答案的平均 AUROC 為 0.824，高於同模型提示為評審時的 0.789。（來源：arXiv cs.LG https://arxiv.org/abs/2612.29452）</description>
-      <pubDate>Mon, 21 Dec 2026 22:44:50 +0000</pubDate>
-      <guid isPermaLink="false">issue-c1aa9878e1db8bea/9be2f67f71da1e7853c3</guid>
-    </item>
-    <item>
-      <title>PACE-Bench：評估大型語言模型的運動科學推理與安全運動處方</title>
-      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-c1aa9878e1db8bea/index.html#story-a83e2d2f97977420d708</link>
-      <category>模型與產品</category>
-      <description>摘要指出，取得最高原始處方分數的模型，也曾在高風險情境提供未經授權的運動計畫。 套用安全閘門後，GPT-6.2-sol 在該評測中以 87.85 分排名第一。（來源：arXiv cs.AI https://arxiv.org/abs/2612.28470）</description>
-      <pubDate>Mon, 21 Dec 2026 22:44:50 +0000</pubDate>
-      <guid isPermaLink="false">issue-c1aa9878e1db8bea/a83e2d2f97977420d708</guid>
-    </item>
-    <item>
-      <title>從人類到視覺語言模型的規範推理</title>
-      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-c1aa9878e1db8bea/index.html#story-d1371f29e1f96ddce684</link>
-      <category>模型與產品</category>
-      <description>作者指出，微調可能讓模型更謹慎，但不一定能穩定改善其區分安全與不安全情境的能力。（來源：arXiv cs.CL https://arxiv.org/abs/2612.30604）</description>
-      <pubDate>Mon, 21 Dec 2026 22:44:50 +0000</pubDate>
-      <guid isPermaLink="false">issue-c1aa9878e1db8bea/d1371f29e1f96ddce684</guid>
-    </item>
-    <item>
-      <title>以代理原生可重用工具原語打造大型語言模型工具使用框架</title>
-      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-c1aa9878e1db8bea/index.html#story-1e3247c50966c193d813</link>
-      <category>Agent 與開發</category>
-      <description>作者介紹 ToolFace，這是一個收錄 25,519 個函式的集中式工具庫。（來源：arXiv cs.AI https://arxiv.org/abs/2609.01736）</description>
-      <pubDate>Mon, 21 Dec 2026 22:44:50 +0000</pubDate>
-      <guid isPermaLink="false">issue-c1aa9878e1db8bea/1e3247c50966c193d813</guid>
-    </item>
-    <item>
-      <title>TRIM：從模型中間狀態進行免訓練檢索</title>
-      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-c1aa9878e1db8bea/index.html#story-d5aa5b3639ee71eac106</link>
-      <category>RAG</category>
-      <description>作者報告，TRIM 的提早退出檢索流程保留了完整深度 nDCG@10 的 91.6%。（來源：arXiv cs.IR https://arxiv.org/abs/2612.29933）</description>
-      <pubDate>Mon, 21 Dec 2026 22:44:50 +0000</pubDate>
-      <guid isPermaLink="false">issue-c1aa9878e1db8bea/d5aa5b3639ee71eac106</guid>
-    </item>
-    <item>
-      <title>Google Agent Development Kit 2.17.1 更新</title>
-      <link>https://silvanfan.github.io/tech-agent-site/issues/issue-c1aa9878e1db8bea/index.html#story-e329d83fa782d5c29906</link>
-      <category>Agent 與開發</category>
-      <description>Google ADK 更新會將工作階段 ID 傳遞給 LiteLLM 代理，以利下游追蹤情境。 更新也擴大對未標版本號 Gemini 模型名稱的支援。（來源：Google Agent Development Kit https://github.com/google/adk-python/releases/tag/v2.17.1）</description>
-      <pubDate>Mon, 21 Dec 2026 22:44:50 +0000</pubDate>
-      <guid isPermaLink="false">issue-c1aa9878e1db8bea/e329d83fa782d5c29906</guid>
     </item>
   </channel>
 </rss>
